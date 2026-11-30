@@ -14320,6 +14320,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15190"
  },
+ "chalmers:15194": {
+  "first_seen": "2026-11-30T19:04:39+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15194"
+ },
  "chalmers:15196": {
   "first_seen": "2026-11-13T14:31:49+00:00",
   "source": "chalmers",
@@ -14856,5 +14861,17 @@
   "skipped": "listed-type:researcher",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/995423?l=en"
+ },
+ "kth:995563": {
+  "first_seen": "2026-11-30T19:06:22+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/995563?l=en"
+ },
+ "kth:995953": {
+  "first_seen": "2026-11-30T19:06:22+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/995953?l=en"
  }
 }
