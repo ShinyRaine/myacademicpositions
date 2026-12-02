@@ -7,7 +7,7 @@
   "tier_D": 320,
   "urgent": 78
  },
- "generated_at": "2026-12-02T02:17:33+00:00",
+ "generated_at": "2026-12-02T13:05:25+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -5483,7 +5483,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7268,7 +7268,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7308,7 +7308,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7348,7 +7348,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7388,7 +7388,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7428,7 +7428,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7573,6 +7573,54 @@
    "topic_score": 1,
    "urgent": true,
    "url": "https://www.kth.se/lediga-jobb/978622?l=en"
+  },
+  {
+   "also_posted_as": [
+    {
+     "id": "ap:255067",
+     "language": "es",
+     "title": "Convocatoria de contratos predoctorales IN2TIC. (Temporal: 3 años)",
+     "url": "https://en.academicpositions.se/ad/universitat-oberta-de-catalunya-uoc/2026/convocatoria-de-contratos-predoctorales-in2tic-temporal-3-anos/255067"
+    }
+   ],
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Barcelona",
+   "contact": "",
+   "country": "Spain",
+   "days_left": 60,
+   "deadline": "2027-01-31T22:59:59+00:00",
+   "department": "",
+   "employer": "Universitat Oberta de Catalunya (UOC)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-02T02:16:20+00:00",
+   "flags": [],
+   "id": "ap:255066",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-01T07:00:00+00:00",
+   "score": 1,
+   "source": "ap",
+   "summary": "12 funded 3-year full-time predoctoral contracts in Barcelona for PhD candidates in ICT & social impact fields; €29,934/yr + MSCA allowances; mobility rule applies.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "IN2TIC predoctoral contracts (3-year temporary positions)",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/universitat-oberta-de-catalunya-uoc/2026/in2tic-predoctoral-contracts-3-year-temporary-positions/255066"
   },
   {
    "breakdown": [
@@ -8486,54 +8534,6 @@
    "topic_score": 1,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-position-in-understanding-spine-hip-biomechanics-for-hip-joint-preservation/255833"
-  },
-  {
-   "also_posted_as": [
-    {
-     "id": "ap:255067",
-     "language": "es",
-     "title": "Convocatoria de contratos predoctorales IN2TIC. (Temporal: 3 años)",
-     "url": "https://en.academicpositions.se/ad/universitat-oberta-de-catalunya-uoc/2026/convocatoria-de-contratos-predoctorales-in2tic-temporal-3-anos/255067"
-    }
-   ],
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Barcelona",
-   "contact": "",
-   "country": "Spain",
-   "days_left": 60,
-   "deadline": "2027-01-31T22:59:59+00:00",
-   "department": "",
-   "employer": "Universitat Oberta de Catalunya (UOC)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-02T02:16:20+00:00",
-   "flags": [],
-   "id": "ap:255066",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-01T07:00:00+00:00",
-   "score": 1,
-   "source": "ap",
-   "summary": "12 funded 3-year full-time predoctoral contracts in Barcelona for PhD candidates in ICT & social impact fields; €29,934/yr + MSCA allowances; mobility rule applies.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "IN2TIC predoctoral contracts (3-year temporary positions)",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/universitat-oberta-de-catalunya-uoc/2026/in2tic-predoctoral-contracts-3-year-temporary-positions/255066"
   },
   {
    "breakdown": [
@@ -9526,7 +9526,7 @@
    "city": "Florence",
    "contact": "",
    "country": "Italy",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T13:00:59+00:00",
    "department": "",
    "employer": "European University Institute (EUI)",
@@ -10866,7 +10866,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -15468,43 +15468,6 @@
    "url": "https://en.academicpositions.se/ad/universite-catholique-de-louvain/2026/phd-position-in-psychology/255836"
   },
   {
-   "breakdown": [],
-   "city": "Stockholm",
-   "contact": "Jonas Mårtensson jonas1@kth.se",
-   "country": "Sweden",
-   "days_left": 8,
-   "deadline": "2026-12-10T23:59:59+00:00",
-   "department": "PA-2026-3979",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Special fixed-term employment",
-   "expired": false,
-   "first_seen": "2026-11-19T15:43:39+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "kth:992343",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-11-19T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Job description We are now seeking a research assistant for a paid, fixed-term position lasting 6 months at KTH’s Department of Decision and Control Systems. We welcome applications from people in the beginning of their career who wish to contribute to research projects, for example through laboratory work, compilation of experimental data, and other related tasks. Qualifications",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research assistant in decision and control systems",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://www.kth.se/lediga-jobb/992343?l=en"
-  },
-  {
    "breakdown": [
     {
      "applied": 5.0,
@@ -15988,6 +15951,43 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/ilmenau-university-of-technology/2026/wissenschaftliche-r-mitarbeiter-in-doktorand-in-w-m-d/255887"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Jonas Mårtensson jonas1@kth.se",
+   "country": "Sweden",
+   "days_left": 8,
+   "deadline": "2026-12-10T23:59:59+00:00",
+   "department": "PA-2026-3979",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Special fixed-term employment",
+   "expired": false,
+   "first_seen": "2026-11-19T15:43:39+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "kth:992343",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-11-19T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Job description We are now seeking a research assistant for a paid, fixed-term position lasting 6 months at KTH’s Department of Decision and Control Systems. We welcome applications from people in the beginning of their career who wish to contribute to research projects, for example through laboratory work, compilation of experimental data, and other related tasks. Qualifications",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research assistant in decision and control systems",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://www.kth.se/lediga-jobb/992343?l=en"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",

@@ -14986,6 +14986,17 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15219"
  },
+ "chalmers:15224": {
+  "first_seen": "2026-12-02T13:05:15+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15224"
+ },
+ "chalmers:15231": {
+  "first_seen": "2026-12-02T13:05:17+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15231"
+ },
  "kth:925980": {
   "first_seen": "2026-10-30T11:15:32+00:00",
   "skipped": "listed-type:professor",
