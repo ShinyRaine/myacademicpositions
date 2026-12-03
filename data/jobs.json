@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 332,
+  "on_board": 369,
   "tier_A": 0,
   "tier_B": 2,
-  "tier_C": 10,
-  "tier_D": 320,
-  "urgent": 78
+  "tier_C": 11,
+  "tier_D": 356,
+  "urgent": 80
  },
- "generated_at": "2026-12-02T13:05:25+00:00",
+ "generated_at": "2026-12-03T07:15:53+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -159,7 +159,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 39,
+   "days_left": 38,
    "deadline": "2027-01-10T23:59:59+00:00",
    "department": "Computer Science and Engineering",
    "employer": "Chalmers University of Technology",
@@ -268,7 +268,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2026-12-05T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -349,7 +349,7 @@
    "city": "Stockholm",
    "contact": "Xi Wang wangxi@kth.se Magnus Wiktorsson magwik@kth.se",
    "country": "Sweden",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T23:59:59+00:00",
    "department": "PA-2026-3497",
    "employer": "KTH Royal Institute of Technology",
@@ -433,7 +433,7 @@
    "city": "Zurich",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "ETH Zürich",
@@ -509,7 +509,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -540,6 +540,98 @@
    "topic_score": 22,
    "urgent": true,
    "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-1-2-positions-deep-learning-theory-and-methodology/255282"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 0.5,
+     "hits": [
+      "autonomous system"
+     ],
+     "kind": "topic",
+     "label": "robotics",
+     "note": "正文 1 种说法/共 4 次",
+     "weight": 20,
+     "where": "body"
+    },
+    {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "optimization"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Martin Trapp mtrapp@kth.se",
+   "country": "Sweden",
+   "days_left": 43,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "PA-2026-4038",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:16+00:00",
+   "flags": [
+    {
+     "hits": [
+      "wasp",
+      "wallenberg ai"
+     ],
+     "label": "named-group",
+     "name": "目标组",
+     "severity": "good"
+    },
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993487",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 21,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Information and Communication Technology We invite applications for a WASP-funded doctoral position in the research group of Martin Trapp on probabilistic machine learning.",
+   "tier": "C",
+   "tier_name": "擦边",
+   "title": "Doctoral student in Probabilistic Machine Learning",
+   "topic_score": 21,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993487?l=en"
   },
   {
    "breakdown": [
@@ -659,7 +751,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -749,7 +841,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T23:59:59+00:00",
    "department": "Mechanics and Maritime Sciences",
    "employer": "Chalmers University of Technology",
@@ -829,7 +921,7 @@
    "city": "Stockholm",
    "contact": "Emrah Karakaya emrahka@kth.se Mats Engwall matseng@kth.se",
    "country": "Sweden",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T23:59:59+00:00",
    "department": "PA-2026-3645",
    "employer": "KTH Royal Institute of Technology",
@@ -909,7 +1001,7 @@
    "city": "Delft",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "Technische Universiteit Delft (TU Delft)",
@@ -947,6 +1039,64 @@
    "topic_score": 16,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/technische-universiteit-delft-tu-delft/2026/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/255597"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 15.0,
+     "factor": 0.75,
+     "hits": [
+      "robotic"
+     ],
+     "kind": "topic",
+     "label": "robotics",
+     "note": "摘要",
+     "weight": 20,
+     "where": "summary"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 88,
+   "deadline": "2027-03-01T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:04+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255901",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:28:10+00:00",
+   "score": 15,
+   "source": "ap",
+   "summary": "PhD research on intelligent responsive materials for haptics/robotics: develop soft actuation, sensing & device demonstrators. 4-year full-time in Eindhoven.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "3 PhD Positions in Intelligent Materials",
+   "topic_score": 15,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/3-phd-positions-in-intelligent-materials/255901"
   },
   {
    "breakdown": [
@@ -1034,6 +1184,77 @@
   {
    "breakdown": [
     {
+     "applied": 10.4,
+     "factor": 0.4,
+     "hits": [
+      "dynamical system"
+     ],
+     "kind": "topic",
+     "label": "core-safe-control",
+     "note": "标题；robotics 语境 ×0.4",
+     "weight": 26,
+     "where": "title"
+    },
+    {
+     "applied": 4.0,
+     "factor": 1.0,
+     "hits": [
+      "control theory"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "标题",
+     "weight": 4,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Henrik Sandberg hsan@kth.se Karl Henrik Johansson kallej@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3986",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:14+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992451",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 14,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Electrical Engineering The Department of Decision and Control Systems is seeking a doctoral student with very strong background in control theory, mathematics, and dynamical systems modeling, and a keen interest in theoretical research. The student will join a new project funded by the Swedish Research Council, developing novel mathematical and control-theoretic methods for the analysis and design of resilient dynamical systems. The research explores how feedback systems can withstand severe disturbances, maintain functionality, and recover from extreme",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in control theory for resilient dynamical systems",
+   "topic_score": 14,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992451?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 10.0,
      "factor": 1.0,
      "hits": [
@@ -1091,6 +1312,77 @@
    "topic_score": 13,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/eth-zurich/2026/phd-position-in-computational-methods-for-digital-twins-of-embryonic-development-disease/253787"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    },
+    {
+     "applied": 3.0,
+     "factor": 0.75,
+     "hits": [
+      "optimization"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "摘要",
+     "weight": 4,
+     "where": "summary"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Mikael Johansson mikaelj@kth.se",
+   "country": "Sweden",
+   "days_left": 43,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "PA-2026-3987",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:26+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992485",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 13,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Electrical Engineering This research project aims to develop fast, scalable, and resource-efficient methods for machine learning. The research is conducted at the intersection of machine learning, optimization, information theory, and communication systems, and may involve algorithm development, mathematical analysis, implementation, and performance evaluation. In collaboration with experts in information theory and communication systems, we investigate how both learning algorithms and the underlying communication and computing systems can be improved t",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in scalable machine learning",
+   "topic_score": 13,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992485?l=en"
   },
   {
    "breakdown": [
@@ -1185,7 +1477,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -1254,7 +1546,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 85,
+   "days_left": 84,
    "deadline": "2027-02-25T22:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -1367,7 +1659,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "Centrum Wiskunde & Informatica (CWI)",
@@ -1435,7 +1727,7 @@
    "city": "Stockholm",
    "contact": "Shervin Bagheri sherwinb@kth.se",
    "country": "Sweden",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T23:59:59+00:00",
    "department": "PA-2026-3646",
    "employer": "KTH Royal Institute of Technology",
@@ -1519,7 +1811,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 23,
+   "days_left": 22,
    "deadline": "2026-12-25T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -1567,7 +1859,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 206,
+   "days_left": 205,
    "deadline": "2027-06-26T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -1618,7 +1910,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 261,
+   "days_left": 260,
    "deadline": "2027-08-20T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -1639,68 +1931,6 @@
    "topic_score": 10,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/doctoral-researcher-in-ai-systems/252087"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 7.5,
-     "factor": 0.75,
-     "hits": [
-      "deep learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "摘要",
-     "weight": 10,
-     "where": "summary"
-    },
-    {
-     "applied": 2.0,
-     "factor": 0.5,
-     "hits": [
-      "optimization",
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 种说法/共 3 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-10-30T11:09:59+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:254272",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-10-20T10:05:07+00:00",
-   "score": 10,
-   "source": "ap",
-   "summary": "Implement, optimize & deploy real-time deep-learning enhancement for endoscopic video; build low-latency pipelines with Python/PyTorch; ONNX/TensorRT/CUDA a plus.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Scientific Assistant in Real-Time Generative Models and Computer Models",
-   "topic_score": 10,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/scientific-assistant-in-real-time-generative-models-and-computer-models/254272"
   },
   {
    "breakdown": [
@@ -1768,7 +1998,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 68,
+   "days_left": 67,
    "deadline": "2027-02-08T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -1833,7 +2063,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -1854,74 +2084,6 @@
    "topic_score": 10,
    "urgent": true,
    "url": "https://en.academicpositions.se/ad/tallinn-university-of-technology/2026/cyberattack-detection-methods-in-power-systems/254901"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 3.0,
-     "factor": 0.15,
-     "hits": [
-      "robotic"
-     ],
-     "kind": "topic",
-     "label": "robotics",
-     "note": "正文仅 1 次",
-     "weight": 20,
-     "where": "body"
-    },
-    {
-     "applied": 5.0,
-     "factor": 0.5,
-     "hits": [
-      "machine learning",
-      "deep learning",
-      "vision-language",
-      "computer vision"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文 4 种说法/共 4 次",
-     "weight": 10,
-     "where": "body"
-    },
-    {
-     "applied": 2.0,
-     "factor": 0.5,
-     "hits": [
-      "optimization",
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 种说法/共 3 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Vienna",
-   "contact": "",
-   "country": "Austria",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "TU Wien",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-19T15:41:53+00:00",
-   "flags": [],
-   "id": "ap:255268",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-17T04:29:06+00:00",
-   "score": 10,
-   "source": "ap",
-   "summary": "PhD 30h/week (36 mo): optimize LLM/VLM inference on embedded drones; design runtime offloading across drone/edge/cloud; run experiments, publish. Strong ML + distributed systems required.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Position in Distributed Edge AI for Autonomous Drone Inspection",
-   "topic_score": 10,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/tu-wien/2026/phd-position-in-distributed-edge-ai-for-autonomous-drone-inspection/255268"
   },
   {
    "also_posted_as": [
@@ -1949,7 +2111,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -1999,7 +2161,7 @@
    "city": "Leiden",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "Leiden University",
@@ -2064,7 +2226,7 @@
    "city": "Uppsala",
    "contact": "",
    "country": "Sweden",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "Uppsala University",
@@ -2113,7 +2275,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -2156,6 +2318,124 @@
   {
    "breakdown": [
     {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Stefano Markidis markidis@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-4026",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:46+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993221",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 10,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science Quantum interference can reinforce some outcomes and suppress others. This project explores how this mechanism can support machine learning. You will develop quantum neural networks that learn by controlling quantum phases and, through them, constructive and destructive interference.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in quantum machine learning",
+   "topic_score": 10,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993221?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Tony Lindeberg tony@kth.se",
+   "country": "Sweden",
+   "days_left": 46,
+   "deadline": "2027-01-18T23:59:59+00:00",
+   "department": "PA-2026-4039",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:18+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993494",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 10,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science At the Department of Computational Science and Technology at KTH we are seeking a new PhD student in Machine Learning / Computer Vision to handle the influence of geometric image transformations on image data.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Machine Learning",
+   "topic_score": 10,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993494?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 5.0,
      "factor": 0.5,
      "hits": [
@@ -2184,7 +2464,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -2265,7 +2545,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -2310,6 +2590,148 @@
      "applied": 5.0,
      "factor": 0.5,
      "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 1 种说法/共 3 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 4.0,
+     "factor": 1.0,
+     "hits": [
+      "estimation"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "标题",
+     "weight": 4,
+     "where": "title"
+    }
+   ],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 117,
+   "deadline": "2027-03-30T21:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:35+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255935",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T14:30:28+00:00",
+   "score": 9,
+   "source": "ap",
+   "summary": "Fully funded 4-year PhD: develop distributed model/ML algorithms for CSI/channel estimation in cell-free massive MIMO 6G with optical processing; simulations, secondments (MSCA mobility).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "NEWTON: Design of novel distributed algorithms for CSI estimation",
+   "topic_score": 9,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/newton-design-of-novel-distributed-algorithms-for-csi-estimation/255935"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.6,
+     "factor": 0.06,
+     "hits": [
+      "dynamical system"
+     ],
+     "kind": "topic",
+     "label": "core-safe-control",
+     "note": "正文仅 1 次；robotics 语境 ×0.4",
+     "weight": 26,
+     "where": "body"
+    },
+    {
+     "applied": 7.5,
+     "factor": 0.75,
+     "hits": [
+      "computer vision"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "摘要",
+     "weight": 10,
+     "where": "summary"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Atsuto Maki atsuto@kth.se",
+   "country": "Sweden",
+   "days_left": 57,
+   "deadline": "2027-01-29T23:59:59+00:00",
+   "department": "PA-2026-3971",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:36+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992140",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 9,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science How do artificial neural networks acquire and adapt knowledge over time while retaining useful capabilities? One direction draws on evolution: how do new representations arise within a network, and which persist as it adapts? You will shape the project with your supervisor and study learning dynamics through theory and experiments. Possible settings include continual, self-supervised and semi-supervised learning in computer vision.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in learning and adaptation in artificial neural networks",
+   "topic_score": 9,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992140?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 5.0,
+     "factor": 0.5,
+     "hits": [
       "machine learning",
       "computer vision"
      ],
@@ -2335,7 +2757,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 68,
+   "days_left": 67,
    "deadline": "2027-02-08T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -2459,7 +2881,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 30,
+   "days_left": 29,
    "deadline": "2027-01-01T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -2508,7 +2930,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -2628,7 +3050,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 63,
+   "days_left": 62,
    "deadline": "2027-02-03T22:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -2680,7 +3102,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 262,
+   "days_left": 261,
    "deadline": "2027-08-21T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -2734,7 +3156,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2026-12-05T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -2799,7 +3221,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2026-12-05T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -2864,7 +3286,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 54,
+   "days_left": 53,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -2902,6 +3324,68 @@
      "factor": 0.5,
      "hits": [
       "machine learning",
+      "deep learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 1 种说法/共 3 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Tampere",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 74,
+   "deadline": "2027-02-15T21:59:59+00:00",
+   "department": "",
+   "employer": "Tampere University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:13+00:00",
+   "flags": [
+    {
+     "hits": [
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255914",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T10:10:07+00:00",
+   "score": 7,
+   "source": "ap",
+   "summary": "PhD research on AI-driven inverse design of energy-efficient RF/mm-wave circuits & power amplifiers. MSc in EE/physics, RF/EM sims (ADS/Cadence), Python/MATLAB. Tampere, 4 yrs.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher (AI-Driven Design of Energy-Efficient RF Circuits)",
+   "topic_score": 7,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-ai-driven-design-of-energy-efficient-rf-circuits/255914"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 5.0,
+     "factor": 0.5,
+     "hits": [
+      "machine learning",
       "foundation model",
       "trustworthy ai",
       "computer vision"
@@ -2928,7 +3412,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 234,
+   "days_left": 233,
    "deadline": "2027-07-24T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -2968,7 +3452,7 @@
    "city": "Ilmenau",
    "contact": "",
    "country": "Germany",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Ilmenau University of Technology",
@@ -2989,60 +3473,6 @@
    "topic_score": 6,
    "urgent": true,
    "url": "https://en.academicpositions.se/ad/ilmenau-university-of-technology/2026/wissenschaftliche-r-mitarbeiter-in-w-m-d/255102"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 5.0,
-     "factor": 0.5,
-     "hits": [
-      "machine learning",
-      "explainable",
-      "digital twin"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文 3 种说法/共 5 次",
-     "weight": 10,
-     "where": "body"
-    },
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Vienna",
-   "contact": "",
-   "country": "Austria",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "TU Wien",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-19T15:41:51+00:00",
-   "flags": [],
-   "id": "ap:255267",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-11-17T04:29:06+00:00",
-   "score": 6,
-   "source": "ap",
-   "summary": "30h/week PhD project: develop decentralized self-healing/learning techniques for energy & production networks using active inference, ML, causal temporal graphs; strong Python & distributed systems.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "prae-doc project assistant",
-   "topic_score": 6,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/tu-wien/2026/prae-doc-project-assistant/255267"
   },
   {
    "breakdown": [
@@ -3075,7 +3505,7 @@
    "city": "Basel",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "University of Basel",
@@ -3149,7 +3579,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 23,
+   "days_left": 22,
    "deadline": "2026-12-25T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -3199,7 +3629,7 @@
    "city": "Bremerhaven",
    "contact": "",
    "country": "Germany",
-   "days_left": 26,
+   "days_left": 25,
    "deadline": "2026-12-28T22:59:59+00:00",
    "department": "",
    "employer": "German Aerospace Center (DLR)",
@@ -3240,7 +3670,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 307,
+   "days_left": 306,
    "deadline": "2027-10-05T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -3292,7 +3722,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -3329,56 +3759,6 @@
      "applied": 5.0,
      "factor": 0.5,
      "hits": [
-      "reinforcement learning",
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文 2 种说法/共 5 次",
-     "weight": 10,
-     "where": "body"
-    }
-   ],
-   "city": "Basel",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": 0,
-   "deadline": "2026-12-02T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Basel",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-04T14:28:37+00:00",
-   "flags": [
-    {
-     "hits": [
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:254747",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-03T04:18:05+00:00",
-   "score": 5,
-   "source": "ap",
-   "summary": "Funded PhD researching post-training diffusion LLMs: RL methods, reasoning-aware generation, benchmarks. MSc in CS/math/physics, strong ML/math/coding. Basel.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Position in Post-Training of Diffusion Language Models (Prof. I. Bogunovic)",
-   "topic_score": 5,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/university-of-basel/2026/phd-position-in-post-training-of-diffusion-language-models-prof-i-bogunovic/254747"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 5.0,
-     "factor": 0.5,
-     "hits": [
       "machine learning",
       "deep learning",
       "foundation model"
@@ -3393,7 +3773,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "University of Gothenburg",
@@ -3445,7 +3825,7 @@
    "city": "Geneva",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "University of Geneva",
@@ -3486,7 +3866,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -3562,7 +3942,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 67,
+   "days_left": 66,
    "deadline": "2027-02-07T23:59:59+00:00",
    "department": "Chemistry and chemical engineering",
    "employer": "Chalmers University of Technology",
@@ -3767,6 +4147,138 @@
   {
    "breakdown": [
     {
+     "applied": 5.0,
+     "factor": 0.5,
+     "hits": [
+      "machine learning",
+      "deep learning",
+      "computer vision"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 3 种说法/共 3 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Andrea Nascetti nascetti@kth.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2026-12-24T23:59:59+00:00",
+   "department": "PA-2026-3988",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:11:15+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992477",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 5,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Geodesy and Geoinformatics Monitoring railway drainage systems is essential for ensuring track stability, preventing flooding, and maintaining infrastructure safety. This project aims to develop AI-based methods for automated inspection using multi-modal sensor technologies, including mobile laser scanning (LiDAR) and low-cost AI cameras. The research will focus on extracting geometric and semantic information about side ditches, such as depth, shape, inclination, vegetation, and occlusion status, in accordance with Trafikverket guidelines. Different se",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring",
+   "topic_score": 5,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992477?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 3.1,
+     "factor": 0.12,
+     "hits": [
+      "formal verification"
+     ],
+     "kind": "topic",
+     "label": "core-safe-control",
+     "note": "正文 2 次；robotics 语境 ×0.4",
+     "weight": 26,
+     "where": "body"
+    },
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "reinforcement learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Paris Carbone parisc@kth.se",
+   "country": "Sweden",
+   "days_left": 36,
+   "deadline": "2027-01-08T23:59:59+00:00",
+   "department": "PA-2026-4122",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:17+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:995290",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 5,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Information and Communication Technology AI is beginning to discover algorithms that people could not find by hand. Distributed systems are a natural next target: the algorithms that keep them correct were designed manually decades ago, long before satellite constellations, AI agent swarms and dense mobile networks. AI discovery for distributed systems is a new research area that asks whether such algorithms can be discovered automatically and proven correct.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in AI discovery for Distributed Systems",
+   "topic_score": 5,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/995290?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 3.0,
      "factor": 0.3,
      "hits": [
@@ -3794,7 +4306,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -3864,7 +4376,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 206,
+   "days_left": 205,
    "deadline": "2027-06-26T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -3916,7 +4428,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 206,
+   "days_left": 205,
    "deadline": "2027-06-26T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -4029,7 +4541,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -4078,7 +4590,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 41,
+   "days_left": 40,
    "deadline": "2027-01-12T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -4139,7 +4651,7 @@
    "city": "Enschede",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "University of Twente",
@@ -4210,7 +4722,7 @@
    "city": "Enschede",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "University of Twente",
@@ -4281,7 +4793,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "University of Gothenburg",
@@ -4393,7 +4905,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 359,
+   "days_left": 358,
    "deadline": "2027-11-26T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -4446,7 +4958,7 @@
    "city": "Enschede",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "University of Twente",
@@ -4516,7 +5028,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 25,
+   "days_left": 24,
    "deadline": "2026-12-27T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -4585,7 +5097,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -4617,6 +5129,65 @@
    "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-software-engineering-dataops-and-mlops/255764"
   },
   {
+   "breakdown": [
+    {
+     "applied": 4.0,
+     "factor": 1.0,
+     "hits": [
+      "automation"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "标题",
+     "weight": 4,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Qian Wang qianwang@kth.se",
+   "country": "Sweden",
+   "days_left": 43,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "PA-2026-4029",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:28+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993325",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 4,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Civil and Architectural Engineering Positive energy buildings and communities require intelligent, interoperable building management systems (BMS) that integrate renewable energy, thermal storage and flexible demand. The project will develop and validate methods for automated onboarding, modelling and control of building HVAC and renewable energy systems. Research will connect sensors, programmable logic controllers (PLCs) and BMS with energy system models to enable coordinated, predictive and flexible operation. Activities include developing control st",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate) in Building Automation and Renewable Control",
+   "topic_score": 4,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993325?l=en"
+  },
+  {
    "also_listed_on": [
     {
      "id": "ap:251315",
@@ -4641,7 +5212,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-20T23:59:59+00:00",
    "department": "Computer Science and Engineering",
    "employer": "Chalmers University of Technology",
@@ -4806,7 +5377,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 307,
+   "days_left": 306,
    "deadline": "2027-10-05T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -4853,7 +5424,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T23:00:00+00:00",
    "department": "Miljö- och energivetenskaper (ENV)",
    "employer": "Chalmers University of Technology",
@@ -4912,7 +5483,7 @@
    "city": "Zurich",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2026-12-06T22:59:59+00:00",
    "department": "",
    "employer": "University of Zurich",
@@ -4952,7 +5523,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -5026,6 +5597,185 @@
   {
    "breakdown": [
     {
+     "applied": 3.0,
+     "factor": 0.3,
+     "hits": [
+      "digital twin"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 2 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Zurich",
+   "contact": "",
+   "country": "Switzerland",
+   "days_left": 43,
+   "deadline": "2027-01-15T22:59:59+00:00",
+   "department": "",
+   "employer": "ETH Zürich",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:29+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eth zurich"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:255929",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T14:05:12+00:00",
+   "score": 3,
+   "source": "ap",
+   "summary": "PhD research on human–building decision-making: integrate intelligent building controls, run controlled occupant experiments, analyze comfort vs energy, publish and support teaching (48 months).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Position - Human–Building Coordination (HBC): A Shared and Integrated Decision-Making Framework for Intelligent Buildings (SNSF)",
+   "topic_score": 3,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-position-human-building-coordination-hbc-a-shared-and-integrated-decision-making-framework-for-intelligent-buildings-snsf/255929"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 3.0,
+     "factor": 0.75,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "摘要",
+     "weight": 4,
+     "where": "summary"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Eva Malmström Jonsson mavem@kth.se",
+   "country": "Sweden",
+   "days_left": 28,
+   "deadline": "2026-12-31T23:59:59+00:00",
+   "department": "PA-2026-4209",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:54+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:994070",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 3,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Chemical Science The doctoral position is part of AGRIPOLYS, a newly funded Marie Skłodowska-Curie Actions Doctoral Network (MSCA DN) bringing together leading European universities and industrial partners in polymer science, environmental science, plant biology and agricultural technologies.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Fibre and polymer science",
+   "topic_score": 3,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/994070?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.6,
+     "factor": 0.06,
+     "hits": [
+      "formal methods"
+     ],
+     "kind": "topic",
+     "label": "core-safe-control",
+     "note": "正文仅 1 次；robotics 语境 ×0.4",
+     "weight": 26,
+     "where": "body"
+    },
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "hardware experiments"
+     ],
+     "kind": "topic",
+     "label": "hands-on",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Hamed Nemati hnnemati@kth.se",
+   "country": "Sweden",
+   "days_left": 57,
+   "deadline": "2027-01-29T23:59:59+00:00",
+   "department": "PA-2026-4174",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:42+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:996608",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 3,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science KTH invites applications for a doctoral position within the LEAKGUARD project, which investigates how processor behaviour can compromise the security and privacy of cryptographic protocol implementations. The research addresses leakage of protocol state and communication history through hardware side channels that conventional network-level models overlook.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in leakage-aware cryptographic protocol verification",
+   "topic_score": 3,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/996608?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 1.6,
      "factor": 0.06,
      "hits": [
@@ -5040,7 +5790,7 @@
    ],
    "city": "Jerusalem",
    "country": "Israel",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T21:59:59+00:00",
    "employer": "The Hebrew University of Jerusalem",
    "employment_type": "",
@@ -5080,7 +5830,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 49,
+   "days_left": 48,
    "deadline": "2027-01-20T22:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -5119,7 +5869,7 @@
    ],
    "city": "Ghent",
    "country": "Belgium",
-   "days_left": 46,
+   "days_left": 45,
    "deadline": "2027-01-17T22:59:59+00:00",
    "employer": "Ghent University",
    "employment_type": "",
@@ -5230,7 +5980,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 196,
+   "days_left": 195,
    "deadline": "2027-06-16T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -5270,7 +6020,7 @@
    "city": "Versailles",
    "contact": "",
    "country": "France",
-   "days_left": 139,
+   "days_left": 138,
    "deadline": "2027-04-20T21:59:59+00:00",
    "department": "",
    "employer": "HEC Paris",
@@ -5330,7 +6080,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 300,
+   "days_left": 299,
    "deadline": "2027-09-28T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -5432,7 +6182,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -5523,7 +6273,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -5583,7 +6333,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -5635,7 +6385,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -5704,7 +6454,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 41,
+   "days_left": 40,
    "deadline": "2027-01-12T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -5762,7 +6512,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 41,
+   "days_left": 40,
    "deadline": "2027-01-12T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -5819,7 +6569,7 @@
    "city": "Örebro",
    "contact": "",
    "country": "Sweden",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "Örebro University",
@@ -5868,7 +6618,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 9,
+   "days_left": 8,
    "deadline": "2026-12-11T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -5974,7 +6724,7 @@
    "city": "Antwerp",
    "contact": "",
    "country": "Belgium",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "University of Antwerp",
@@ -6023,7 +6773,7 @@
    "city": "Ghent",
    "contact": "",
    "country": "Belgium",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2026-12-06T22:59:59+00:00",
    "department": "",
    "employer": "Ghent University",
@@ -6065,7 +6815,7 @@
    "city": "Ilmenau",
    "contact": "",
    "country": "Germany",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "Ilmenau University of Technology",
@@ -6106,7 +6856,7 @@
    "city": "Vaasa",
    "contact": "",
    "country": "Finland",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T21:59:59+00:00",
    "department": "",
    "employer": "University of Vaasa",
@@ -6146,7 +6896,7 @@
    "city": "Enschede",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "University of Twente",
@@ -6205,7 +6955,7 @@
    "city": "Brussels",
    "contact": "",
    "country": "Belgium",
-   "days_left": 7,
+   "days_left": 6,
    "deadline": "2026-12-09T22:59:59+00:00",
    "department": "",
    "employer": "Vrije Universiteit Brussel (VUB)",
@@ -6257,7 +7007,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 169,
+   "days_left": 168,
    "deadline": "2027-05-20T21:59:59+00:00",
    "department": "",
    "employer": "Advanced Research Center for Nanolithography ARCNL",
@@ -6318,7 +7068,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -6375,7 +7125,7 @@
    "city": "Jülich",
    "contact": "",
    "country": "Germany",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "Forschungszentrum Jülich GmbH",
@@ -6415,7 +7165,7 @@
    "city": "Freiburg im Breisgau",
    "contact": "",
    "country": "Germany",
-   "days_left": 15,
+   "days_left": 14,
    "deadline": "2026-12-17T22:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School for Epigenetics, Biophysics and Metabolism (IMPRS-EBM)",
@@ -6451,7 +7201,7 @@
    "tier_name": "不相关",
    "title": "Fully funded doctoral positions at the International Max Planck Research School for Epigenetics, Biophysics and Metabolism (IMPRS-EBM)",
    "topic_score": 2,
-   "urgent": false,
+   "urgent": true,
    "url": "https://en.academicpositions.se/ad/international-max-planck-research-school-for-epigenetics-biophysics-and-metabolism-imprs-ebm/2026/fully-funded-doctoral-positions-at-the-international-max-planck-research-school-for-epigenetics-biophysics-and-metabolism-imprs-ebm/255613"
   },
   {
@@ -6472,7 +7222,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -6519,7 +7269,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 82,
+   "days_left": 81,
    "deadline": "2027-02-22T23:59:59+00:00",
    "department": "Mathematical Sciences",
    "employer": "Chalmers University of Technology",
@@ -6689,7 +7439,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -6731,7 +7481,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -6773,6 +7523,357 @@
   {
    "breakdown": [
     {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 1 种说法/共 3 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Enschede",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 31,
+   "deadline": "2027-01-03T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Twente",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:08:59+00:00",
+   "flags": [
+    {
+     "hits": [
+      "university of twente"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255895",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:22:06+00:00",
+   "score": 2,
+   "source": "ap",
+   "summary": "4-year PhD on tribology of cryogenic valves (",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD-position: Tribology of Cryogenic Valves",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-twente/2026/phd-position-tribology-of-cryogenic-valves/255895"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 1 种说法/共 3 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 31,
+   "deadline": "2027-01-03T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:01+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255898",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:28:09+00:00",
+   "score": 2,
+   "source": "ap",
+   "summary": "PhD research: build AI-driven methods to infer IoT/BMS network behavior from code, firmware & traffic, and derive enforceable access policies. 4-year full-time in Eindhoven.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD in IoT Security",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-iot-security/255898"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Zahra Kalantari zahrak@kth.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2026-12-24T23:59:59+00:00",
+   "department": "PA-2026-3978",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:10:52+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991843",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 2,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Environmental Engineering We are seeking an applicant who wants to develop and apply AI-based methods for sustainable spatial planning and climate-neutral cities. You will combine research on urban development, climate impacts and nature-based solutions with the development of digital decision-support tools for practical planning.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate)in AI-Driven Sustainable Spatial Planning",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991843?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Zahra Kalantari zahrak@kth.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2026-12-24T23:59:59+00:00",
+   "department": "PA-2026-3966",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:10:56+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991900",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 2,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Environmental Engineering We seek an applicant for CASCADES, a Formas-funded project with KTH, Karolinska Institutet and Örebro University.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate) in compound climate risks and adaptation",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991900?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "digital twin"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Imane Bayane bayane@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3946",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:00+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991500",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 2,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Civil and Architectural Engineering The licentiate project is part of SURPASS, a European Horizon Europe project developing smart, durable, and low-carbon cementitious solutions for strengthening and repairing ageing infrastructure, like bridges.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (Licentiate) Physics-Informed & Data-Driven Modelling",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991500?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Marco Laudato laudato@kth.se Outi Tammisola, outi@kth.s",
+   "country": "Sweden",
+   "days_left": 55,
+   "deadline": "2027-01-27T23:59:59+00:00",
+   "department": "PA-2026-3981",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:34+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992388",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 2,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Engineering Mechanics Many fluids contain suspended particles whose shapes, arrangements and interactions influence how the material flows. Particle-resolved simulations can capture these mechanisms in detail, but are often too computationally expensive for engineering-scale predictions. This project aims to determine which microscopic properties must be retained to predict macroscopic suspension behaviour, and when simpler descriptions are sufficient.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Multiscale Modelling of Complex Fluids",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992388?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 1.2,
      "factor": 0.3,
      "hits": [
@@ -6787,7 +7888,7 @@
    ],
    "city": "Enschede",
    "country": "The Netherlands",
-   "days_left": 210,
+   "days_left": 209,
    "deadline": "2027-06-30T21:59:59+00:00",
    "employer": "University of Twente",
    "employment_type": "",
@@ -6845,7 +7946,7 @@
    ],
    "city": "Ghent",
    "country": "Belgium",
-   "days_left": 46,
+   "days_left": 45,
    "deadline": "2027-01-17T22:59:59+00:00",
    "employer": "Ghent University",
    "employment_type": "",
@@ -6894,7 +7995,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 253,
+   "days_left": 252,
    "deadline": "2027-08-12T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -6934,7 +8035,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 260,
+   "days_left": 259,
    "deadline": "2027-08-19T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -7023,7 +8124,7 @@
    "city": "Oslo",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "BI Norwegian Business School",
@@ -7073,7 +8174,7 @@
    "city": "Munich",
    "contact": "",
    "country": "Germany",
-   "days_left": 40,
+   "days_left": 39,
    "deadline": "2027-01-11T22:59:59+00:00",
    "department": "",
    "employer": "MQV & MCQST Quantum Education Program",
@@ -7122,7 +8223,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 321,
+   "days_left": 320,
    "deadline": "2027-10-19T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -7451,64 +8552,6 @@
    "url": "https://en.academicpositions.se/ad/universite-grenoble-alpes/2026/msca-cofund-phd-at-tec21-phd-position-in-geo-mechanics-multiscale-modelling-of-swelling-clays-from-water-and-ions-at-the-nanoscale-to-thermo-hydro-mechanical-behaviour/254636"
   },
   {
-   "breakdown": [
-    {
-     "applied": 1.2,
-     "factor": 0.3,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 0,
-   "deadline": "2026-12-02T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-04T14:28:39+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:254748",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-03T04:30:25+00:00",
-   "score": 1,
-   "source": "ap",
-   "summary": "3 PhD openings on phase transitions of stochastic processes on random graphs (infection/consensus models). MSc Mathematics required. 4-year full-time; 10–15% teaching.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "3 PhD candidates in Dynamics on and of Random Graphs",
-   "topic_score": 1,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/3-phd-candidates-in-dynamics-on-and-of-random-graphs/254748"
-  },
-  {
    "also_listed_on": [
     {
      "id": "ap:254869",
@@ -7533,7 +8576,7 @@
    "city": "Stockholm",
    "contact": "Adnan Ploskic ploskic@kth.se Amirmohamad Behzadi abehzadi@kth.se Annika Gram agram@kth.se",
    "country": "Sweden",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T23:59:59+00:00",
    "department": "PA-2026-3482",
    "employer": "KTH Royal Institute of Technology",
@@ -7600,7 +8643,7 @@
    "city": "Barcelona",
    "contact": "",
    "country": "Spain",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "Universitat Oberta de Catalunya (UOC)",
@@ -7640,7 +8683,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -7697,7 +8740,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -7755,7 +8798,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -7804,7 +8847,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -7861,7 +8904,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 48,
+   "days_left": 47,
    "deadline": "2027-01-19T23:59:59+00:00",
    "department": "Mechanical engineering (ME)",
    "employer": "Chalmers University of Technology",
@@ -7921,7 +8964,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -7972,7 +9015,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -8021,7 +9064,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -8079,7 +9122,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 358,
+   "days_left": 357,
    "deadline": "2027-11-25T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -8119,7 +9162,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2026-12-21T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -8159,7 +9202,7 @@
    "city": "Jyväskylä",
    "contact": "",
    "country": "Finland",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T21:59:59+00:00",
    "department": "",
    "employer": "University of Jyväskylä",
@@ -8206,7 +9249,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T23:59:59+00:00",
    "department": "Electrical Engineering",
    "employer": "Chalmers University of Technology",
@@ -8273,7 +9316,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T23:59:59+00:00",
    "department": "Electrical Engineering",
    "employer": "Chalmers University of Technology",
@@ -8340,7 +9383,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 39,
+   "days_left": 38,
    "deadline": "2027-01-10T23:59:59+00:00",
    "department": "Microtechnology and Nanoscience",
    "employer": "Chalmers University of Technology",
@@ -8399,7 +9442,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2026-12-21T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -8448,7 +9491,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -8496,7 +9539,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -8553,7 +9596,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Stockholm University’s Department of Computer and Systems Sciences",
@@ -8610,7 +9653,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2026-12-21T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -8642,10 +9685,236 @@
    "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-microelectronics-ic-design/255877"
   },
   {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 88,
+   "deadline": "2027-03-01T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:02+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255900",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:28:09+00:00",
+   "score": 1,
+   "source": "ap",
+   "summary": "3 PhD roles: develop reactive liquid-crystal/polymer formulations and multilayer coating methods; optimize deposition/curing and characterize film morphology, adhesion and optical response (4 years).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "3 PhD Positions in Formulation and Processing of Multilayer Polymer Coatings",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/3-phd-positions-in-formulation-and-processing-of-multilayer-polymer-coatings/255900"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Antwerp",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 33,
+   "deadline": "2027-01-05T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Antwerp",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:31+00:00",
+   "flags": [
+    {
+     "hits": [
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255932",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T14:50:00+00:00",
+   "score": 1,
+   "source": "ap",
+   "summary": "PhD scholarship: research redox flow batteries—experiments on flow regimes, cell design & scale-up to improve performance/lifetime. MSc chem/applied eng; good English.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral scholarship holder redox flow batteries",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-antwerp/2026/doctoral-scholarship-holder-redox-flow-batteries/255932"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.2,
+     "factor": 0.3,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Gothenburg",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 45,
+   "deadline": "2027-01-17T23:59:59+00:00",
+   "department": "Technology Management and Economics",
+   "employer": "Chalmers University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:45+00:00",
+   "flags": [
+    {
+     "hits": [
+      "chalmers"
+     ],
+     "label": "home",
+     "name": "本校",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "chalmers:15214",
+   "language": "en",
+   "position_type": "phd",
+   "posted": null,
+   "score": 1,
+   "source": "chalmers",
+   "summary": "Are you passionate about advancing research that drives the transition towards a sustainable, fossil-free society? Chalmers University of Technology is recruiting a motivated and skilled doctoral student in sustainability transitions. You will join a dynamic, international environment at the Department of Technology Management and Economics, combining research excellence with societal impact.  You will develop new knowledge about how political dynamics shape multi-system interactions in the decarbonisation of energy-intensive industries. The position offers a unique opportunity to work in an i",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in innovation and transition studies with a focus on the political dynamics of multi-system interactions",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15214"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "optimization"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Jonas Faleskog faleskog@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3968",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:06+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991927",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 1,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Solid Mechanics We are seeking a highly motivated PhD student to investigate how ageing, microstructural changes and environments affect the fracture behaviour of structural materials used in nuclear reactors.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Material and Structural Mechanics",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991927?l=en"
+  },
+  {
    "breakdown": [],
    "city": "Jerusalem",
    "country": "Israel",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T21:59:59+00:00",
    "employer": "The Hebrew University of Jerusalem",
    "employment_type": "",
@@ -8672,7 +9941,7 @@
    "city": "Munich",
    "contact": "",
    "country": "Germany",
-   "days_left": 42,
+   "days_left": 41,
    "deadline": "2027-01-13T22:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School for Translational Psychiatry (IMPRS-TP)",
@@ -8715,7 +9984,7 @@
    "breakdown": [],
    "city": "Heidelberg",
    "country": "Germany",
-   "days_left": 54,
+   "days_left": 53,
    "deadline": "2027-01-25T22:59:59+00:00",
    "employer": "European Molecular Biology Laboratory (EMBL)",
    "employment_type": "",
@@ -8750,7 +10019,7 @@
    "breakdown": [],
    "city": "Esch-sur-Alzette",
    "country": "Luxembourg",
-   "days_left": 50,
+   "days_left": 49,
    "deadline": "2027-01-21T22:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -8777,7 +10046,7 @@
    "city": "Zurich",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 76,
+   "days_left": 75,
    "deadline": "2027-02-16T22:59:59+00:00",
    "department": "",
    "employer": "Life Science Zurich Graduate School",
@@ -8838,7 +10107,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 107,
+   "days_left": 106,
    "deadline": "2027-03-19T22:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -8864,7 +10133,7 @@
    "breakdown": [],
    "city": "Fontainebleau",
    "country": "France",
-   "days_left": 112,
+   "days_left": 111,
    "deadline": "2027-03-24T22:59:59+00:00",
    "employer": "INSEAD",
    "employment_type": "",
@@ -8911,7 +10180,7 @@
    ],
    "city": "Esch-sur-Alzette",
    "country": "Luxembourg",
-   "days_left": 132,
+   "days_left": 131,
    "deadline": "2027-04-13T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -8937,7 +10206,7 @@
    "breakdown": [],
    "city": "Munich",
    "country": "Germany",
-   "days_left": 210,
+   "days_left": 209,
    "deadline": "2027-06-30T21:59:59+00:00",
    "employer": "International Max Planck Research School for Molecules of Life (IMPRS-ML)",
    "employment_type": "",
@@ -8994,7 +10263,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 156,
+   "days_left": 155,
    "deadline": "2027-05-07T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9018,37 +10287,10 @@
   },
   {
    "breakdown": [],
-   "city": "Luxembourg",
-   "contact": "",
-   "country": "Luxembourg",
-   "days_left": 189,
-   "deadline": "2027-06-09T21:59:59+00:00",
-   "department": "",
-   "employer": "University of Luxembourg",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-10-30T10:55:56+00:00",
-   "flags": [],
-   "id": "ap:249756",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-06-10T03:35:07+00:00",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD on economic analysis of migration/human mobility. Teach 1–3h/week. Req: MSc Economics + strong econometrics/data & causal inference. Full-time 36–48 months, €43,445.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral researcher in Economics",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/doctoral-researcher-in-economics/249756"
-  },
-  {
-   "breakdown": [],
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 196,
+   "days_left": 195,
    "deadline": "2027-06-16T21:59:59+00:00",
    "department": "",
    "employer": "Cologne Graduate School of Ageing Research (CGA)",
@@ -9075,7 +10317,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 240,
+   "days_left": 239,
    "deadline": "2027-07-30T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9102,7 +10344,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 240,
+   "days_left": 239,
    "deadline": "2027-07-30T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9129,7 +10371,7 @@
    "city": "Martinsried",
    "contact": "",
    "country": "Germany",
-   "days_left": 250,
+   "days_left": 249,
    "deadline": "2027-08-09T21:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School – Biological Intelligence (IMPRS-BI)",
@@ -9173,7 +10415,7 @@
    "city": "Saarbrücken",
    "contact": "",
    "country": "Germany",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "CS@max planck: The Max Planck Graduate Center for Computer and Information Science",
@@ -9217,7 +10459,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 275,
+   "days_left": 274,
    "deadline": "2027-09-03T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9244,7 +10486,7 @@
    "city": "Stuttgart",
    "contact": "",
    "country": "Germany",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2026-12-08T22:59:59+00:00",
    "department": "",
    "employer": "Max Planck Graduate Center for Quantum Materials",
@@ -9385,7 +10627,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 300,
+   "days_left": 299,
    "deadline": "2027-09-28T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9412,7 +10654,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 300,
+   "days_left": 299,
    "deadline": "2027-09-28T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9439,7 +10681,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 300,
+   "days_left": 299,
    "deadline": "2027-09-28T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9564,7 +10806,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 303,
+   "days_left": 302,
    "deadline": "2027-10-01T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9591,7 +10833,7 @@
    "city": "Berlin",
    "contact": "",
    "country": "Germany",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "German Institute for Economic Research (DIW Berlin)",
@@ -9651,55 +10893,10 @@
   },
   {
    "breakdown": [],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-10-30T11:04:28+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:253811",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-10-06T03:05:08+00:00",
-   "score": 0,
-   "source": "ap",
-   "summary": "4-year PhD in experimental nonlinear dynamics: build/operate coupled KPO networks (MEMS/circuits), map attractors & noise switching; electronics, signal processing, Python; publish.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Position in Experimental Nonlinear Dynamics and Nanomechanics",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/phd-position-in-experimental-nonlinear-dynamics-and-nanomechanics/253811"
-  },
-  {
-   "breakdown": [],
    "city": "Darmstadt",
    "contact": "",
    "country": "Germany",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "Fraunhofer SIT",
@@ -9726,7 +10923,7 @@
    "city": "Darmstadt",
    "contact": "",
    "country": "Germany",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "Fraunhofer SIT",
@@ -9765,7 +10962,7 @@
    "city": "Klosterneuburg",
    "contact": "",
    "country": "Austria",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T14:00:59+00:00",
    "department": "",
    "employer": "Institute of Science and Technology Austria (ISTA)",
@@ -9800,7 +10997,7 @@
    "breakdown": [],
    "city": "Örebro",
    "country": "Sweden",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "employer": "Örebro University",
    "employment_type": "",
@@ -9827,7 +11024,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 309,
+   "days_left": 308,
    "deadline": "2027-10-07T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9854,7 +11051,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 309,
+   "days_left": 308,
    "deadline": "2027-10-07T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -9925,7 +11122,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 35,
+   "days_left": 34,
    "deadline": "2027-01-06T22:59:59+00:00",
    "department": "",
    "employer": "European Synchrotron Radiation Facility (ESRF)",
@@ -9964,7 +11161,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "Centrum Wiskunde & Informatica (CWI)",
@@ -10000,7 +11197,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 22,
+   "days_left": 21,
    "deadline": "2026-12-24T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -10036,7 +11233,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 22,
+   "days_left": 21,
    "deadline": "2026-12-24T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -10072,7 +11269,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -10116,7 +11313,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 315,
+   "days_left": 314,
    "deadline": "2027-10-13T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -10155,7 +11352,7 @@
    "city": "Konstanz",
    "contact": "",
    "country": "Germany",
-   "days_left": 10,
+   "days_left": 9,
    "deadline": "2026-12-12T22:59:59+00:00",
    "department": "",
    "employer": "University of Konstanz",
@@ -10192,7 +11389,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 316,
+   "days_left": 315,
    "deadline": "2027-10-14T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -10228,7 +11425,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -10324,7 +11521,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -10368,7 +11565,7 @@
    "city": "Incheon",
    "contact": "",
    "country": "South Korea",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-20T14:59:59+00:00",
    "department": "",
    "employer": "Ghent University Global Campus",
@@ -10419,7 +11616,7 @@
    "city": "Berlin",
    "contact": "",
    "country": "Germany",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Berlin School of Economics",
@@ -10468,7 +11665,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -10517,7 +11714,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -10566,7 +11763,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -10604,7 +11801,7 @@
    "city": "Milan",
    "contact": "",
    "country": "Italy",
-   "days_left": 47,
+   "days_left": 46,
    "deadline": "2027-01-18T22:59:59+00:00",
    "department": "",
    "employer": "Bocconi University",
@@ -10634,63 +11831,6 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/bocconi-university/2026/phd-in-legal-studies/254452"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "microbiolog"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-10-30T11:13:08+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "fully funded",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:254482",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-10-26T11:05:08+00:00",
-   "score": 0,
-   "source": "ap",
-   "summary": "Fully funded 4-year PhD on alkaliphilic methanogenic archaea—growth limits, bioenergetics & methane biosignatures. Anaerobic cultivation/biochem; MSc required.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Position in Environmental Microbiology",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-position-in-environmental-microbiology/254482"
   },
   {
    "breakdown": [
@@ -10734,7 +11874,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -10779,7 +11919,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 330,
+   "days_left": 329,
    "deadline": "2027-10-28T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -10893,7 +12033,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 331,
+   "days_left": 330,
    "deadline": "2027-10-29T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -10951,7 +12091,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T23:00:00+00:00",
    "department": "Mechanical engineering (ME)",
    "employer": "Chalmers University of Technology",
@@ -11011,7 +12151,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 34,
+   "days_left": 33,
    "deadline": "2027-01-05T22:59:59+00:00",
    "department": "",
    "employer": "Max Planck Institute for Plant Breeding Research",
@@ -11123,7 +12263,7 @@
    "city": "Rotterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Erasmus University Rotterdam",
@@ -11161,7 +12301,7 @@
    "city": "Ilmenau",
    "contact": "",
    "country": "Germany",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "Ilmenau University of Technology",
@@ -11188,7 +12328,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -11224,7 +12364,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 337,
+   "days_left": 336,
    "deadline": "2027-11-04T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -11294,7 +12434,7 @@
    "city": "Stockholm",
    "contact": "Svetlana Ratynskaia svetlana.ratynskaia@ee.kth.se",
    "country": "Sweden",
-   "days_left": 22,
+   "days_left": 21,
    "deadline": "2026-12-24T23:59:59+00:00",
    "department": "PA-2026-3761",
    "employer": "KTH Royal Institute of Technology",
@@ -11376,7 +12516,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 75,
+   "days_left": 74,
    "deadline": "2027-02-15T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -11420,7 +12560,7 @@
    "city": "Graz",
    "contact": "",
    "country": "Austria",
-   "days_left": 9,
+   "days_left": 8,
    "deadline": "2026-12-11T22:59:59+00:00",
    "department": "",
    "employer": "University of Graz",
@@ -11502,7 +12642,7 @@
    "city": "Munich",
    "contact": "",
    "country": "Germany",
-   "days_left": 39,
+   "days_left": 38,
    "deadline": "2027-01-10T22:59:59+00:00",
    "department": "",
    "employer": "Helmholtz Zentrum München",
@@ -11538,7 +12678,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2026-12-05T22:59:59+00:00",
    "department": "",
    "employer": "Chalmers University of Technology",
@@ -11582,7 +12722,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -11609,7 +12749,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-20T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -11654,7 +12794,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -11690,7 +12830,7 @@
    "city": "Warsaw",
    "contact": "",
    "country": "Poland",
-   "days_left": 7,
+   "days_left": 6,
    "deadline": "2026-12-09T22:59:59+00:00",
    "department": "",
    "employer": "SWPS University",
@@ -11717,7 +12857,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -11744,7 +12884,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -11771,7 +12911,7 @@
    "city": "Kassel",
    "contact": "",
    "country": "Germany",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T22:59:59+00:00",
    "department": "",
    "employer": "University of Kassel",
@@ -11798,7 +12938,7 @@
    "city": "Lyon",
    "contact": "",
    "country": "France",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "emlyon business school Campus France",
@@ -11834,7 +12974,7 @@
    "city": "Örebro",
    "contact": "",
    "country": "Sweden",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "Örebro University",
@@ -11861,7 +13001,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "AMOLF",
@@ -11897,7 +13037,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 10,
+   "days_left": 9,
    "deadline": "2026-12-12T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -11931,7 +13071,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 9,
+   "days_left": 8,
    "deadline": "2026-12-11T23:59:59+00:00",
    "department": "Mechanical engineering (ME)",
    "employer": "Chalmers University of Technology",
@@ -11984,7 +13124,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T23:59:59+00:00",
    "department": "Mechanical engineering (ME)",
    "employer": "Chalmers University of Technology",
@@ -12051,7 +13191,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -12125,7 +13265,7 @@
    "city": "Antwerp",
    "contact": "",
    "country": "Belgium",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2026-12-08T22:59:59+00:00",
    "department": "",
    "employer": "University of Antwerp",
@@ -12164,7 +13304,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-15T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -12191,7 +13331,7 @@
    "city": "Jyväskylä",
    "contact": "",
    "country": "Finland",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2026-12-08T21:59:59+00:00",
    "department": "",
    "employer": "University of Jyväskylä",
@@ -12230,7 +13370,7 @@
    "city": "Oulu",
    "contact": "",
    "country": "Finland",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T21:59:59+00:00",
    "department": "",
    "employer": "University of Oulu",
@@ -12257,7 +13397,7 @@
    "city": "Bad Nauheim",
    "contact": "",
    "country": "Germany",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "IMPRS for Molecular Organ Biology",
@@ -12329,7 +13469,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2026-12-04T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -12427,7 +13567,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -12471,7 +13611,7 @@
    "city": "Frankfurt am Main",
    "contact": "",
    "country": "Germany",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-03T22:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School on Cellular Biophysics (IMPRS-CBP)",
@@ -12535,7 +13675,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 15,
+   "days_left": 14,
    "deadline": "2026-12-17T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -12554,7 +13694,7 @@
    "tier_name": "不相关",
    "title": "Research assistant position in mechano-immunology",
    "topic_score": 0,
-   "urgent": false,
+   "urgent": true,
    "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/research-assistant-position-in-mechano-immunology/255313"
   },
   {
@@ -12569,7 +13709,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -12635,7 +13775,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -12713,7 +13853,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -12790,7 +13930,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -12855,7 +13995,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -12933,7 +14073,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T23:59:59+00:00",
    "department": "Fysik och Astronomi",
    "employer": "Chalmers University of Technology",
@@ -13040,7 +14180,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 10,
+   "days_left": 9,
    "deadline": "2026-12-12T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -13067,7 +14207,7 @@
    "city": "L’Aquila",
    "contact": "",
    "country": "Italy",
-   "days_left": 41,
+   "days_left": 40,
    "deadline": "2027-01-12T14:00:59+00:00",
    "department": "",
    "employer": "Gran Sasso Science Institute",
@@ -13117,7 +14257,7 @@
    "city": "Berlin",
    "contact": "",
    "country": "Germany",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School for Infectious Diseases and Immunology (IMPRS-IDI)",
@@ -13161,7 +14301,7 @@
    "city": "Kristiansand",
    "contact": "",
    "country": "Norway",
-   "days_left": 37,
+   "days_left": 36,
    "deadline": "2027-01-08T22:59:59+00:00",
    "department": "",
    "employer": "University of Agder (UiA)",
@@ -13251,7 +14391,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 76,
+   "days_left": 75,
    "deadline": "2027-02-16T22:59:59+00:00",
    "department": "",
    "employer": "European Synchrotron Radiation Facility (ESRF)",
@@ -13290,7 +14430,7 @@
    "city": "Marburg",
    "contact": "",
    "country": "Germany",
-   "days_left": 60,
+   "days_left": 59,
    "deadline": "2027-01-31T22:59:59+00:00",
    "department": "",
    "employer": "Max Planck Institute for Terrestrial Microbiology",
@@ -13346,7 +14486,7 @@
    "city": "Erlangen",
    "contact": "",
    "country": "Germany",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Universitätsklinikum Erlangen",
@@ -13385,7 +14525,7 @@
    "city": "Erlangen",
    "contact": "",
    "country": "Germany",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Universitätsklinikum Erlangen",
@@ -13420,7 +14560,7 @@
    "city": "Graz",
    "contact": "",
    "country": "Austria",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T22:59:59+00:00",
    "department": "",
    "employer": "University of Graz",
@@ -13456,7 +14596,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-20T22:59:59+00:00",
    "department": "",
    "employer": "National Institute for Subatomic Physics (NIKHEF)",
@@ -13526,7 +14666,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 15,
+   "days_left": 14,
    "deadline": "2026-12-17T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -13556,7 +14696,7 @@
    "tier_name": "不相关",
    "title": "Doctoral student position in computational oncology: bulk and spatial omics in breast cancer",
    "topic_score": 5,
-   "urgent": false,
+   "urgent": true,
    "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doctoral-student-position-in-computational-oncology-bulk-and-spatial-omics-in-breast-cancer/255435"
   },
   {
@@ -13576,7 +14716,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 17,
+   "days_left": 16,
    "deadline": "2026-12-19T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -13647,7 +14787,7 @@
    "city": "Graz",
    "contact": "",
    "country": "Austria",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "University of Graz",
@@ -13674,7 +14814,7 @@
    "city": "Graz",
    "contact": "",
    "country": "Austria",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "University of Graz",
@@ -13710,7 +14850,7 @@
    "city": "Ghent",
    "contact": "",
    "country": "Belgium",
-   "days_left": 78,
+   "days_left": 77,
    "deadline": "2027-02-18T22:59:59+00:00",
    "department": "",
    "employer": "Ghent University",
@@ -13737,7 +14877,7 @@
    "city": "Zurich",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T22:59:59+00:00",
    "department": "",
    "employer": "ETH Zürich",
@@ -13785,7 +14925,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -13823,7 +14963,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -13861,7 +15001,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -13911,7 +15051,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -13973,7 +15113,7 @@
    "city": "Bergen",
    "contact": "",
    "country": "Norway",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "NHH Norwegian School of Economics",
@@ -14011,7 +15151,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2026-12-07T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -14074,7 +15214,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -14109,7 +15249,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T22:59:59+00:00",
    "department": "",
    "employer": "Karolinska Institutet",
@@ -14146,7 +15286,7 @@
    "city": "Basel",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 21,
+   "days_left": 20,
    "deadline": "2026-12-23T22:59:59+00:00",
    "department": "",
    "employer": "University of Basel",
@@ -14221,7 +15361,7 @@
    "city": "Eindhoven",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 11,
+   "days_left": 10,
    "deadline": "2026-12-13T22:59:59+00:00",
    "department": "",
    "employer": "Eindhoven University of Technology",
@@ -14273,7 +15413,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 21,
+   "days_left": 20,
    "deadline": "2026-12-23T23:59:59+00:00",
    "department": "Life sciences",
    "employer": "Chalmers University of Technology",
@@ -14320,7 +15460,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 58,
+   "days_left": 57,
    "deadline": "2027-01-29T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -14364,7 +15504,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 357,
+   "days_left": 356,
    "deadline": "2027-11-24T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14391,7 +15531,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 357,
+   "days_left": 356,
    "deadline": "2027-11-24T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14418,7 +15558,7 @@
    "city": "Joensuu",
    "contact": "",
    "country": "Finland",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2026-12-21T21:59:59+00:00",
    "department": "",
    "employer": "University of Eastern Finland",
@@ -14445,7 +15585,7 @@
    "city": "Sant Cugat",
    "contact": "",
    "country": "Spain",
-   "days_left": 51,
+   "days_left": 50,
    "deadline": "2027-01-22T22:59:59+00:00",
    "department": "",
    "employer": "Esade Business School",
@@ -14484,7 +15624,7 @@
    "city": "Antwerp",
    "contact": "",
    "country": "Belgium",
-   "days_left": 46,
+   "days_left": 45,
    "deadline": "2027-01-17T22:59:59+00:00",
    "department": "",
    "employer": "University of Antwerp",
@@ -14535,7 +15675,7 @@
    "city": "Antwerp",
    "contact": "",
    "country": "Belgium",
-   "days_left": 46,
+   "days_left": 45,
    "deadline": "2027-01-17T22:59:59+00:00",
    "department": "",
    "employer": "University of Antwerp",
@@ -14595,7 +15735,7 @@
    "city": "Leiden",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-04T22:59:59+00:00",
    "department": "",
    "employer": "Leiden University",
@@ -14643,7 +15783,7 @@
    "city": "Leiden",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 29,
+   "days_left": 28,
    "deadline": "2026-12-31T22:59:59+00:00",
    "department": "",
    "employer": "Leiden University",
@@ -14682,7 +15822,7 @@
    "city": "Vallendar",
    "contact": "",
    "country": "Germany",
-   "days_left": 84,
+   "days_left": 83,
    "deadline": "2027-02-24T22:59:59+00:00",
    "department": "",
    "employer": "WHU – Otto Beisheim School of Management",
@@ -14709,7 +15849,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2026-12-21T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -14736,7 +15876,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 359,
+   "days_left": 358,
    "deadline": "2027-11-26T22:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14799,7 +15939,7 @@
    "city": "Basel",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 24,
+   "days_left": 23,
    "deadline": "2026-12-26T22:59:59+00:00",
    "department": "",
    "employer": "University of Basel",
@@ -14856,7 +15996,7 @@
    "city": "Graz",
    "contact": "",
    "country": "Austria",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2026-12-18T22:59:59+00:00",
    "department": "",
    "employer": "University of Graz",
@@ -14906,7 +16046,7 @@
    "city": "Planegg",
    "contact": "",
    "country": "Germany",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-20T22:59:59+00:00",
    "department": "",
    "employer": "LMU Faculty of Biology",
@@ -14933,7 +16073,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 85,
+   "days_left": 84,
    "deadline": "2027-02-25T22:59:59+00:00",
    "department": "",
    "employer": "European Synchrotron Radiation Facility (ESRF)",
@@ -14960,7 +16100,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 15,
+   "days_left": 14,
    "deadline": "2026-12-17T22:59:59+00:00",
    "department": "",
    "employer": "University of Gothenburg",
@@ -14979,7 +16119,7 @@
    "tier_name": "不相关",
    "title": "Research Assistant for project about inorganic materials for biomarkers detection",
    "topic_score": 0,
-   "urgent": false,
+   "urgent": true,
    "url": "https://en.academicpositions.se/ad/university-of-gothenburg/2026/research-assistant-for-project-about-inorganic-materials-for-biomarkers-detection/255735"
   },
   {
@@ -15023,7 +16163,7 @@
    "city": "Uppsala",
    "contact": "",
    "country": "Sweden",
-   "days_left": 14,
+   "days_left": 13,
    "deadline": "2026-12-16T22:59:59+00:00",
    "department": "",
    "employer": "Uppsala University",
@@ -15102,7 +16242,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 39,
+   "days_left": 38,
    "deadline": "2027-01-10T23:59:59+00:00",
    "department": "Microtechnology and Nanoscience",
    "employer": "Chalmers University of Technology",
@@ -15148,7 +16288,7 @@
    "city": "Jyväskylä",
    "contact": "",
    "country": "Finland",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T21:59:59+00:00",
    "department": "",
    "employer": "University of Jyväskylä",
@@ -15187,7 +16327,7 @@
    "city": "Basel",
    "contact": "",
    "country": "Switzerland",
-   "days_left": 25,
+   "days_left": 24,
    "deadline": "2026-12-27T22:59:59+00:00",
    "department": "",
    "employer": "University of Basel",
@@ -15224,7 +16364,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 58,
+   "days_left": 57,
    "deadline": "2027-01-29T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -15268,7 +16408,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2026-12-08T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -15295,7 +16435,7 @@
    "city": "Nijmegen",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 68,
+   "days_left": 67,
    "deadline": "2027-02-08T22:59:59+00:00",
    "department": "",
    "employer": "Radboud University",
@@ -15331,7 +16471,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 34,
+   "days_left": 33,
    "deadline": "2027-01-05T22:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -15367,7 +16507,7 @@
    "city": "Hasselt",
    "contact": "",
    "country": "Belgium",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Hasselt University",
@@ -15418,7 +16558,7 @@
    "city": "Ghent",
    "contact": "",
    "country": "Belgium",
-   "days_left": 149,
+   "days_left": 148,
    "deadline": "2027-04-30T21:59:59+00:00",
    "department": "",
    "employer": "Ghent University",
@@ -15445,7 +16585,7 @@
    "city": "Louvain-la-Neuve",
    "contact": "",
    "country": "Belgium",
-   "days_left": 75,
+   "days_left": 74,
    "deadline": "2027-02-15T22:59:59+00:00",
    "department": "",
    "employer": "Université catholique de Louvain",
@@ -15732,7 +16872,7 @@
    "city": "Kristiansand",
    "contact": "",
    "country": "Norway",
-   "days_left": 49,
+   "days_left": 48,
    "deadline": "2027-01-20T22:59:59+00:00",
    "department": "",
    "employer": "University of Agder (UiA)",
@@ -15813,7 +16953,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 12,
+   "days_left": 11,
    "deadline": "2026-12-14T22:59:59+00:00",
    "department": "",
    "employer": "University of Cologne",
@@ -15840,7 +16980,7 @@
    "city": "Stockholm",
    "contact": "",
    "country": "Sweden",
-   "days_left": 44,
+   "days_left": 43,
    "deadline": "2027-01-15T22:59:59+00:00",
    "department": "",
    "employer": "Stockholm School of Economics (SSE)",
@@ -15883,7 +17023,7 @@
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 102,
+   "days_left": 101,
    "deadline": "2027-03-14T23:59:59+00:00",
    "department": "Microtechnology and Nanoscience",
    "employer": "Chalmers University of Technology",
@@ -15930,7 +17070,7 @@
    "city": "Ilmenau",
    "contact": "",
    "country": "Germany",
-   "days_left": 39,
+   "days_left": 38,
    "deadline": "2027-01-10T22:59:59+00:00",
    "department": "",
    "employer": "Ilmenau University of Technology",
@@ -15957,7 +17097,7 @@
    "city": "Stockholm",
    "contact": "Jonas Mårtensson jonas1@kth.se",
    "country": "Sweden",
-   "days_left": 8,
+   "days_left": 7,
    "deadline": "2026-12-10T23:59:59+00:00",
    "department": "PA-2026-3979",
    "employer": "KTH Royal Institute of Technology",
@@ -15988,6 +17128,935 @@
    "topic_score": 0,
    "urgent": true,
    "url": "https://www.kth.se/lediga-jobb/992343?l=en"
+  },
+  {
+   "also_posted_as": [
+    {
+     "id": "ap:255891",
+     "language": "de",
+     "title": "2 Wissenschaftliche Projektmitarbeiter:innen mit Doktorat (m/w/d)",
+     "url": "https://en.academicpositions.se/ad/university-graz/2026/2-wissenschaftliche-projektmitarbeiterinnen-mit-doktorat-mwd/255891"
+    }
+   ],
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 20,
+   "deadline": "2026-12-23T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:08:57+00:00",
+   "flags": [],
+   "id": "ap:255893",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:18:13+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "EU project on Giordano Bruno: research, geo-data analysis, workshops. PhD Italian lit/philosophy, Italian+English. 30h/wk, 1-year, €70.2k FTE.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "2 Research Project Assistants with doctorate (m/f/d)",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/2-research-project-assistants-with-doctorate-mfd/255893"
+  },
+  {
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 27,
+   "deadline": "2026-12-30T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:08:55+00:00",
+   "flags": [],
+   "id": "ap:255892",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:18:12+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "6-jährige Vollzeitstelle (40h) mit Doktorat: Forschung & Lehre zu Migration, Intersektionalität und Rassismus in der Erwachsenenbildung; Drittmittel, Publikationen. Ab €70.200/Jahr.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Universitätsassistent:in mit Doktorat (m/w/d)",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-mit-doktorat-mwd/255892"
+  },
+  {
+   "breakdown": [],
+   "city": "Tampere",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 17,
+   "deadline": "2026-12-20T21:59:59+00:00",
+   "department": "",
+   "employer": "Tampere University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:08+00:00",
+   "flags": [
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:255907",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T10:00:25+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "4-year funded PhD project on childhood loneliness & belonging. Use fNIRS, eye-tracking, physiology, VR and interaction observations. Requires Master’s; English + Finnish.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-lone-mind-from-social-needs-to-neural-signatures-understanding-childhood-loneliness/255907"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "quantum comput"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Tampere",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 46,
+   "deadline": "2027-01-18T21:59:59+00:00",
+   "department": "",
+   "employer": "Tampere University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:22+00:00",
+   "flags": [],
+   "id": "ap:255922",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T10:48:25+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD role developing/fabricating/characterizing VCSELs & mode-locked lasers for cryogenic quantum computing optical links. Cleanroom microfab, packaging, cryo testing; MSc, Python/MATLAB.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher (Advanced Microelectronics Packaging)",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-advanced-microelectronics-packaging/255922"
+  },
+  {
+   "breakdown": [],
+   "city": "Oulu",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 48,
+   "deadline": "2027-01-20T21:59:59+00:00",
+   "department": "",
+   "employer": "University of Oulu",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:37+00:00",
+   "flags": [],
+   "id": "ap:255936",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T14:32:06+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "3-year PhD on cascading climate risks in Arctic Finland: model water–energy–ecosystem impacts. Requires MSc, strong stats/data analysis, R/Python/Julia, fluent English.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher in Cascading Climate Risks in Arctic and Pan-Arctic: Cross-Sectoral Impacts, Interdependencies and Adaptation Pathways",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/doctoral-researcher-in-cascading-climate-risks-in-arctic-and-pan-arctic-cross-sectoral-impacts-interdependencies-and-adaptation-pathways/255936"
+  },
+  {
+   "breakdown": [],
+   "city": "Esch-sur-Alzette",
+   "contact": "",
+   "country": "Luxembourg",
+   "days_left": 364,
+   "deadline": "2027-12-02T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Luxembourg",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:09:38+00:00",
+   "flags": [],
+   "id": "ap:255937",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-02T14:34:13+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD researching energy justice in Luxembourg: interviews, participatory mapping/GIS + microsimulation of renewable policy impacts. Master’s in geography; French & English required.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral researcher in Energy Justice and Social Inequality",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/doctoral-researcher-in-energy-justice-and-social-inequality/255937"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "proteomic"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Diana Mahdessian diana.mahdessian@scilifelab.se Emma Lundberg emma.lundberg@scilifelab.se Ulrika Axelsson ulrika.axelsson@scilifelab.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2026-12-24T23:59:59+00:00",
+   "department": "PA-2026-3942",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:10:19+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991358",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Biotechnology We are looking for a highly motivated PhD student to join a research project at the intersection of spatial proteomics, genome engineering, advanced microscopy and artificial intelligence. The project aims to understand how genetic mutations alter the spatial organization of proteins within cells and how these changes affect cellular signalling and function.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Optical Pooled Screening of mutation driven signaling",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991358?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Torbjörn Bäck back@kth.se Mattias Blennow emb@kth.se Jens Bardarson bardarson@kth.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2026-12-24T23:59:59+00:00",
+   "department": "PA-2026-4014",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:11:17+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993033",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Physics We are recruiting a doctoral student to work on a new project in the field of applied nuclear physics / detector physics. The project is funded by the Swedish Radiation Safety Authority (SSM) and focuses on preparedness for various scenarios involving the potential dispersal of large quantities of radioactive material. Specifically, the research concerns the use of UAVs (such as drones) equipped with detectors to rapidly map the distribution of radioactive material over a large area, as well as the expected dose rates for individuals in that ar",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in applied nuclear physics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993033?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Kathlén Kohn kathlen@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-3969",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:11:26+00:00",
+   "flags": [
+    {
+     "hits": [
+      "wasp"
+     ],
+     "label": "named-group",
+     "name": "目标组",
+     "severity": "good"
+    },
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991966",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Mathematics A PhD position at the intersection of algebraic geometry and neural network theory under the supervision of Kathlén Kohn is announced. The position is a full-time, starting as soon as possible in 2027. The successful candidate will be part of Kathlén Kohn's vibrant research group on Algebraic Geometry in Data Science and AI , consisting of 2 postdoctoral researchers and 4 PhD students, and several co-advised PhD students. The position is funded by WASP and comes with generous travel funds and networking opportunities. The student will be enr",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in mathematics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991966?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Daniel Söderberg dansod@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-3999",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:38+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992780",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Chemical Science and Engineering Would you like to advance our understanding of nitrocellulose and help strengthen Sweden’s expertise in this field? We are recruiting doctoral students to the Svenskt Krut competence centre at KTH, where academia, government agencies and industry collaborate to strengthen Sweden’s capabilities in nitrocellulose (NC).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral students in the processing and characterisation of nitrocellulose",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992780?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "architecture"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Magnus Wålinder magnus.walinder@byv.kth.se Roberto Crocetti crocetti@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-4011",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:40+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992917",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Civil and Architectural Engineering with specialization in Building Materials The position is related to an EU project to research the use of lower-engineered wood into architectural structures. The current design practices favour the use of highly processed wood products (EWPs) that are narrowly optimized solutions serving as substitute to more carbon-intensive materials like concrete or steel. Yet the intricacy between climate and resource crisis calls for a more holistic and refined approach. The project promotes a fluid architecture fostering the as",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate) in connection techniques for timber structures",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992917?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "quantum comput"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Stefano Markidis markidis@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-4027",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:52+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993259",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science Fault-tolerant quantum computers need classical decoders that keep pace with quantum measurements. This PhD will develop new decoding algorithms for quantum error correction and fast implementations on graphics processing units (GPUs) and high-performance computing (HPC) systems.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in quantum error correction",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993259?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Lorenz Roth lorenzr@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3964",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:04+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991840",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Electrical Engineering Project title: Jupiter moon Ganymede’s aurora and atmosphere",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in space physics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991840?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Zuheir Barsoum zuheir@kth.se",
+   "country": "Sweden",
+   "days_left": 38,
+   "deadline": "2027-01-10T23:59:59+00:00",
+   "department": "PA-2026-3983",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:19+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992415",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Solid Mechanics Join our groundbreaking research project, PREDWISE (Precision Reliability through Digital Weld Inspection for Structural Efficiency), which aims to improve aerospace structures through innovative digital weld inspection techniques. The project is part of “Strengthening Swedish Aeronautical Research and Innovation – NFFP8”.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Material and structural mechanics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992415?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Sara Zahedi +4687906228 sara.zahedi@math.kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3975",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:10+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992167",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Applied and Computational Mathematics The aim of this project is to develop, implement, and analyse new finite element methods for solving stochastic partial differential equations in complex and time-dependent domains. The focus is on so-called cut finite element methods, in which the computational mesh does not need to conform to the geometry of the domain or its moving boundary.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in applied and computational mathematics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992167?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Fredrik Lundell frlu@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3984",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:13+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992430",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Engineering mechanics In this project we will combine experiments, theory, simulations and data driven methods/AI to study the behavior of slender nanoparticles in flowing media. The work aims to develop technologies for assembly of nanostructured materials using nanofibers from primarily cellulose and/or protein. We work towards different applications from food to functional (active or passive) engineering materials. The materials can, in turn, enable completely new possibilities or replace less sustainable alternatives.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in fluid mechanics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992430?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "genomic"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Golnaz Taheri golnazt@kth.se",
+   "country": "Sweden",
+   "days_left": 35,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "PA-2026-3998",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:13:24+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992716",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science In the Taheri lab , we are looking a highly motivated and ambitious PhD candidate to join  and contribute to cutting-edge research in machine learning and deep learning. This is a fully funded PhD position within the Machine Learning research group at KTH’s Department of Computational Science and Technology, supported by a Swedish Research Council grant. The successful candidate will also become part of the SciLifeLab community, Sweden’s leading research infrastructure for life sciences.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in machine learning for cancer genomics",
+   "topic_score": 10,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992716?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Shahab Mirjalili msey@kth.se",
+   "country": "Sweden",
+   "days_left": 36,
+   "deadline": "2027-01-08T23:59:59+00:00",
+   "department": "PA-2026-3970",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:13+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992001",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject:  Engineering Mechanics The Department of Engineering Mechanics at KTH seeks a doctoral student with a strong background in fluid mechanics, numerical methods, and programming to join the MultiphysX Flow Lab, led by Assistant Professor Shahab Mirjalili. The doctoral student will develop physical models, numerical methods, and high-performance computing software to study multiphase flows, including gas–liquid–solid interactions and interfacial transport.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in computational fluid dynamics for multiphase systems",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992001?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Shahab Mirjalili msey@kth.se",
+   "country": "Sweden",
+   "days_left": 36,
+   "deadline": "2027-01-08T23:59:59+00:00",
+   "department": "PA-2026-4074",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:14:15+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:994064",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Engineering Mechanics The Department of Engineering Mechanics at KTH is seeking a highly motivated doctoral student to develop advanced numerical methods and high-performance computing tools for multiphase flows. The position is part of the MultiNeko project, funded by the Swedish e-Science Research Centre (SeRC), which aims to extend Neko, an open-source, high-performance CFD solver, to simulate flows involving multiple fluid phases.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in high-performance computing for multiphase flows",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/994064?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Magdalena Malecka malecka2@kth.se",
+   "country": "Sweden",
+   "days_left": 62,
+   "deadline": "2027-02-03T23:59:59+00:00",
+   "department": "PA-2026-3967",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:45+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991922",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Philosophy The doctoral student will contribute to the project “Encoded Knowledge: Epistemology of Computer Technology in Modern Economics” (ENCODED). ENCODED puts the focus on computer technology at the center of the philosophical analyses of economics to achieve substantial breakthroughs in understanding modern economics. While many philosophical discussions focus on the tools used in economic research - models, experiments, econometric techniques – they overlook the fact that these tools are employed by relying on computer technologies, such as softw",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in philosophy",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991922?l=en"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
