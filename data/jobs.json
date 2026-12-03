@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 369,
+  "on_board": 373,
   "tier_A": 0,
   "tier_B": 2,
   "tier_C": 11,
-  "tier_D": 356,
+  "tier_D": 360,
   "urgent": 80
  },
- "generated_at": "2026-12-03T07:15:53+00:00",
+ "generated_at": "2026-12-03T17:16:21+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -3286,7 +3286,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 53,
+   "days_left": 52,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -3722,7 +3722,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 13,
+   "days_left": 12,
    "deadline": "2026-12-16T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -4279,6 +4279,77 @@
   {
    "breakdown": [
     {
+     "applied": 3.1,
+     "factor": 0.12,
+     "hits": [
+      "formal verification"
+     ],
+     "kind": "topic",
+     "label": "core-safe-control",
+     "note": "正文 2 次；robotics 语境 ×0.4",
+     "weight": 26,
+     "where": "body"
+    },
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Marco Chiesa mchiesa@kth.se",
+   "country": "Sweden",
+   "days_left": 43,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "PA-2026-4002",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T17:16:11+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992801",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 5,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science AI is increasingly shaping software and hardware development, from everyday apps to the infrastructure behind the Internet and large-scale AI systems. This raises a critical question: how can we trust AI-generated code when a single subtle bug could undermine an entire system’s security or reliability?",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in verifiable AI-generated computing systems",
+   "topic_score": 5,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992801?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 3.0,
      "factor": 0.3,
      "hits": [
@@ -4541,7 +4612,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 1,
+   "days_left": 0,
    "deadline": "2026-12-04T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5646,65 +5717,6 @@
   {
    "breakdown": [
     {
-     "applied": 3.0,
-     "factor": 0.75,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "摘要",
-     "weight": 4,
-     "where": "summary"
-    }
-   ],
-   "city": "Stockholm",
-   "contact": "Eva Malmström Jonsson mavem@kth.se",
-   "country": "Sweden",
-   "days_left": 28,
-   "deadline": "2026-12-31T23:59:59+00:00",
-   "department": "PA-2026-4209",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-03T07:12:54+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "employed as a doctoral student"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "kth:994070",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-03T23:59:59+00:00",
-   "score": 3,
-   "source": "kth",
-   "summary": "Project description Third-cycle subject: Chemical Science The doctoral position is part of AGRIPOLYS, a newly funded Marie Skłodowska-Curie Actions Doctoral Network (MSCA DN) bringing together leading European universities and industrial partners in polymer science, environmental science, plant biology and agricultural technologies.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in Fibre and polymer science",
-   "topic_score": 3,
-   "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/994070?l=en"
-  },
-  {
-   "breakdown": [
-    {
      "applied": 1.6,
      "factor": 0.06,
      "hits": [
@@ -5772,6 +5784,65 @@
    "topic_score": 3,
    "urgent": false,
    "url": "https://www.kth.se/lediga-jobb/996608?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 3.0,
+     "factor": 0.75,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "摘要",
+     "weight": 4,
+     "where": "summary"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Eva Malmström Jonsson mavem@kth.se",
+   "country": "Sweden",
+   "days_left": 28,
+   "deadline": "2026-12-31T23:59:59+00:00",
+   "department": "PA-2026-4209",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:54+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:994070",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 3,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Chemical Science The doctoral position is part of AGRIPOLYS, a newly funded Marie Skłodowska-Curie Actions Doctoral Network (MSCA DN) bringing together leading European universities and industrial partners in polymer science, environmental science, plant biology and agricultural technologies.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Fibre and polymer science",
+   "topic_score": 3,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/994070?l=en"
   },
   {
    "breakdown": [
@@ -6233,7 +6304,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -7874,6 +7945,77 @@
   {
    "breakdown": [
     {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Patrik Hilber hilber@kth.se",
+   "country": "Sweden",
+   "days_left": 39,
+   "deadline": "2027-01-11T23:59:59+00:00",
+   "department": "PA-2026-4236",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T17:16:03+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:995041",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 2,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Electrical Engineering How do we build power grids that withstand extreme weather, cyberattacks and a rapidly changing world, while enabling the energy transition? You can help answer that question as a doctoral student in the competence centre READY (Robust Electric grids in A DYnamic environment), in Swedish REDO (Robusta elnät i en dynamisk omvärld).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral students in robust power grids for the competence centre READY",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/995041?l=en"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 1.2,
      "factor": 0.3,
      "hits": [
@@ -8369,7 +8511,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -8409,7 +8551,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -8449,7 +8591,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -8489,7 +8631,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -8529,7 +8671,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -9162,7 +9304,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 18,
+   "days_left": 17,
    "deadline": "2026-12-21T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -10768,7 +10910,7 @@
    "city": "Florence",
    "contact": "",
    "country": "Italy",
-   "days_left": 43,
+   "days_left": 42,
    "deadline": "2027-01-15T13:00:59+00:00",
    "department": "",
    "employer": "European University Institute (EUI)",
@@ -10962,7 +11104,7 @@
    "city": "Klosterneuburg",
    "contact": "",
    "country": "Austria",
-   "days_left": 36,
+   "days_left": 35,
    "deadline": "2027-01-08T14:00:59+00:00",
    "department": "",
    "employer": "Institute of Science and Technology Austria (ISTA)",
@@ -11565,7 +11707,7 @@
    "city": "Incheon",
    "contact": "",
    "country": "South Korea",
-   "days_left": 17,
+   "days_left": 16,
    "deadline": "2026-12-20T14:59:59+00:00",
    "department": "",
    "employer": "Ghent University Global Campus",
@@ -12006,7 +12148,7 @@
    "city": "Grenoble",
    "contact": "",
    "country": "France",
-   "days_left": 87,
+   "days_left": 86,
    "deadline": "2027-02-28T12:00:59+00:00",
    "department": "",
    "employer": "Université Grenoble Alpes",
@@ -14207,7 +14349,7 @@
    "city": "L’Aquila",
    "contact": "",
    "country": "Italy",
-   "days_left": 40,
+   "days_left": 39,
    "deadline": "2027-01-12T14:00:59+00:00",
    "department": "",
    "employer": "Gran Sasso Science Institute",
@@ -17093,43 +17235,6 @@
    "url": "https://en.academicpositions.se/ad/ilmenau-university-of-technology/2026/wissenschaftliche-r-mitarbeiter-in-doktorand-in-w-m-d/255887"
   },
   {
-   "breakdown": [],
-   "city": "Stockholm",
-   "contact": "Jonas Mårtensson jonas1@kth.se",
-   "country": "Sweden",
-   "days_left": 7,
-   "deadline": "2026-12-10T23:59:59+00:00",
-   "department": "PA-2026-3979",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Special fixed-term employment",
-   "expired": false,
-   "first_seen": "2026-11-19T15:43:39+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "kth:992343",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-11-19T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Job description We are now seeking a research assistant for a paid, fixed-term position lasting 6 months at KTH’s Department of Decision and Control Systems. We welcome applications from people in the beginning of their career who wish to contribute to research projects, for example through laboratory work, compilation of experimental data, and other related tasks. Qualifications",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research assistant in decision and control systems",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://www.kth.se/lediga-jobb/992343?l=en"
-  },
-  {
    "also_posted_as": [
     {
      "id": "ap:255891",
@@ -17452,222 +17557,6 @@
   {
    "breakdown": [],
    "city": "Stockholm",
-   "contact": "Kathlén Kohn kathlen@kth.se",
-   "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2026-12-28T23:59:59+00:00",
-   "department": "PA-2026-3969",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-03T07:11:26+00:00",
-   "flags": [
-    {
-     "hits": [
-      "wasp"
-     ],
-     "label": "named-group",
-     "name": "目标组",
-     "severity": "good"
-    },
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "employed as a doctoral student"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "kth:991966",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-03T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Project description Third-cycle subject: Mathematics A PhD position at the intersection of algebraic geometry and neural network theory under the supervision of Kathlén Kohn is announced. The position is a full-time, starting as soon as possible in 2027. The successful candidate will be part of Kathlén Kohn's vibrant research group on Algebraic Geometry in Data Science and AI , consisting of 2 postdoctoral researchers and 4 PhD students, and several co-advised PhD students. The position is funded by WASP and comes with generous travel funds and networking opportunities. The student will be enr",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in mathematics",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/991966?l=en"
-  },
-  {
-   "breakdown": [],
-   "city": "Stockholm",
-   "contact": "Daniel Söderberg dansod@kth.se",
-   "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2026-12-28T23:59:59+00:00",
-   "department": "PA-2026-3999",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-03T07:12:38+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "employed as a doctoral student"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "kth:992780",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-03T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Project description Third-cycle subject: Chemical Science and Engineering Would you like to advance our understanding of nitrocellulose and help strengthen Sweden’s expertise in this field? We are recruiting doctoral students to the Svenskt Krut competence centre at KTH, where academia, government agencies and industry collaborate to strengthen Sweden’s capabilities in nitrocellulose (NC).",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral students in the processing and characterisation of nitrocellulose",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/992780?l=en"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "architecture"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Stockholm",
-   "contact": "Magnus Wålinder magnus.walinder@byv.kth.se Roberto Crocetti crocetti@kth.se",
-   "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2026-12-28T23:59:59+00:00",
-   "department": "PA-2026-4011",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-03T07:12:40+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "employed as a doctoral student"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "kth:992917",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-03T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Project description Third-cycle subject: Civil and Architectural Engineering with specialization in Building Materials The position is related to an EU project to research the use of lower-engineered wood into architectural structures. The current design practices favour the use of highly processed wood products (EWPs) that are narrowly optimized solutions serving as substitute to more carbon-intensive materials like concrete or steel. Yet the intricacy between climate and resource crisis calls for a more holistic and refined approach. The project promotes a fluid architecture fostering the as",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student (licentiate) in connection techniques for timber structures",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/992917?l=en"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "quantum comput"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Stockholm",
-   "contact": "Stefano Markidis markidis@kth.se",
-   "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2026-12-28T23:59:59+00:00",
-   "department": "PA-2026-4027",
-   "employer": "KTH Royal Institute of Technology",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-03T07:12:52+00:00",
-   "flags": [
-    {
-     "hits": [
-      "kth",
-      "royal institute of technology"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "employed as a doctoral student"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "kth:993259",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-03T23:59:59+00:00",
-   "score": 0,
-   "source": "kth",
-   "summary": "Project description Third-cycle subject: Computer Science Fault-tolerant quantum computers need classical decoders that keep pace with quantum measurements. This PhD will develop new decoding algorithms for quantum error correction and fast implementations on graphics processing units (GPUs) and high-performance computing (HPC) systems.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in quantum error correction",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/993259?l=en"
-  },
-  {
-   "breakdown": [],
-   "city": "Stockholm",
    "contact": "Lorenz Roth lorenzr@kth.se",
    "country": "Sweden",
    "days_left": 35,
@@ -17923,6 +17812,268 @@
   {
    "breakdown": [],
    "city": "Stockholm",
+   "contact": "Magdalena Malecka malecka2@kth.se",
+   "country": "Sweden",
+   "days_left": 62,
+   "deadline": "2027-02-03T23:59:59+00:00",
+   "department": "PA-2026-3967",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:15:45+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991922",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Philosophy The doctoral student will contribute to the project “Encoded Knowledge: Epistemology of Computer Technology in Modern Economics” (ENCODED). ENCODED puts the focus on computer technology at the center of the philosophical analyses of economics to achieve substantial breakthroughs in understanding modern economics. While many philosophical discussions focus on the tools used in economic research - models, experiments, econometric techniques – they overlook the fact that these tools are employed by relying on computer technologies, such as softw",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in philosophy",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991922?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Kathlén Kohn kathlen@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-3969",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:11:26+00:00",
+   "flags": [
+    {
+     "hits": [
+      "wasp"
+     ],
+     "label": "named-group",
+     "name": "目标组",
+     "severity": "good"
+    },
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:991966",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Mathematics A PhD position at the intersection of algebraic geometry and neural network theory under the supervision of Kathlén Kohn is announced. The position is a full-time, starting as soon as possible in 2027. The successful candidate will be part of Kathlén Kohn's vibrant research group on Algebraic Geometry in Data Science and AI , consisting of 2 postdoctoral researchers and 4 PhD students, and several co-advised PhD students. The position is funded by WASP and comes with generous travel funds and networking opportunities. The student will be enr",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in mathematics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/991966?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Daniel Söderberg dansod@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-3999",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:38+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992780",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Chemical Science and Engineering Would you like to advance our understanding of nitrocellulose and help strengthen Sweden’s expertise in this field? We are recruiting doctoral students to the Svenskt Krut competence centre at KTH, where academia, government agencies and industry collaborate to strengthen Sweden’s capabilities in nitrocellulose (NC).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral students in the processing and characterisation of nitrocellulose",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992780?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "architecture"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Magnus Wålinder magnus.walinder@byv.kth.se Roberto Crocetti crocetti@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-4011",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:40+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:992917",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Civil and Architectural Engineering with specialization in Building Materials The position is related to an EU project to research the use of lower-engineered wood into architectural structures. The current design practices favour the use of highly processed wood products (EWPs) that are narrowly optimized solutions serving as substitute to more carbon-intensive materials like concrete or steel. Yet the intricacy between climate and resource crisis calls for a more holistic and refined approach. The project promotes a fluid architecture fostering the as",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student (licentiate) in connection techniques for timber structures",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/992917?l=en"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "quantum comput"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Stockholm",
+   "contact": "Stefano Markidis markidis@kth.se",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2026-12-28T23:59:59+00:00",
+   "department": "PA-2026-4027",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T07:12:52+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:993259",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Computer Science Fault-tolerant quantum computers need classical decoders that keep pace with quantum measurements. This PhD will develop new decoding algorithms for quantum error correction and fast implementations on graphics processing units (GPUs) and high-performance computing (HPC) systems.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in quantum error correction",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/993259?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
    "contact": "Shahab Mirjalili msey@kth.se",
    "country": "Sweden",
    "days_left": 36,
@@ -18015,15 +18166,15 @@
   {
    "breakdown": [],
    "city": "Stockholm",
-   "contact": "Magdalena Malecka malecka2@kth.se",
+   "contact": "David Rydh dary@kth.se Erik Lindgren eriklin@math.kth.se Liam Solus solus@kth.se",
    "country": "Sweden",
-   "days_left": 62,
-   "deadline": "2027-02-03T23:59:59+00:00",
-   "department": "PA-2026-3967",
+   "days_left": 36,
+   "deadline": "2027-01-08T23:59:59+00:00",
+   "department": "PA-2026-3985",
    "employer": "KTH Royal Institute of Technology",
    "employment_type": "Temporary position",
    "expired": false,
-   "first_seen": "2026-12-03T07:15:45+00:00",
+   "first_seen": "2026-12-03T17:16:02+00:00",
    "flags": [
     {
      "hits": [
@@ -18044,19 +18195,102 @@
      "severity": "good"
     }
    ],
-   "id": "kth:991922",
+   "id": "kth:992443",
    "language": "en",
    "position_type": "phd",
    "posted": "2026-12-03T23:59:59+00:00",
    "score": 0,
    "source": "kth",
-   "summary": "Project description Third-cycle subject: Philosophy The doctoral student will contribute to the project “Encoded Knowledge: Epistemology of Computer Technology in Modern Economics” (ENCODED). ENCODED puts the focus on computer technology at the center of the philosophical analyses of economics to achieve substantial breakthroughs in understanding modern economics. While many philosophical discussions focus on the tools used in economic research - models, experiments, econometric techniques – they overlook the fact that these tools are employed by relying on computer technologies, such as softw",
+   "summary": "Project description Third-cycle subject: Mathematics KTH is now opening total of 4 doctoral positions within mathematics.",
    "tier": "D",
    "tier_name": "不相关",
-   "title": "Doctoral student in philosophy",
+   "title": "Doctoral students in Mathematics",
    "topic_score": 0,
    "urgent": false,
-   "url": "https://www.kth.se/lediga-jobb/991922?l=en"
+   "url": "https://www.kth.se/lediga-jobb/992443?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Jonas Mårtensson jonas1@kth.se",
+   "country": "Sweden",
+   "days_left": 7,
+   "deadline": "2026-12-10T23:59:59+00:00",
+   "department": "PA-2026-3979",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Special fixed-term employment",
+   "expired": false,
+   "first_seen": "2026-11-19T15:43:39+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "kth:992343",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-11-19T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Job description We are now seeking a research assistant for a paid, fixed-term position lasting 6 months at KTH’s Department of Decision and Control Systems. We welcome applications from people in the beginning of their career who wish to contribute to research projects, for example through laboratory work, compilation of experimental data, and other related tasks. Qualifications",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research assistant in decision and control systems",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://www.kth.se/lediga-jobb/992343?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "Francesca Pennacchietti frapen@kth.se",
+   "country": "Sweden",
+   "days_left": 39,
+   "deadline": "2027-01-11T23:59:59+00:00",
+   "department": "PA-2026-4165",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-03T17:16:07+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "employed as a doctoral student"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "kth:996559",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-03T23:59:59+00:00",
+   "score": 0,
+   "source": "kth",
+   "summary": "Project description Third-cycle subject: Biological physics How do proteins move, organise and interact inside living cells? In this doctoral project, you will develop optical methods to observe and quantify these processes at the nanoscale. You will combine live-cell super-resolution fluorescence microscopy with cryogenic imaging to relate the behaviour of specific proteins in living cells to the detailed cellular structures revealed by cryo-electron tomography.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in biophysical methods for correlative imaging",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://www.kth.se/lediga-jobb/996559?l=en"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",

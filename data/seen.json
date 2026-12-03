@@ -14974,6 +14974,12 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15104"
  },
+ "chalmers:15114": {
+  "first_seen": "2026-12-03T17:15:50+00:00",
+  "skipped": "listed-type:professor",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15114"
+ },
  "chalmers:15115": {
   "first_seen": "2026-10-30T11:15:22+00:00",
   "source": "chalmers",
@@ -15725,6 +15731,11 @@
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/992430?l=en"
  },
+ "kth:992443": {
+  "first_seen": "2026-12-03T17:16:02+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/992443?l=en"
+ },
  "kth:992451": {
   "first_seen": "2026-12-03T07:13:14+00:00",
   "source": "kth",
@@ -15755,6 +15766,11 @@
   "first_seen": "2026-12-03T07:12:38+00:00",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/992780?l=en"
+ },
+ "kth:992801": {
+  "first_seen": "2026-12-03T17:16:11+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/992801?l=en"
  },
  "kth:992882": {
   "first_seen": "2026-11-20T15:25:06+00:00",
@@ -15866,6 +15882,11 @@
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/994829?l=en"
  },
+ "kth:995041": {
+  "first_seen": "2026-12-03T17:16:03+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/995041?l=en"
+ },
  "kth:995260": {
   "first_seen": "2026-11-27T16:37:00+00:00",
   "skipped": "listed-type:engineer",
@@ -15895,9 +15916,19 @@
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/995953?l=en"
  },
+ "kth:996559": {
+  "first_seen": "2026-12-03T17:16:07+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/996559?l=en"
+ },
  "kth:996608": {
   "first_seen": "2026-12-03T07:15:42+00:00",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/996608?l=en"
+ },
+ "kth:997855": {
+  "first_seen": "2026-12-03T17:16:00+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/997855?l=en"
  }
 }
