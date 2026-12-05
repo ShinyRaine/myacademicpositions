@@ -11483,6 +11483,11 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/ethical-societal-and-clinical-implementation-challenges-of-bioengineered-muscle/255296"
  },
+ "ap:255297": {
+  "first_seen": "2026-12-05T15:33:24+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/international-max-planck-research-school-on-cellular-biophysics-imprs-cbp/2026/phd-positions-at-international-max-planck-research-school-on-cellular-biophysics/255297"
+ },
  "ap:255301": {
   "first_seen": "2026-11-19T15:42:19+00:00",
   "source": "ap",
@@ -15420,6 +15425,11 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256043"
  },
+ "ap:256044": {
+  "first_seen": "2026-12-05T15:33:26+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/iese-business-school/2026/fully-funded-phd-in-management/256044"
+ },
  "ap:256045": {
   "first_seen": "2026-12-04T14:49:35+00:00",
   "source": "ap",
@@ -15469,6 +15479,27 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-assistant-post-doc-all-genders-40-hoursweek-limited-to-5-years-institute-of-theoretical-physics/256053"
  },
+ "ap:256054": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/three-assistant-professors-in-cybersecurity-and-ai/256054"
+ },
+ "ap:256055": {
+  "first_seen": "2026-12-05T15:33:29+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/mitarbeiterin-wmd-postservice-tuv2612-01-abteilung-54-infrastrukturelles-gebaudemanagement/256055"
+ },
+ "ap:256056": {
+  "first_seen": "2026-12-05T15:33:30+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/teamleitung-wmd-lager-und-logistik-tuv2612-02-abteilung-54-infrastrukturelles-gebaudemanagement/256056"
+ },
+ "ap:256058": {
+  "first_seen": "2026-12-05T15:33:32+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/leiden-university/2026/lugo-student-assistent-communicatie-02-fte/256058"
+ },
  "ap:256059": {
   "first_seen": "2026-12-04T14:46:16+00:00",
   "skipped": "listed-type:professor",
@@ -15502,6 +15533,294 @@
   "first_seen": "2026-12-04T14:49:46+00:00",
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/doctoral-student-in-innovation-and-transition-studies-with-a-focus-on-the-political-dynamics-of-multi-system-interactions/256064"
+ },
+ "ap:256065": {
+  "first_seen": "2026-12-05T15:33:34+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doctoral-students-in-robust-power-grids-for-the-competence-centre-ready/256065"
+ },
+ "ap:256066": {
+  "first_seen": "2026-12-05T15:33:36+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doctoral-student-in-biophysical-methods-for-correlative-imaging/256066"
+ },
+ "ap:256067": {
+  "first_seen": "2026-12-05T15:33:38+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/amanuens-for-the-division-of-energy-system-at-the-department-of-energy-technology/256067"
+ },
+ "ap:256068": {
+  "first_seen": "2026-12-05T15:33:40+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorander-inom-robusta-elnat-for-kompetenscentrum-readyredo/256068"
+ },
+ "ap:256069": {
+  "first_seen": "2026-12-05T15:33:43+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-biofysiska-metoder-for-korrelativ-mikroskopi/256069"
+ },
+ "ap:256070": {
+  "first_seen": "2026-12-05T15:33:45+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/amanuens-for-avd-energisystem-institutionen-for-energiteknik/256070"
+ },
+ "ap:256071": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/postdoctoral-scholarship-in-chat-pet-tracer-development-and-molecular-imaging-for-neurodegenerative-diseases-with-a-focus-on-alzheimers-disease-and-als-scholarship/256071"
+ },
+ "ap:256072": {
+  "first_seen": "2026-12-05T15:33:47+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/research-assistant-with-a-focus-on-molecular-mechanism-underlying-alpha-gal-syndrome/256072"
+ },
+ "ap:256073": {
+  "first_seen": "2026-12-05T15:33:49+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/forskningsassistent-med-inriktning-mot-de-molekylara-mekanismerna-bakom-alfa-gal-syndrom/256073"
+ },
+ "ap:256074": {
+  "first_seen": "2026-12-05T15:33:51+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-assistant-prae-doc-all-genders-40-hoursweek-limited-to-4-years-institute-of-logic-and-computation/256074"
+ },
+ "ap:256075": {
+  "first_seen": "2026-12-05T15:33:53+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-assistant-prae-doc-all-genders-30-hoursweek-limited-to-1-year-with-the-option-to-extend-institute-of-analysis-and-scientific-computing/256075"
+ },
+ "ap:256076": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-professor-all-genders-specialist-field-of-data-driven-measurement-systems-faculty-for-electrical-engineering-and-information-technology/256076"
+ },
+ "ap:256077": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-professor-all-genders-for-the-specialist-field-of-steel-and-composite-structures-faculty-of-civil-and-environmental-engineering/256077"
+ },
+ "ap:256078": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/assistant-associate-and-full-professors-in-artificial-intelligence/256078"
+ },
+ "ap:256079": {
+  "first_seen": "2026-12-05T15:33:54+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/referentin-wmd-fur-zukunftsfahiges-lehren-und-lernen-tuv2612-04-prorektorat-fur-lehre-und-studium-plattform-fur-lehren-und-lernen/256079"
+ },
+ "ap:256080": {
+  "first_seen": "2026-12-05T15:33:56+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/research-and-development-specialist-in-ai/256080"
+ },
+ "ap:256081": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/institut-mines-t-l-com/2026/postdoctoral-researcher-in-robotics-and-computer-vision/256081"
+ },
+ "ap:256082": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/institut-mines-t-l-com/2026/post-doctorat-en-robotique-et-vision-par-ordinateur-cdd-24-mois/256082"
+ },
+ "ap:256083": {
+  "first_seen": "2026-12-05T15:33:58+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/wetenschappelijk-medewerker-gezondheidseconomie/256083"
+ },
+ "ap:256084": {
+  "first_seen": "2026-12-05T15:34:00+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/orebro-university/2026/doktorand-i-sociologi/256084"
+ },
+ "ap:256085": {
+  "first_seen": "2026-12-05T15:34:02+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/phd-in-educational-sciences-digital-innovations-in-higher-education/256085"
+ },
+ "ap:256086": {
+  "first_seen": "2026-12-05T15:34:04+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoraat-in-de-pedagogische-wetenschappen-digitale-innovaties-in-het-hoger-onderwijs/256086"
+ },
+ "ap:256087": {
+  "first_seen": "2026-12-05T15:34:06+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoral-fellowship-on-portable-ptychographic-microscope-for-overpaint-and-crack-analysis/256087"
+ },
+ "ap:256088": {
+  "first_seen": "2026-12-05T15:34:07+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoraatsbursaal-draagbare-ptychografische-microscoop-voor-de-analyse-van-overschilderingen-en-sc/256088"
+ },
+ "ap:256089": {
+  "first_seen": "2026-12-05T15:34:09+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/it-sikkerhetskonsulent/256089"
+ },
+ "ap:256090": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/mozarteum-university/2026/university-professor-m-f-d-for-solo-singing-preferably-in-the-bass-voice-category/256090"
+ },
+ "ap:256091": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/universitetslektor-innen-bioingeni-rfag/256091"
+ },
+ "ap:256092": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/sodertorn-university/2026/postdoctoral-research-fellow-in-social-sciences-within-the-research-project-human-ukr/256092"
+ },
+ "ap:256093": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-applied-molecular-neurobiology-30578/256093"
+ },
+ "ap:256094": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/imec/2026/equipment-engineering-data-engineer-metrology/256094"
+ },
+ "ap:256095": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-pediatric-dentistry-30581/256095"
+ },
+ "ap:256096": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/swps-university/2026/established-researcher-social-sciences-psychology/256096"
+ },
+ "ap:256097": {
+  "first_seen": "2026-12-05T15:34:11+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/rmit-international-university-vietnam-rmit-vietnam/2026/science-teacher-foundation-studies-program-hourly/256097"
+ },
+ "ap:256098": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/universitetslektor-i-kunst-design-og-formidling/256098"
+ },
+ "ap:256099": {
+  "first_seen": "2026-12-05T15:34:13+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-fellowship-in-history-and-theory-of-architecture/256099"
+ },
+ "ap:256100": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/st-polten-university-applied-sciences/2026/researcher-f-m-d/256100"
+ },
+ "ap:256101": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-radiology-and-digitalization-in-dentistry-30582/256101"
+ },
+ "ap:256102": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-transitional-and-integrated-care-for-complex-conditions-30580/256102"
+ },
+ "ap:256103": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-molecular-immunology-30579/256103"
+ },
+ "ap:256104": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/professor-in-musculoskeletal-rehabilitation-of-the-upper-limb-30583/256104"
+ },
+ "ap:256105": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/professor-assistant-professor-tenure-track-of-sustainable-materials-technology/256105"
+ },
+ "ap:256106": {
+  "first_seen": "2026-12-05T15:34:14+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/cemm/2026/cemm-phd-program-in-molecular-technologies-systems-medicine-call-2027/256106"
+ },
+ "ap:256107": {
+  "first_seen": "2026-12-05T15:34:16+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/project-assistant-in-intelligent-aeroelastics-and-acoustics/256107"
+ },
+ "ap:256108": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/research-engineer-in-robotics-perception-and-learning/256108"
+ },
+ "ap:256109": {
+  "first_seen": "2026-12-05T15:34:18+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/forskningsingenjor-robotik-perception-och-larande/256109"
+ },
+ "ap:256110": {
+  "first_seen": "2026-12-05T15:34:21+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/amanuens-kth-mekatronik/256110"
+ },
+ "ap:256111": {
+  "first_seen": "2026-12-05T15:34:23+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/research-assistent-in-sustainable-and-healthy-diets/256111"
+ },
+ "ap:256112": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-wien/2026/university-assistant-post-doc-all-genders-40-hoursweek-limited-to-2-years-with-the-option-of-extension-up-to-max-6-years-faculty-for-mechanical-and-industrial-engineering/256112"
+ },
+ "ap:256113": {
+  "first_seen": "2026-12-05T15:34:24+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/1-2-start-up-spin-off-coaches-wmd-tuv2612-03-gateway-esc/256113"
+ },
+ "ap:256114": {
+  "first_seen": "2026-12-05T15:34:26+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/doctoral-student-in-computational-materials-design-carbon-and-oxygen-based-conductors/256114"
+ },
+ "ap:256115": {
+  "first_seen": "2026-12-05T15:33:23+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/imt-mines-ales/2026/ai-systems-and-infrastructure-engineer-30-month-fixed-term-contract-imt-mines-al-s/256115"
+ },
+ "ap:256116": {
+  "first_seen": "2026-12-05T15:34:28+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/imt-mines-ales/2026/ing-nieur-e-syst-me-et-infrastructure-ia-cdd-30-mois-imt-mines-al-s/256116"
+ },
+ "ap:256117": {
+  "first_seen": "2026-12-05T15:34:30+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/renholdsleder-grimstad/256117"
  },
  "chalmers:14972": {
   "first_seen": "2026-10-30T11:15:13+00:00",
