@@ -13236,6 +13236,18 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/kimep-university/2026/faculty-position-open-rank-in-ai-applied-ai/255629"
  },
+ "ap:255630": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-technology-nuremberg-utn/2026/professorship-m-f-d-w2-with-tenure-track-to-w3-of-computer-vision/255630"
+ },
+ "ap:255631": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-technology-nuremberg-utn/2026/professur-m-w-d-w2-mit-tenure-track-auf-w3-f-r-computer-vision/255631"
+ },
  "ap:255632": {
   "first_seen": "2026-11-26T16:50:49+00:00",
   "source": "ap",
@@ -15821,6 +15833,230 @@
   "first_seen": "2026-12-05T15:34:30+00:00",
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/renholdsleder-grimstad/256117"
+ },
+ "ap:256118": {
+  "first_seen": "2026-12-08T04:20:37+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/research-assistant-in-infectious-disease-epidemiology/256118"
+ },
+ "ap:256119": {
+  "first_seen": "2026-12-08T04:20:39+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doctoral-phd-student-position-in-adipocyte-rna-biology/256119"
+ },
+ "ap:256120": {
+  "first_seen": "2026-12-08T04:20:41+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/forskningsassistent-inom-infektionsepidemiologi/256120"
+ },
+ "ap:256121": {
+  "first_seen": "2026-12-08T04:20:44+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doktorandplats-inom-rna-biologi-i-adipocyter/256121"
+ },
+ "ap:256122": {
+  "first_seen": "2026-12-08T04:20:46+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-on-hardware-accelerated-edge-ai/256122"
+ },
+ "ap:256123": {
+  "first_seen": "2026-12-08T04:20:48+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/recellularization-of-decellularized-muscle-matrices-for-abdominal-wall-repair/256123"
+ },
+ "ap:256124": {
+  "first_seen": "2026-12-08T04:20:50+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/research-and-development-specialist-in-ai/256124"
+ },
+ "ap:256125": {
+  "first_seen": "2026-12-08T04:20:52+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tallinn-university-of-technology/2026/chemical-interactions-and-stability-in-deep-eutectic-solvent-systems-for-lignin-processing/256125"
+ },
+ "ap:256126": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/researcher-in-testflow-integration/256126"
+ },
+ "ap:256127": {
+  "first_seen": "2026-12-08T04:20:54+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-hybrid-observers-for-neuromorphic-and-high-performance-state-estimation/256127"
+ },
+ "ap:256128": {
+  "first_seen": "2026-12-08T04:20:56+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven-precision-medicine/256128"
+ },
+ "ap:256129": {
+  "first_seen": "2026-12-08T04:20:57+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-probes-and-imaging-workflows-for-super-resolution-analysis-of-biological-and-synthetic-nanoparticles/256129"
+ },
+ "ap:256130": {
+  "first_seen": "2026-12-08T04:20:59+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-multi-physics-modelling-of-atrial-fibrillation-and-thrombus-formation/256130"
+ },
+ "ap:256131": {
+  "first_seen": "2026-12-08T04:21:02+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/doctoraatsbursaal-implementatie-van-transmurale-zorg/256131"
+ },
+ "ap:256132": {
+  "first_seen": "2026-12-08T04:21:04+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-implementation-of-transmural-care/256132"
+ },
+ "ap:256133": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-basel/2026/assistenz-postdoc-fur-altere-kunstgeschichte-100/256133"
+ },
+ "ap:256134": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/2-stellen-als-senior-lecturer-mit-erweiterten-forschungsaufgaben-mwd/256134"
+ },
+ "ap:256135": {
+  "first_seen": "2026-12-08T04:21:05+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/lecturer-mit-doktorat-mwd-fur-politische-bildung-und-geschichtsdidaktik/256135"
+ },
+ "ap:256136": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/2-positions-as-senior-lecturer-with-extended-research-tasks-mfd/256136"
+ },
+ "ap:256137": {
+  "first_seen": "2026-12-08T04:21:09+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/lecturer-with-phd-mfd-in-political-education-and-history-didactics/256137"
+ },
+ "ap:256138": {
+  "first_seen": "2026-12-08T04:21:12+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/national-institute-subatomic-physics-nikhef/2026/phd-position-on-the-design-and-simulation-of-the-next-generation-ti-lgad/256138"
+ },
+ "ap:256139": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/gran-sasso-science-institute/2026/call-for-applications-for-the-awarding-of-postdoctoral-research-fellowships-pursuant-to-art-22-bis-of-law-n-240-2010-incarichi-postdottorali-and-research-fellowships-pursuant-to-art-22-ter-of-law-n-240-2010-incarichi-di-ricerca/256139"
+ },
+ "ap:256140": {
+  "first_seen": "2026-12-08T04:21:17+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/ph-d-stipendiat-i-barnevern-og-sosialt-arbeid-ved-fakultet-for-samfunnsvitenskap/256140"
+ },
+ "ap:256141": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/f-rsteamanuensis-f-rstelektor-universitetslektor-gfu-rle-og-rle-didaktikk-midlertidig/256141"
+ },
+ "ap:256142": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/radboud-university/2026/postdoc-onderzoeker-moedig-leiderschap-als-onderhandelingsproces/256142"
+ },
+ "ap:256143": {
+  "first_seen": "2026-12-08T04:21:18+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/phd-position-in-functional-precision-medicine/256143"
+ },
+ "ap:256144": {
+  "first_seen": "2026-12-08T04:21:20+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doktorandplats-inom-funktionell-precisionsmedicin/256144"
+ },
+ "ap:256145": {
+  "first_seen": "2026-12-08T04:21:22+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256145"
+ },
+ "ap:256146": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/researcher-photonic-integrated-circuit-design/256146"
+ },
+ "ap:256147": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/universite-de-lorraine/2026/postdoctoral-researcher-or-research-engineer-in-nutritional-epidemiology/256147"
+ },
+ "ap:256148": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/centrum-wiskunde-informatica-cwi/2026/postdoc-researcher-m-f-x/256148"
+ },
+ "ap:256149": {
+  "first_seen": "2026-12-08T04:21:24+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/two-doctoral-positions-in-social-studies-of-architecture/256149"
+ },
+ "ap:256150": {
+  "first_seen": "2026-12-08T04:21:27+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/wissenschaftliche-assistenz-mit-fokus-projektleitung-architektur-mwd/256150"
+ },
+ "ap:256151": {
+  "first_seen": "2026-12-08T04:21:29+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/research-assistant-in-neuroimaging-and-psychological-research/256151"
+ },
+ "ap:256152": {
+  "first_seen": "2026-12-08T04:21:30+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/forskningsassistent-inom-neuroavbildning-och-psykologisk-forskning/256152"
+ },
+ "ap:256153": {
+  "first_seen": "2026-12-08T04:21:32+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-on-fundamental-understanding-of-residual-stresses-in-thin-films-by-atomistic-modelling/256153"
+ },
+ "ap:256154": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/postdoctoral-researcher-beauty-and-inequality-physical-appearance-symbolic-bo/256154"
+ },
+ "ap:256155": {
+  "first_seen": "2026-12-08T04:21:34+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/astron-netherlands-institute-for-radio-astronomy/2026/summer-student-programme/256155"
+ },
+ "ap:256156": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/sodertorn-university/2026/postdoktor-i-milj-vetenskap-med-inriktning-mot-kustmilj-f-rvaltning/256156"
+ },
+ "ap:256157": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/doctoral-fellow-department-of-electromechanical-systems-and-metal-engineering/256157"
+ },
+ "ap:256158": {
+  "first_seen": "2026-12-08T04:20:34+00:00",
+  "skipped": "listed-type:management",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/director-of-chalmers-e-infrastructure-commons/256158"
+ },
+ "ap:256159": {
+  "first_seen": "2026-12-08T04:21:36+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-applied-sciences-and-arts-of-southern-switzerland-supsi/2026/dozentin-bzw-dozent-f-r-deutschdidaktik-deutsch-als-fremdsprache-mit-forschungsauftrag/256159"
  },
  "chalmers:14972": {
   "first_seen": "2026-10-30T11:15:13+00:00",
