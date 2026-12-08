@@ -17113,6 +17113,12 @@
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/996608?l=en"
  },
+ "kth:997255": {
+  "first_seen": "2026-12-08T18:15:50+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/997255?l=en"
+ },
  "kth:997855": {
   "first_seen": "2026-12-03T17:16:00+00:00",
   "source": "kth",
@@ -17123,5 +17129,22 @@
   "skipped": "listed-type:engineer",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/998222?l=en"
+ },
+ "kth:998904": {
+  "first_seen": "2026-12-08T18:15:50+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/998904?l=en"
+ },
+ "kth:998915": {
+  "first_seen": "2026-12-08T18:15:50+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/998915?l=en"
+ },
+ "kth:999435": {
+  "first_seen": "2026-12-08T18:15:52+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/999435?l=en"
  }
 }
