@@ -1688,6 +1688,11 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/max-planck-graduate-center-for-quantum-materials/2026/fully-funded-phd-positions-doctoral-researcher-at-max-planck-graduate-center-for-quantum-materials-f-m-d/252620"
  },
+ "ap:252621": {
+  "first_seen": "2026-12-09T20:50:27+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/max-planck-institute-for-solid-state-research/2026/upcoming-fully-funded-phd-positions-doctoral-researcher-at-max-planck-graduate-center-for-quantum-materials/252621"
+ },
  "ap:252630": {
   "first_seen": "2026-10-30T10:57:51+00:00",
   "source": "ap",
@@ -16601,10 +16606,22 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15224"
  },
+ "chalmers:15227": {
+  "first_seen": "2026-12-09T20:50:29+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15227"
+ },
  "chalmers:15231": {
   "first_seen": "2026-12-02T13:05:17+00:00",
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15231"
+ },
+ "chalmers:15233": {
+  "first_seen": "2026-12-09T20:50:29+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15233"
  },
  "chalmers:15235": {
   "first_seen": "2026-12-04T14:49:52+00:00",
@@ -17300,5 +17317,11 @@
   "first_seen": "2026-12-08T18:15:52+00:00",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/999435?l=en"
+ },
+ "kth:999566": {
+  "first_seen": "2026-12-09T20:50:32+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/999566?l=en"
  }
 }
