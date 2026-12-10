@@ -16887,6 +16887,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15231"
  },
+ "chalmers:15232": {
+  "first_seen": "2026-12-10T22:34:06+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15232"
+ },
  "chalmers:15233": {
   "first_seen": "2026-12-09T20:50:29+00:00",
   "skipped": "listed-type:postdoc",
@@ -16907,6 +16912,38 @@
   "first_seen": "2026-12-04T14:49:53+00:00",
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15243"
+ },
+ "chalmers:15245": {
+  "first_seen": "2026-12-10T22:34:04+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15245"
+ },
+ "chalmers:15246": {
+  "first_seen": "2026-12-10T22:34:08+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15246"
+ },
+ "chalmers:15253": {
+  "first_seen": "2026-12-10T22:34:02+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15253"
+ },
+ "chalmers:15254": {
+  "first_seen": "2026-12-10T22:34:00+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15254"
+ },
+ "kth:1000339": {
+  "first_seen": "2026-12-10T22:34:10+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1000339?l=en"
+ },
+ "kth:1000391": {
+  "first_seen": "2026-12-10T22:34:10+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1000391?l=en"
  },
  "kth:925980": {
   "first_seen": "2026-10-30T11:15:32+00:00",
@@ -17378,6 +17415,12 @@
   "first_seen": "2026-12-03T07:14:26+00:00",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/992485?l=en"
+ },
+ "kth:992590": {
+  "first_seen": "2026-12-10T22:34:10+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/992590?l=en"
  },
  "kth:992663": {
   "first_seen": "2026-11-20T15:25:04+00:00",
