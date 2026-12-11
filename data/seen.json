@@ -1683,6 +1683,11 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-student-in-neuromotor-interfaces-for-dexterous-robot-teleoperation-multimodal-egocentric-vision-emg/252614"
  },
+ "ap:252618": {
+  "first_seen": "2026-12-11T23:22:57+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-fast-controlled-photonic-integrated-switches-for-high-performance-artificial-intelligence-compute-clusters/252618"
+ },
  "ap:252620": {
   "first_seen": "2026-10-30T10:57:50+00:00",
   "source": "ap",
@@ -16801,6 +16806,176 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-position-anellovirus-dynamics-and-immune-monitoring-after-lung-transplantation/256302"
  },
+ "ap:256303": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303"
+ },
+ "ap:256304": {
+  "first_seen": "2026-12-11T23:22:58+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-position-in-housing-urban-politics-and-public-policy/256304"
+ },
+ "ap:256305": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eth-zurich/2026/postdoctoral-position-in-labor-urban-politics-and-public-policy/256305"
+ },
+ "ap:256306": {
+  "first_seen": "2026-12-11T23:23:01+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doctoral-student-in-sustainable-environment-measures-for-hydro-power/256306"
+ },
+ "ap:256307": {
+  "first_seen": "2026-12-11T23:23:03+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-hallbara-miljoatgarder-for-vattenkraft/256307"
+ },
+ "ap:256308": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-basel/2026/nccr-antiresist-2027-call-research-fellowship-for-clinicians/256308"
+ },
+ "ap:256309": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/assistant-professor-in-building-and-urban-physics/256309"
+ },
+ "ap:256311": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/orebro-university/2026/postdoctoral-researcher-in-hydrogeochemistry-and-geochemical-modelling/256311"
+ },
+ "ap:256313": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/orebro-university/2026/postdoktor-inom-hydrogeokemi-och-geokemisk-modellering/256313"
+ },
+ "ap:256314": {
+  "first_seen": "2026-12-11T23:23:05+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/bi-norwegian-business-school/2026/f-rstelektor/256314"
+ },
+ "ap:256315": {
+  "first_seen": "2026-12-11T23:23:07+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/bi-norwegian-business-school/2026/h-yskolelektor-f-rstelektor/256315"
+ },
+ "ap:256316": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/f-rstelektor-universitetslektor-i-elektronikk/256316"
+ },
+ "ap:256317": {
+  "first_seen": "2026-12-11T23:23:09+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/instituttleder-institutt-for-barnehagel-rerutdanning/256317"
+ },
+ "ap:256318": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/postdoctoral-studies-in-bioinformatics-focusing-on-rna-biology-and-metabolic-disease-scholarship/256318"
+ },
+ "ap:256319": {
+  "first_seen": "2026-12-11T23:23:11+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/studieleder-institutt-for-estetiske-fag-kunst-design-mote-og-kommunikasjon/256319"
+ },
+ "ap:256320": {
+  "first_seen": "2026-12-11T23:23:13+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-turku/2026/projektitutkija-biotieteet/256320"
+ },
+ "ap:256321": {
+  "first_seen": "2026-12-11T23:23:15+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoraatsbeurs-protect-sh-sociale-risicofactoren-voor-psychische-problemen-en-zelfbeschadiging/256321"
+ },
+ "ap:256322": {
+  "first_seen": "2026-12-11T23:23:16+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/phd-scholarship-in-protect-sh-social-risk-factors-for-mental-health-problems-and-self-harm/256322"
+ },
+ "ap:256323": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-data-driven-and-physics-informed-structural-health-monitoring/256323"
+ },
+ "ap:256324": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-life-cycle-management/256324"
+ },
+ "ap:256325": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-10-datagedreven-en-fysicage-nformeerde-monitoring-van-structurele-gezondheid/256325"
+ },
+ "ap:256326": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-10-sustainable-energy-systems/256326"
+ },
+ "ap:256327": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-10-levenscyclusbeheer-van-offshore-windinfrastructuur/256327"
+ },
+ "ap:256328": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-10-medische-diagnostiek/256328"
+ },
+ "ap:256329": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/professor-10-medische-diagnostiek/256329"
+ },
+ "ap:256330": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/tenure-track-professor-100-iot-network-engineering/256330"
+ },
+ "ap:256331": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/tenure-track-professor-100-iot-network-engineering/256331"
+ },
+ "ap:256332": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-california-davis/2026/assistant-professor-of-vegetable-crop-production/256332"
+ },
+ "ap:256333": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-sheffield/2026/lecturer-in-communications-systems/256333"
+ },
+ "ap:256334": {
+  "first_seen": "2026-12-11T23:22:54+00:00",
+  "skipped": "listed-type:management",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/st-anna-children-s-cancer-research-institute-ccri/2026/head-of-biobank-digital-infrastructure-f-m-d/256334"
+ },
  "chalmers:14972": {
   "first_seen": "2026-10-30T11:15:13+00:00",
   "source": "chalmers",
@@ -17196,6 +17371,12 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15227"
  },
+ "chalmers:15228": {
+  "first_seen": "2026-12-11T23:23:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15228"
+ },
  "chalmers:15231": {
   "first_seen": "2026-12-02T13:05:17+00:00",
   "source": "chalmers",
@@ -17258,6 +17439,12 @@
   "skipped": "listed-type:engineer",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/1000391?l=en"
+ },
+ "kth:1000971": {
+  "first_seen": "2026-12-11T23:23:20+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1000971?l=en"
  },
  "kth:925980": {
   "first_seen": "2026-10-30T11:15:32+00:00",
@@ -17921,6 +18108,11 @@
   "first_seen": "2026-12-03T17:16:00+00:00",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/997855?l=en"
+ },
+ "kth:998056": {
+  "first_seen": "2026-12-11T23:23:24+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/998056?l=en"
  },
  "kth:998222": {
   "first_seen": "2026-12-04T14:49:56+00:00",
