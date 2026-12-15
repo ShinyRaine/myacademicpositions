@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 398,
+  "on_board": 399,
   "tier_A": 0,
   "tier_B": 1,
   "tier_C": 8,
-  "tier_D": 389,
+  "tier_D": 390,
   "urgent": 79
  },
- "generated_at": "2026-12-15T01:32:33+00:00",
+ "generated_at": "2026-12-15T11:59:19+00:00",
  "jobs": [
   {
    "also_listed_on": [
@@ -1304,6 +1304,80 @@
    "topic_score": 12,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-hybrid-observers-for-neuromorphic-and-high-performance-state-estimation/256127"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 0.5,
+     "hits": [
+      "robotic",
+      "autonomous system"
+     ],
+     "kind": "topic",
+     "label": "robotics",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 20,
+     "where": "body"
+    },
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "optimization",
+      "automation"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Gothenburg",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 47,
+   "deadline": "2027-01-31T23:59:59+00:00",
+   "department": "Mechanical engineering (ME)",
+   "employer": "Chalmers University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-15T11:59:05+00:00",
+   "flags": [
+    {
+     "hits": [
+      "chalmers"
+     ],
+     "label": "home",
+     "name": "本校",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "chalmers:15274",
+   "language": "en",
+   "position_type": "phd",
+   "posted": null,
+   "score": 12,
+   "source": "chalmers",
+   "summary": "Are you passionate about vehicle aerodynamics and eager to see your research make a difference? Join us on an exciting doctoral journey to shape the future of electric vehicles, in close collaboration with the automotive industry.  About us",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Vehicle Aerodynamics",
+   "topic_score": 12,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15274"
   },
   {
    "breakdown": [
