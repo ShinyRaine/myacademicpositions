@@ -564,6 +564,11 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/hec-paris/2026/phd-positions-in-management-economics-and-law-full-scholarship-100-english/250221"
  },
+ "ap:250251": {
+  "first_seen": "2026-12-16T02:16:20+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/mines-paris-psl/2026/enseignant-chercheur-en-energetique-et-systemes-thermodynamiques/250251"
+ },
  "ap:250348": {
   "first_seen": "2026-10-30T10:06:56+00:00",
   "source": "ap",
@@ -16863,6 +16868,12 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/orebro-university/2026/postdoctoral-researcher-in-hydrogeochemistry-and-geochemical-modelling/256311"
  },
+ "ap:256312": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/riga-stradins-university/2026/six-postdoctoral-research-positions-in-biomedical-and-social-sciences/256312"
+ },
  "ap:256313": {
   "first_seen": "2026-12-11T23:22:54+00:00",
   "skipped": "listed-type:postdoc",
@@ -17059,6 +17070,12 @@
   "first_seen": "2026-12-12T07:41:53+00:00",
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/university-of-liege/2026/permanent-full-time-scientific-position-faculty-of-law-political-science-and-criminology-field-interdisciplinary-approaches-to-economic-and-social-law/256348"
+ },
+ "ap:256349": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-tubingen/2026/w3-professorship-for-machine-learning-and-artificial/256349"
  },
  "ap:256350": {
   "first_seen": "2026-12-12T07:41:54+00:00",
@@ -17359,6 +17376,337 @@
   "first_seen": "2026-12-15T01:32:09+00:00",
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/stipendiat-i-informasjonssystemer-kis-rolle-i-klimarisiko-for-kritisk-digital-infrastruktur/256407"
+ },
+ "ap:256408": {
+  "first_seen": "2026-12-16T02:16:22+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/empa/2026/phd-position-in-rapid-diagnostics-for-sepsis/256408"
+ },
+ "ap:256409": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-basel/2026/professur-im-verwaltungs-und-offentlichen-verfahrensrecht-sowie-staatsrecht-100-open-rank/256409"
+ },
+ "ap:256410": {
+  "first_seen": "2026-12-16T02:16:25+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/engd-in-inclusive-design-and-validation-of-ai-powered-sign-language-avatars/256410"
+ },
+ "ap:256411": {
+  "first_seen": "2026-12-16T02:16:27+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/teamleitung-sicherheitszentrale-wmd-tuv2611-05-abteilung-54-infrastrukurelles-gebaudemanagement/256411"
+ },
+ "ap:256412": {
+  "first_seen": "2026-12-16T02:16:29+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-in-information-systems-digitalization-collaboration-societal-security-preparedness/256412"
+ },
+ "ap:256413": {
+  "first_seen": "2026-12-16T02:16:31+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/stipendiat-i-informasjonssystemer-digitalisering-samarbeid-samfunnssikkerhet-og-beredskap/256413"
+ },
+ "ap:256414": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/rmit-international-university-vietnam-rmit-vietnam/2026/lecturer-senior-lecturer-computing-technologies-cyber-security/256414"
+ },
+ "ap:256415": {
+  "first_seen": "2026-12-16T02:16:32+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/international-baccalaureate-ib/2026/become-an-ib-examiner-for-dp-swedish-a-literature-or-language-and-literature/256415"
+ },
+ "ap:256416": {
+  "first_seen": "2026-12-16T02:16:34+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/international-baccalaureate-ib/2026/become-an-ib-examiner-for-dp-slovene-a-literature/256416"
+ },
+ "ap:256417": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-jyvaskyla/2026/postdoctoral-researcher-in-computational-catalysis/256417"
+ },
+ "ap:256418": {
+  "first_seen": "2026-12-16T02:16:37+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-jyvaskyla/2026/tutkijatohtori-laskennallinen-katalyysi/256418"
+ },
+ "ap:256419": {
+  "first_seen": "2026-12-16T02:16:39+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/natural-resources-institute-finland-luke/2026/tutkija-porotutkimus/256419"
+ },
+ "ap:256421": {
+  "first_seen": "2026-12-16T02:16:40+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vlerick-business-school/2026/phd-researcher-in-shareholder-dynamics-and-corporate-governance/256421"
+ },
+ "ap:256422": {
+  "first_seen": "2026-12-16T02:16:43+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/vlerick-business-school/2026/phd-researcher-improving-public-financial-management-with-ai-and-digital-twins/256422"
+ },
+ "ap:256423": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/st-polten-university-applied-sciences/2026/researcher-digital-health-psychology-neuroscience-f-m-d/256423"
+ },
+ "ap:256424": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/postdoc-statistical-genomics-statistics-for-single-cell-proteomics-30595/256424"
+ },
+ "ap:256425": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/postdoctoral-researcher-30616/256425"
+ },
+ "ap:256426": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/postdoc-in-machining-process-monitoring/256426"
+ },
+ "ap:256427": {
+  "first_seen": "2026-12-16T02:16:44+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/doctoral-student-in-vehicle-aerodynamics/256427"
+ },
+ "ap:256428": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/polytechnique-montreal/2026/teaching-professor-in-aerospace-engineering-tenure-track-position/256428"
+ },
+ "ap:256429": {
+  "first_seen": "2026-12-16T02:16:46+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/polytechnique-montreal/2026/ma-tre-d-enseignement-en-g-nie-a-rospatial-d-partement-de-g-nie-m-canique/256429"
+ },
+ "ap:256430": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/data-scientist-mwd-computational-biologist-postdoc-level/256430"
+ },
+ "ap:256431": {
+  "first_seen": "2026-12-16T02:16:48+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-ohne-doktorat-mwd/256431"
+ },
+ "ap:256432": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/data-scientist-mfd-computational-biologist-postdoc-level/256432"
+ },
+ "ap:256433": {
+  "first_seen": "2026-12-16T02:16:50+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-graz/2026/university-assistant-without-a-doctorate-mfd/256433"
+ },
+ "ap:256434": {
+  "first_seen": "2026-12-16T02:16:52+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-twente/2026/phd-researcher-experimental-gasification-of-sewage-sludge-and-organic-non-recyclable-waste/256434"
+ },
+ "ap:256435": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-twente/2026/engd-researcher-design-and-development-of-a-pilot-scale-gasification-installation/256435"
+ },
+ "ap:256436": {
+  "first_seen": "2026-12-16T02:16:54+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/faim-ku-leuven-vacancy-three-phd-positions-in-fair-ai-marie-sklodowska-curie-doctoral-network/256436"
+ },
+ "ap:256437": {
+  "first_seen": "2026-12-16T02:16:56+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/yliopisto-opettaja-arkkitehtuuri-maisemasuunnittelu-teknillinen-tiedekunta/256437"
+ },
+ "ap:256438": {
+  "first_seen": "2026-12-16T02:16:57+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/phd-researcher-in-ai-security-and-anomaly-detection/256438"
+ },
+ "ap:256439": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/st-polten-university-applied-sciences/2026/researcher-digital-health-psychology-neuroscience-w-m-d/256439"
+ },
+ "ap:256440": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/tu-munchen/2026/tenure-track-assistant-professor-in-neuroai-for-brain-function-and-behavior/256440"
+ },
+ "ap:256441": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/telecom-paris/2026/assistant-associate-professor-on-regulation-and-digital-sovereignty-permanent-contract/256441"
+ },
+ "ap:256442": {
+  "first_seen": "2026-12-16T02:16:59+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/telecom-paris/2026/enseignante-chercheuse-ou-enseignant-chercheur-en-r-gulation-et-souverainet-num-rique-cdi/256442"
+ },
+ "ap:256443": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/stellenbosch-university/2026/professor-and-executive-departmental-head-department-of-civil-engineering-post-level-5/256443"
+ },
+ "ap:256444": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/postdoc-in-theoretical-nuclear-physics/256444"
+ },
+ "ap:256445": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/postdoc-in-economical-and-reliable-microgrid-operation-for-industrial-facilities-mining-construction-processes/256445"
+ },
+ "ap:256446": {
+  "first_seen": "2026-12-16T02:17:01+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/doctoral-student-in-prediction-of-degradation-of-manganese-steel-railway-crossings-using-machine-learning/256446"
+ },
+ "ap:256447": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/postdoc-in-nanofluidic-scattering-microscopy-of-single-particle-catalysis/256447"
+ },
+ "ap:256448": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/chalmers-university-of-technology/2026/postdoc-in-accelerated-polymer-perovskite-solar-cells-development/256448"
+ },
+ "ap:256449": {
+  "first_seen": "2026-12-16T02:17:03+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/research-student-assistant-in-ai-and-cybersecurity/256449"
+ },
+ "ap:256450": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/postdoc-in-analysis-of-partial-differential-equations/256450"
+ },
+ "ap:256451": {
+  "first_seen": "2026-12-16T02:17:05+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/forskningsamanuenser-inom-ai-och-cybersakerhet/256451"
+ },
+ "ap:256452": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/postdoktor-inom-analys-av-partiella-differentialekvationer/256452"
+ },
+ "ap:256453": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/doctoral-fellow-department-of-electromechanical-systems-and-metal-engineering/256453"
+ },
+ "ap:256454": {
+  "first_seen": "2026-12-16T02:17:07+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/auszubildender-kauffraumann-fur-buromanagement-a2612-01-zentrum-fur-lehrerinnenbildung/256454"
+ },
+ "ap:256455": {
+  "first_seen": "2026-12-16T02:17:10+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/auszubildender-mediengestalterin-fur-digital-und-print-designkonzeption-a2612-02-zentrum-fur-lehrerinnenbildung/256455"
+ },
+ "ap:256456": {
+  "first_seen": "2026-12-16T02:17:12+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/linc-doctoraatsbursaal-100-jeugdonderzoeksplatform-jop/256456"
+ },
+ "ap:256457": {
+  "first_seen": "2026-12-16T02:17:14+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ku-leuven/2026/linc-phd-researcher-100-youth-research-platform/256457"
+ },
+ "ap:256458": {
+  "first_seen": "2026-12-16T02:17:16+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/project-designer/256458"
+ },
+ "ap:256459": {
+  "first_seen": "2026-12-16T02:17:18+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/projektisuunnittelija/256459"
+ },
+ "ap:256460": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/postdoctoral-researcher-in-number-theory-arithmetic-geometry/256460"
+ },
+ "ap:256461": {
+  "first_seen": "2026-12-16T02:17:20+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-luxembourg/2026/phd-in-vivo-imaging-molecular-assays-metabolomics-epigenetics/256461"
+ },
+ "ap:256462": {
+  "first_seen": "2026-12-16T02:17:22+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/doctoral-fellow-department-of-morphology-imaging-orthopedics-rehabilitation-and-nutrition/256462"
+ },
+ "ap:256463": {
+  "first_seen": "2026-12-16T02:17:24+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/doctoral-fellow-department-of-data-analysis-and-mathematical-modelling/256463"
+ },
+ "ap:256464": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/ghent-university/2026/doctoral-fellow-department-of-electromechanical-systems-and-metal-engineering/256464"
+ },
+ "ap:256465": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-geneva/2026/full-or-associate-professor-head-of-the-division-of-diagnostic-and-interventional-neuroradiology/256465"
+ },
+ "ap:256466": {
+  "first_seen": "2026-12-16T02:17:26+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-geneva/2026/professeur-e-ordinaire-professeur-e-associ-e-m-decin-chef-fe-du-service-de-neuroradiologie-diagnostique-et-interventionnelle/256466"
+ },
+ "ap:256467": {
+  "first_seen": "2026-12-16T02:17:27+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/centrum-wiskunde-informatica-cwi/2026/phd-student-m-f-x-on-the-subject-of-generative-ai-and-more/256467"
+ },
+ "ap:256468": {
+  "first_seen": "2026-12-16T02:16:18+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/dutch-institute-fundamental-energy-research-differ/2026/chemical-laboratory-technician-eqf-mbo-level-3-or-4/256468"
+ },
+ "ap:256469": {
+  "first_seen": "2026-12-16T02:17:29+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/dutch-institute-fundamental-energy-research-differ/2026/chemisch-laboratoriumtechnicus-mbo-niveau-3-of-4/256469"
  },
  "chalmers:14972": {
   "first_seen": "2026-10-30T11:15:13+00:00",
@@ -17822,6 +18170,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15275"
  },
+ "chalmers:15276": {
+  "first_seen": "2026-12-16T02:17:35+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15276"
+ },
  "chalmers:15277": {
   "first_seen": "2026-12-15T11:59:04+00:00",
   "skipped": "listed-type:postdoc",
@@ -17833,6 +18186,23 @@
   "skipped": "listed-type:postdoc",
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15278"
+ },
+ "chalmers:15280": {
+  "first_seen": "2026-12-16T02:17:31+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15280"
+ },
+ "chalmers:15281": {
+  "first_seen": "2026-12-16T02:17:33+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15281"
+ },
+ "chalmers:15282": {
+  "first_seen": "2026-12-16T02:17:31+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15282"
  },
  "kth:1000339": {
   "first_seen": "2026-12-10T22:34:10+00:00",
@@ -17895,6 +18265,11 @@
   "skipped": "listed-type:postdoc",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/1001821?l=en"
+ },
+ "kth:1001946": {
+  "first_seen": "2026-12-16T02:17:39+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1001946?l=en"
  },
  "kth:925980": {
   "first_seen": "2026-10-30T11:15:32+00:00",
