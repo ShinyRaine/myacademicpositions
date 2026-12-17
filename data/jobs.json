@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 405,
+  "on_board": 409,
   "tier_A": 0,
   "tier_B": 1,
   "tier_C": 9,
-  "tier_D": 395,
-  "urgent": 79
+  "tier_D": 399,
+  "urgent": 82
  },
- "generated_at": "2026-12-17T19:44:03+00:00",
+ "generated_at": "2026-12-17T21:29:56+00:00",
  "jobs": [
   {
    "also_listed_on": [
@@ -5992,6 +5992,14 @@
    "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-position-human-building-coordination-hbc-a-shared-and-integrated-decision-making-framework-for-intelligent-buildings-snsf/255929"
   },
   {
+   "also_posted_as": [
+    {
+     "id": "ap:255978",
+     "language": "sv",
+     "title": "Doktorand inom material och strukturmekanik",
+     "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-material-och-strukturmekanik/255978"
+    }
+   ],
    "breakdown": [
     {
      "applied": 3.0,
@@ -14363,20 +14371,60 @@
    "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-the-nationaal-groeifonds-growing-with-green-steel-project/255438"
   },
   {
-   "also_posted_as": [
-    {
-     "id": "ap:255447",
-     "language": "de",
-     "title": "Universitätsassistent:in mit Doktorat (m/w/d)",
-     "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-mit-doktorat-mwd/255447"
-    },
-    {
-     "id": "ap:255448",
-     "language": "de",
-     "title": "Universitätsassistent:in ohne Doktorat (m/w/d)",
-     "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-ohne-doktorat-mwd/255448"
-    }
-   ],
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 1,
+   "deadline": "2026-12-18T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-11-21T14:37:23+00:00",
+   "flags": [],
+   "id": "ap:255447",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-11-20T04:19:11+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "6-jährige Vollzeitstelle: Forschung zu Proteomik/Protein-Interaktionen (Molekular-/Zellbio, Biochemie, Bioinformatik), Projektleitung, Lehre & Betreuen von Abschlussarbeiten.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Universitätsassistent:in mit Doktorat (m/w/d)",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-mit-doktorat-mwd/255447"
+  },
+  {
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 13,
+   "deadline": "2026-12-30T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-03T07:08:55+00:00",
+   "flags": [],
+   "id": "ap:255892",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-12-02T04:18:12+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "6-jährige Vollzeitstelle (40h) mit Doktorat: Forschung & Lehre zu Migration, Intersektionalität und Rassismus in der Erwachsenenbildung; Drittmittel, Publikationen. Ab €70.200/Jahr.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Universitätsassistent:in mit Doktorat (m/w/d)",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-mit-doktorat-mwd/255892"
+  },
+  {
    "breakdown": [
     {
      "applied": -30,
@@ -14416,6 +14464,14 @@
    "url": "https://en.academicpositions.se/ad/university-graz/2026/university-assistant-with-doctorate-mfd/255449"
   },
   {
+   "also_posted_as": [
+    {
+     "id": "ap:255448",
+     "language": "de",
+     "title": "Universitätsassistent:in ohne Doktorat (m/w/d)",
+     "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-ohne-doktorat-mwd/255448"
+    }
+   ],
    "breakdown": [],
    "city": "Graz",
    "contact": "",
@@ -16341,33 +16397,6 @@
   },
   {
    "breakdown": [],
-   "city": "Graz",
-   "contact": "",
-   "country": "Austria",
-   "days_left": 13,
-   "deadline": "2026-12-30T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Graz",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-03T07:08:55+00:00",
-   "flags": [],
-   "id": "ap:255892",
-   "language": "de",
-   "position_type": "phd",
-   "posted": "2026-12-02T04:18:12+00:00",
-   "score": 0,
-   "source": "ap",
-   "summary": "6-jährige Vollzeitstelle (40h) mit Doktorat: Forschung & Lehre zu Migration, Intersektionalität und Rassismus in der Erwachsenenbildung; Drittmittel, Publikationen. Ab €70.200/Jahr.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Universitätsassistent:in mit Doktorat (m/w/d)",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/university-graz/2026/universitatsassistentin-mit-doktorat-mwd/255892"
-  },
-  {
-   "breakdown": [],
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
@@ -16883,6 +16912,80 @@
    "url": "https://www.kth.se/lediga-jobb/992430?l=en"
   },
   {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 7,
+   "deadline": "2026-12-24T22:59:59+00:00",
+   "department": "",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-04T14:48:36+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256000",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": "2026-12-03T04:10:20+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "Doktorandprojekt: utveckla mikrofluidikbaserade enkelcellsmetoder för DNA-analys och kartläggning av marina mikrobiella samhällen. Lab + bioinformatik. Stockholm.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand inom mikrobiologi med inriktning enkelcellsanalys",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-mikrobiologi-med-inriktning-enkelcellsanalys/256000"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 7,
+   "deadline": "2026-12-24T22:59:59+00:00",
+   "department": "",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-04T14:48:47+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256005",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": "2026-12-03T04:10:20+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "Affinitetsproteomik på mikroprover från kroppsvätskor: utveckla biomarkörmetoder för neurologiska sjukdomar, kombinera labbmetodutveckling med dataanalys (gärna R).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand inom proteomik för mikroprovtagning",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-proteomik-for-mikroprovtagning/256005"
+  },
+  {
    "also_listed_on": [
     {
      "id": "ap:255961",
@@ -17308,6 +17411,43 @@
    "topic_score": 0,
    "urgent": true,
    "url": "https://www.kth.se/lediga-jobb/993259?l=en"
+  },
+  {
+   "breakdown": [],
+   "city": "Stockholm",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 22,
+   "deadline": "2027-01-08T22:59:59+00:00",
+   "department": "",
+   "employer": "KTH Royal Institute of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-04T14:48:29+00:00",
+   "flags": [
+    {
+     "hits": [
+      "kth",
+      "royal institute of technology"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:255997",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": "2026-12-03T04:10:20+00:00",
+   "score": 0,
+   "source": "ap",
+   "summary": "Fullt finansierad doktorandtjänst i samhällsplanering: utveckla och testa styrmedel för rättvis klimatomställning i samverkan med svenska kommuner. Kräver god svenska.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand inom samhällsplanering för rättvis klimatomställning",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/kth-royal-institute-of-technology/2026/doktorand-inom-samhallsplanering-for-rattvis-klimatomstallning/255997"
   },
   {
    "also_listed_on": [
@@ -18012,12 +18152,6 @@
      "language": "sv",
      "title": "Forskningsassistent inom infektionsepidemiologi",
      "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/forskningsassistent-inom-infektionsepidemiologi/256120"
-    },
-    {
-     "id": "ap:256121",
-     "language": "sv",
-     "title": "Doktorandplats inom RNA-biologi i adipocyter",
-     "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doktorandplats-inom-rna-biologi-i-adipocyter/256121"
     }
    ],
    "breakdown": [
@@ -18059,6 +18193,14 @@
    "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/research-assistant-in-infectious-disease-epidemiology/256118"
   },
   {
+   "also_posted_as": [
+    {
+     "id": "ap:256121",
+     "language": "sv",
+     "title": "Doktorandplats inom RNA-biologi i adipocyter",
+     "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/doktorandplats-inom-rna-biologi-i-adipocyter/256121"
+    }
+   ],
    "breakdown": [
     {
      "applied": -30,
@@ -20127,53 +20269,6 @@
    "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-computational-modeling-of-cell-signaling-in-cardiovascular-regeneration/256528"
   },
   {
-   "breakdown": [],
-   "city": "Gothenburg",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 67,
-   "deadline": "2027-02-22T23:59:59+00:00",
-   "department": "Mathematical Sciences",
-   "employer": "Chalmers University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-17T19:43:47+00:00",
-   "flags": [
-    {
-     "hits": [
-      "chalmers"
-     ],
-     "label": "home",
-     "name": "本校",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "fully funded",
-      "four-year",
-      "4-year",
-      "doctoral student position"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "chalmers:15263",
-   "language": "en",
-   "position_type": "phd",
-   "posted": null,
-   "score": 0,
-   "source": "chalmers",
-   "summary": "In this Doctoral student project you will join a growing research group in operator algebras, which is preeminent in Sweden and among the strongest worldwide. Our young and dynamic team consists of five professors and several doctoral students and postdocs. We value our open, supporting and inspiring atmosphere with weekly activities throughout the academic year. You will have the opportunity to participate in the organization of events in Gothenburg and travel to international scientific conferences.  About us",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in Operator Algebras",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15263"
-  },
-  {
    "breakdown": [
     {
      "applied": 1.5,
@@ -20255,13 +20350,66 @@
    "topic_score": 4,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15249"
+  },
+  {
+   "breakdown": [],
+   "city": "Gothenburg",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 67,
+   "deadline": "2027-02-22T23:59:59+00:00",
+   "department": "Mathematical Sciences",
+   "employer": "Chalmers University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-17T19:43:47+00:00",
+   "flags": [
+    {
+     "hits": [
+      "chalmers"
+     ],
+     "label": "home",
+     "name": "本校",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "chalmers:15263",
+   "language": "en",
+   "position_type": "phd",
+   "posted": null,
+   "score": 0,
+   "source": "chalmers",
+   "summary": "In this Doctoral student project you will join a growing research group in operator algebras, which is preeminent in Sweden and among the strongest worldwide. Our young and dynamic team consists of five professors and several doctoral students and postdocs. We value our open, supporting and inspiring atmosphere with weekly activities throughout the academic year. You will have the opportunity to participate in the organization of events in Gothenburg and travel to international scientific conferences.  About us",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Operator Algebras",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15263"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
  "sources": [
   "Academic Positions",
   "Chalmers (own listing)",
-  "KTH (own listing)"
+  "KTH (own listing)",
+  "Linköping University (own listing)",
+  "Lund University (own listing)",
+  "Uppsala University (own listing)",
+  "Umeå University (own listing)",
+  "Örebro University (own listing)",
+  "Luleå University of Technology (own listing)"
  ],
  "tiers": {
   "A": {
