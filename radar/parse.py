@@ -118,7 +118,7 @@ def record(**kw) -> dict:
         "id": "", "url": "", "title": "", "summary": "", "body": "",
         "employer": "", "employer_blurb": "", "city": "", "country": "",
         "posted": None, "deadline": None, "employment_type": "",
-        "contact": "", "department": "", "source": "",
+        "contact": "", "department": "", "reference": "", "source": "",
     }
     base.update(kw)
     return base

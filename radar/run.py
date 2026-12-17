@@ -227,9 +227,10 @@ def build_jobs(raw: dict, profile: dict, *, run_llm: bool) -> tuple[dict, list[d
 
     # Collapse EN/SV (and other) translations of the same vacancy.
     scored, duplicates = classify.merge_translations(scored)
-    # Then the same vacancy seen through two sources: KTH and Chalmers adverts
-    # appear both on their own site and on the aggregator.
-    scored, cross = classify.merge_sources(scored, sources.DEFAULT)
+    # Then the same vacancy seen through two sources: university adverts
+    # appear both on their own site and on the aggregator. The profile's
+    # source order decides which copy wins.
+    scored, cross = classify.merge_sources(scored, [s.NAME for s in sources.active(profile)])
     print(f"  filtered out {dropped['position_type']} by type, {dropped['expired']} expired, "
           f"{duplicates} translation duplicates, {cross} cross-source duplicates")
 

@@ -120,18 +120,32 @@ def language(title: str, body: str) -> str:
 def dedup_key(job: dict) -> tuple:
     """Group candidate translations of one vacancy.
 
-    Measured on the KTH pairs 253620/253629 and 253622/253631: the English and
-    Swedish versions of one vacancy share the employer and the deadline exactly
-    and are written within a second or two of each other, so the key is the
-    posting timestamp truncated to the minute. The posting *date* alone is far
-    too coarse - it merged two unrelated Ghent PhD projects - and the exact
-    second misses the real twins.
+    A reference number, where the site gives one, is the vacancy's own id: the
+    Swedish and English Linköping adverts for one post carry the same
+    diarienummer. Without one, the posting timestamp truncated to the minute:
+    measured on the KTH pairs 253620/253629 and 253622/253631, the two versions
+    share the employer and the deadline exactly and are written within a
+    second or two of each other. The posting *date* alone is far too coarse -
+    it merged two unrelated Ghent PhD projects - and the exact second misses
+    the real twins.
+
+    With no reference and no full posting time + deadline, nothing pairs two
+    adverts safely, so each stays its own group. The ReachMee lists give no
+    posting time; keying those on employer and deadline alone would fold every
+    Swedish advert into whichever English one closes the same day. An advert
+    with no deadline keys on the posting minute alone, and Academic Positions
+    imports a university's adverts in one batch, so that paired an ETH Zürich
+    embryology PhD with a German advert about population decline.
     """
-    return (
-        (job.get("employer") or "").strip().lower(),
-        (job.get("deadline") or ""),
-        (job.get("posted") or "")[:16],   # YYYY-MM-DDTHH:MM
-    )
+    employer = (job.get("employer") or "").strip().lower()
+    reference = (job.get("reference") or "").strip().lower()
+    if reference:
+        return (employer, "ref", reference)
+    posted = (job.get("posted") or "")[:16]   # YYYY-MM-DDTHH:MM
+    deadline = job.get("deadline") or ""
+    if posted and deadline:
+        return (employer, deadline, posted)
+    return (employer, "id", job.get("id") or "")
 
 
 def prefer(a: dict, b: dict) -> dict:
@@ -141,6 +155,64 @@ def prefer(a: dict, b: dict) -> dict:
     if a_en != b_en:
         return a if a_en else b
     return a if len(a.get("body") or "") >= len(b.get("body") or "") else b
+
+
+_EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+_NUMBER = re.compile(r"\d[\d \-/]{4,}\d")
+
+
+def _is_date(digits: str) -> bool:
+    return (len(digits) == 8 and digits[:2] == "20"
+            and 1 <= int(digits[4:6]) <= 12 and 1 <= int(digits[6:8]) <= 31)
+
+
+def anchors(job: dict) -> set[str]:
+    """Tokens that tie two language versions of one advert together.
+
+    Contact emails, and numbers of six digits or more written with or without
+    separators: the KTH reference "J-2026-3998" sits in both the English and
+    the Swedish advert and in no other, as do phone numbers. Dates are left
+    out, because a batch of adverts shares its deadline and publishing day.
+    """
+    body = job.get("body") or ""
+    out = {e.lower().rstrip(".") for e in _EMAIL.findall(body)}
+    for raw in _NUMBER.findall(body):
+        digits = re.sub(r"\D", "", raw)
+        if len(digits) >= 6 and not _is_date(digits):
+            out.add(digits)
+    return out
+
+
+def _pairs(primaries: list[dict], others: list[dict]) -> list[tuple[dict, dict]]:
+    """Which primary each translation belongs to, where that is certain.
+
+    One advert per language on each side pairs directly: that is the measured
+    KTH case, two versions written a second apart. When either side has more
+    than one advert - Academic Positions imports a university's whole day in
+    one minute, and fourteen KTH adverts closing 2027-01-07 shared the key -
+    a translation joins a primary only through an anchor the two share with
+    no other advert in the group, and each primary takes at most one.
+    Everything else stays unmerged: a vacancy shown twice costs a glance, one
+    folded into the wrong advert is never seen.
+    """
+    if len(primaries) == 1 and len(others) == 1:
+        return [(primaries[0], others[0])]
+
+    group = primaries + others
+    sets = {id(j): anchors(j) for j in group}
+    count: dict[str, int] = {}
+    for tokens in sets.values():
+        for t in tokens:
+            count[t] = count.get(t, 0) + 1
+
+    out, taken = [], set()
+    for job in others:
+        mine = {t for t in sets[id(job)] if count[t] == 2}
+        matches = [p for p in primaries if mine & sets[id(p)]]
+        if len(matches) == 1 and id(matches[0]) not in taken:
+            taken.add(id(matches[0]))
+            out.append((matches[0], job))
+    return out
 
 
 def merge_translations(jobs: list[dict]) -> tuple[list[dict], int]:
@@ -168,32 +240,25 @@ def merge_translations(jobs: list[dict]) -> tuple[list[dict], int]:
             kept.extend(members)
             continue
 
-        # Pair each translation with the nearest advert id in the main language,
-        # which is how the site numbers the rows it writes together.
         main_lang = "en" if "en" in by_lang else max(by_lang, key=lambda k: len(by_lang[k]))
         primaries = by_lang.pop(main_lang)
-        for job in primaries:
-            kept.append(job)
-
-        def num(j: dict) -> int:
-            try:
-                return int(j["id"])
-            except (ValueError, KeyError):
-                return 0
-
+        slot = {id(p): n for n, p in enumerate(primaries)}
+        survivors = list(primaries)
         for others in by_lang.values():
-            for job in others:
-                target = min(primaries, key=lambda p: abs(num(p) - num(job)))
-                winner = prefer(target, job)
-                loser = job if winner is target else target
+            paired = _pairs(primaries, others)
+            absorbed = {id(job) for _, job in paired}
+            kept.extend(job for job in others if id(job) not in absorbed)
+            for target, job in paired:
+                current = survivors[slot[id(target)]]
+                winner = prefer(current, job)
+                loser = job if winner is current else current
                 winner.setdefault("also_posted_as", []).append({
                     "id": loser["id"], "title": loser["title"],
                     "url": loser["url"], "language": loser.get("language"),
                 })
-                if winner is not target:  # translation won: swap it in
-                    kept[kept.index(target)] = winner
-                    primaries[primaries.index(target)] = winner
+                survivors[slot[id(target)]] = winner
                 merged += 1
+        kept.extend(survivors)
 
     return kept, merged
 

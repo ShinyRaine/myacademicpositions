@@ -40,11 +40,20 @@ candidate:
 #    Academic Positions 是付费聚合站，覆盖不全——2026-10-30 实测它收了 KTH 全部
 #    20 个 PhD/RA 岗，但 Uppsala 只有 1 条、Linköping 1 条、Umeå 0 条，
 #    TU Delft / TUM / KIT / Edinburgh / IIT / Idiap 一条都没有。
+#    LiU、Lund、Uppsala、Umeå、Örebro、Luleå 是机器人卓越集群 RIS 的成员校，
+#    2026-12-17 起直接抓它们的官网：和 Chalmers 一样用 ReachMee 的是
+#    liu / orebro / lulea，用 Varbi 的是 lund / uppsala / umea。
 # ----------------------------------------------------------------------------
 sources:
   - ap
   - chalmers
   - kth
+  - liu
+  - lund
+  - uppsala
+  - umea
+  - orebro
+  - lulea
 
 # ----------------------------------------------------------------------------
 # 1. 硬门槛：不满足直接丢弃，连面板都不进

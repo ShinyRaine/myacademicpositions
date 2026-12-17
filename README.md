@@ -1,6 +1,6 @@
 # Position Radar
 
-持续观测三个岗位来源的新发布岗位，按我的背景和研究方向打分，把值得看的变成一个 GitHub Issue，由我在 Issue 上打 label 决定投不投；网站把这一切展示出来。
+持续观测九个岗位来源的新发布岗位，按我的背景和研究方向打分，把值得看的变成一个 GitHub Issue，由我在 Issue 上打 label 决定投不投；网站把这一切展示出来。
 
 没有后端，没有数据库。GitHub Actions 跑抓取和打分，数据以 JSON 提交进仓库，Vercel 把 `public/` 当静态站发出去。**决策的唯一真相是 Issue 的 label**，网站只是它的渲染。
 
@@ -13,6 +13,10 @@
 | `ap` | Academic Positions 的 jobs sitemap | JSON-LD（标题/雇主/地点/发布日/截止日）+ 正文 | 约 1400 条，泛欧 |
 | `kth` | `kth.se/lediga-jobb?l=en` | 标题、正文、截止日、入职日、**招聘联系人姓名和邮箱** | 约 24 条 |
 | `chalmers` | chalmers.se 内嵌的 ReachMee | 列表页就带截止日、系所、**岗位类别** | 约 32 条 |
+| `liu` / `lulea` / `orebro` | 各校官网内嵌的 ReachMee（和 Chalmers 同一套） | 截止日、编号；LiU 和 Luleå 有岗位类别 | 96 / 31 / 9 条（2026-12-17） |
+| `lund` / `uppsala` / `umea` | `<校>.varbi.com/en/` | 截止日、学院系所；广告页有编号、发布日、**联系人** | 146 / 136 / 50 条（2026-12-17） |
+
+后六所是机器人卓越集群 RIS（Robotics Institute of Sweden）的成员校。
 
 **为什么不只用 Academic Positions**：它是付费聚合站，收录的是掏钱上架的雇主，不是全网抓取。
 2026-10-30 实测——它收了 KTH 全部 20 个 PhD/RA 岗（只漏了 3 个博后和 1 个本科助理），
@@ -28,7 +32,7 @@ AP 那份的摘要和发布日会被补进来，URL 也保留。
 ## 它每天在干什么
 
 ```
-三个源各自列出当前在招            ← AP 用 sitemap，KTH/Chalmers 用列表页
+各个源列出当前在招                ← AP 用 sitemap，各校官网用列表页
           │
           │  和 data/seen.json 做差集 → 只有没见过的才去抓
           │  列表页已经给出岗位类型（Chalmers 直接有类别，KTH/AP 看标题），
@@ -210,9 +214,11 @@ cp data/jobs.json data/decisions.json public/ && \
 
 `scan` 还有 `--reconsider-skipped`：放宽 `hard_filters.position_types`（比如把 postdoc 加回来）之后用它，才会重新去看那些当初按列表页类型跳过的广告。
 
-加一个新源：在 `radar/sources/` 写一个模块，提供 `NAME`、`LABEL`、`list_ads()`、`fetch(ad)`，
-在 `radar/sources/__init__.py` 的 `REGISTRY` 里注册，再加进 `profile.yaml` 的 `sources`。
-广告 id 在模块外一律带源前缀（`kth:973983`），所以三个站各自的编号不会撞。
+加一个新源：每个源提供 `NAME`、`LABEL`、`list_ads()`、`fetch(ad)`。
+学校用的是 ReachMee 或 Varbi 的话，在 `radar/sources/reachmee.py` / `varbi.py` 末尾加一个 `Site(...)`
+放进 `SITES`；自己一套页面的，在 `radar/sources/` 写一个模块。然后在 `radar/sources/__init__.py`
+的 `REGISTRY` 和 `DEFAULT` 里登记，再加进 `profile.yaml` 的 `sources`。
+广告 id 在模块外一律带源前缀（`kth:973983`），所以各站各自的编号不会撞。
 
 ## 数据文件
 
@@ -247,10 +253,23 @@ cp data/jobs.json data/decisions.json public/ && \
 
 - **抓 `en.academicpositions.se`，不要抓 `academicpositions.com`。** 主域有 Cloudflare 挑战，
   直接 403；`.se` 门面是同样的内容，没有挑战。sitemap 里给的是 `.com` 的 URL，代码会改写主机名。
-- **Chalmers 的 ReachMee 参数会过期。** `validator` 是从
-  `web103.reachmee.com/customerjs/I003-304-5.js` 里读出来硬编码在 `sources/chalmers.py` 的。
-  哪天 Chalmers 换了它，列表会变成 0 条——scan 会记一条「该源为空」继续跑，不会整个失败，
-  但你得回那个 js 里重新抄一遍。
+- **ReachMee 的参数会过期。** 四所学校（Chalmers、LiU、Luleå、Örebro）的 `validator`
+  都硬编码在 `sources/reachmee.py` 末尾。Chalmers 的是从
+  `web103.reachmee.com/customerjs/I003-304-5.js` 读的，另外三所是从各校招聘页上
+  subscribe / profile 链接里读的。哪天学校换了它，列表会变成 0 条——scan 会记一条「该源为空」
+  继续跑，不会整个失败，但你得回那个页面重新抄一遍。
+- **ReachMee 各校的列不一样。** Chalmers 是编号/标题/截止日/系所/类别，LiU 多了用工形式和城市，
+  Luleå 只有编号和类别，Örebro 两样都没有。所以列按表头名认，类别按各校自己的词表认。
+  同一个词表不能共用：「Teachers and researchers」在 Chalmers 映射成教职，在 Luleå
+  这一类里还有研究助理，映射了就会在列表页直接跳过它们，所以 Luleå 只映射博士类别。
+- **本机跑 Varbi 可能证书校验失败。** varbi.com 的证书链顶到 Sectigo Public Server
+  Authentication Root R46。macOS 自带的 `/etc/ssl/cert.pem` 里没有这个根，环境变量
+  `SSL_CERT_FILE` 指向它时三所 Varbi 学校会报 `CERTIFICATE_VERIFY_FAILED`
+  （scan 记「listing failed」继续跑）。本地用
+  `SSL_CERT_FILE=$(python3 -c "import certifi;print(certifi.where())")` 跑；
+  Mozilla 的根证书库（2026-12-03 版）有它。
+- **LiU 有两份列表。** 瑞典语（site 6）和英文（site 7）各一份，job id 不重叠；
+  同一个岗两种语言都发的，两份里编号（diarienummer）相同，靠它配对。
 - **KTH 的联系人单元格嵌套了 div。** 非贪婪正则会停在内层 `</div>`，把邮箱丢掉；
   要按配对的 div 走。
 - **研判缓存的键是岗位 id，而岗位 id 会变。** 缓存是「上一版 jobs.json 里同 id 的那条有没有
@@ -306,9 +325,19 @@ cp data/jobs.json data/decisions.json public/ && \
 - **裸日期不能用 `astimezone()`。** `2026-11-27` 解析出来是 naive 的，
   直接转 UTC 会按本机时区偏移，截止日变成 11-26。naive 一律当成站点自己的时间，补 23:59:59。
 - **瑞典语重复广告。** KTH 和 Chalmers 同一个岗位会发英文和瑞典语两条，
-  雇主、截止日相同，发布时间差一两秒。合并的键是「雇主 + 截止日 + 发布时间精确到分钟」，
-  而且只合并不同语言的——同语言的两条永远是两个不同岗位
+  雇主、截止日相同，发布时间差一两秒。先分组：有岗位编号就按「雇主 + 编号」；
+  没有编号、但有截止日和发布时间的，按「雇主 + 截止日 + 发布时间精确到分钟」；
+  否则不合并。只合并不同语言的——同语言的两条永远是两个不同岗位
   （用发布日期当键会把 Ghent 两个不相干的 PhD 课题并成一条）。
+  组里每种语言各一条就直接配对；某种语言不止一条时，只有两条正文里有同一个
+  「专属标记」（邮箱，或六位以上、不是日期的号码，比如 KTH 的 J-2026-3998），
+  而且组里别的广告都没有这个标记，才配对，一条最多配一条同语言的译文。
+  配不上的各自保留：重复显示多看一眼，并错了就永远看不到。
+  原因是 Academic Positions 把一所学校一天的广告在同一分钟导入：2026-12-17 实测，
+  14 条 KTH 广告（截止日都是 2027-01-07）共用一个键，按「离编号最近」配对，
+  一条 cancer genomics 的英文岗吞了 6 条不相干的瑞典语岗；ETH Zürich 两条没有截止日的
+  广告只靠同一分钟就被并在一起。ReachMee 列表不给发布时间，以前这种记录的键退化成
+  「雇主 + 截止日」，同一天截止的瑞典语岗会被并进随便一条英文岗。
 - **岗位类型按标题判，正文只做严格兜底。** 一则 lektor（教职）广告会提到要指导 doktorander，
   宽松的关键词匹配会把它当成博士岗。
 - **变音符号要折叠。** 不折叠的话 `ETH Zürich` 匹配不上机构表里的 `eth zurich`。

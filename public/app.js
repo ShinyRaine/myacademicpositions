@@ -14,7 +14,11 @@ const DECISION_LABEL = {
   new: '未决策', maybe: '待定', apply: '要投', applied: '已投', skip: '跳过',
 };
 const VERDICT_LABEL = { apply: '建议投', maybe: '可考虑', skip: '不建议' };
-const SOURCE_LABEL = { ap: 'Academic Positions', kth: 'KTH 官网', chalmers: 'Chalmers 官网' };
+const SOURCE_LABEL = {
+  ap: 'Academic Positions', kth: 'KTH 官网', chalmers: 'Chalmers 官网',
+  liu: 'LiU 官网', lund: 'Lund 官网', uppsala: 'Uppsala 官网',
+  umea: 'Umeå 官网', orebro: 'Örebro 官网', lulea: 'Luleå 官网',
+};
 
 const MATERIAL_STATUS = { todo: '待办', doing: '进行中', done: '完成', na: '不适用' };
 // Only for the waiting text before the server has said which model it used.

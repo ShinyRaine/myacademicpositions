@@ -114,20 +114,115 @@ class TestMergeTranslations(unittest.TestCase):
         self.assertEqual(merged, 0)
         self.assertEqual(len(kept), 2)
 
-    def test_pairs_each_translation_with_the_nearest_advert_id(self):
+    def test_a_batch_pairs_on_the_reference_in_the_body_not_on_id_distance(self):
+        # Academic Positions imported KTH's day in one minute: same employer,
+        # deadline and posting minute for every advert. Only the KTH reference
+        # in each body says which Swedish advert is which English one's twin.
+        t, dl = "2026-12-24T04:10:11+00:00", "2027-01-07T22:59:59+00:00"
         jobs = [
-            _job("253620", "Game-Theoretic Methods", "en",
-                 "2026-10-01T03:10:11+00:00", "2026-11-01T22:59:59+00:00"),
-            _job("253622", "Deformable objects", "en",
-                 "2026-10-01T03:10:11+00:00", "2026-11-01T22:59:59+00:00"),
-            _job("253631", "Deformerbara objekt", "sv",
-                 "2026-10-01T03:10:12+00:00", "2026-11-01T22:59:59+00:00"),
+            _job("100", "Doctoral student in machine learning for cancer genomics", "en", t, dl,
+                 body="Reference number J-2026-3998. Contact anna@kth.se"),
+            _job("101", "Doctoral student in space physics", "en", t, dl,
+                 body="Reference number J-2026-3964."),
+            _job("102", "Doktorand inom rymdfysik", "sv", t, dl,
+                 body="Diarienummer J-2026-3964."),
+            _job("140", "Doktorand inom maskininlärning för cancergenomik", "sv", t, dl,
+                 body="Diarienummer J-2026-3998. Kontakt anna@kth.se"),
+        ]
+        kept, merged = classify.merge_translations(jobs)
+        self.assertEqual(merged, 2)
+        pairs = {j["id"]: [a["id"] for a in j["also_posted_as"]] for j in kept}
+        self.assertEqual(pairs, {"100": ["140"], "101": ["102"]})
+
+    def test_one_advert_never_absorbs_two_translations(self):
+        # Graz: "with doctorate" shares its number with "mit Doktorat" only;
+        # the old nearest-id pairing gave it "ohne Doktorat" as well.
+        t, dl = "2026-11-20T04:19:00+00:00", "2026-12-18T22:59:59+00:00"
+        jobs = [
+            _job("1", "University Assistant with doctorate (m/f/d)", "en", t, dl,
+                 "University of Graz", body="Ref. 4417/2026 lecturer"),
+            _job("2", "Universitätsassistent:in mit Doktorat (m/w/d)", "de", t, dl,
+                 "University of Graz", body="GZ 4417/2026 Lehre"),
+            _job("3", "Universitätsassistent:in ohne Doktorat (m/w/d)", "de", t, dl,
+                 "University of Graz", body="Tel 0316 380 3430"),
         ]
         kept, merged = classify.merge_translations(jobs)
         self.assertEqual(merged, 1)
         self.assertEqual(len(kept), 2)
-        paired = [j for j in kept if j.get("also_posted_as")]
-        self.assertEqual(paired[0]["id"], "253622")   # nearest id, not the first
+        by_id = {j["id"]: j for j in kept}
+        self.assertEqual([a["id"] for a in by_id["1"]["also_posted_as"]], ["2"])
+        self.assertIn("3", by_id)
+
+    def test_a_batch_without_anchors_stays_unmerged(self):
+        # Karolinska: two English and two Swedish adverts in one minute, no
+        # reference or contact in the bodies. Shown twice beats folded wrongly.
+        t, dl = "2026-11-25T04:11:00+00:00", "2026-12-25T22:59:59+00:00"
+        jobs = [
+            _job("1", "Research assistant in infectious disease epidemiology", "en", t, dl,
+                 "Karolinska Institutet", body="Apply by 2026-12-25."),
+            _job("2", "Doctoral (PhD) student position in adipocyte RNA biology", "en", t, dl,
+                 "Karolinska Institutet", body="Apply by 2026-12-25."),
+            _job("3", "Forskningsassistent inom infektionsepidemiologi", "sv", t, dl,
+                 "Karolinska Institutet", body="Sök senast 2026-12-25."),
+            _job("4", "Doktorandplats inom RNA-biologi i adipocyter", "sv", t, dl,
+                 "Karolinska Institutet", body="Sök senast 2026-12-25."),
+        ]
+        kept, merged = classify.merge_translations(jobs)
+        self.assertEqual(merged, 0)
+        self.assertEqual(len(kept), 4)
+
+    def test_no_deadline_never_pairs_on_the_posting_minute(self):
+        # ETH Zürich: an embryology PhD and a German advert on population
+        # decline, both without a deadline, imported in the same minute.
+        jobs = [
+            _job("253786", "PhD Position in Digital Twins of Embryonic Development", "en",
+                 "2026-10-05T13:05:07+00:00", None, "ETH Zürich"),
+            _job("253790", "Doktorand:in in Wahrnehmung des Bevölkerungsrückgangs (m/w/d)", "de",
+                 "2026-10-05T13:05:07+00:00", None, "ETH Zürich"),
+        ]
+        kept, merged = classify.merge_translations(jobs)
+        self.assertEqual(merged, 0)
+        self.assertEqual(len(kept), 2)
+
+    def test_dates_are_not_anchors(self):
+        self.assertEqual(classify.anchors({"body": "Deadline 2027-01-07, start 2027-03-01"}), set())
+        self.assertEqual(classify.anchors({"body": "Ref J-2026-3998, +46 8 790 60 00"}),
+                         {"20263998", "4687906000"})
+
+    def test_a_shared_reference_pairs_adverts_without_a_posting_time(self):
+        # Linköping's Swedish and English lists: no posting time, same diarienummer.
+        sv = _job("30447", "Postdoktor inom kritisk datavisualisering", "sv",
+                  None, "2027-01-07T23:59:59+00:00", "Linköping University")
+        en = _job("30439", "Postdoc in critical data visualization", "en",
+                  None, "2027-01-07T23:59:59+00:00", "Linköping University")
+        sv["reference"] = en["reference"] = "LiU-2026-05797"
+        kept, merged = classify.merge_translations([sv, en])
+        self.assertEqual(merged, 1)
+        self.assertEqual([j["id"] for j in kept], ["30439"])
+
+    def test_no_posting_time_and_no_reference_never_merges(self):
+        # Örebro: neither field. Same employer and deadline, different
+        # languages, two different vacancies.
+        jobs = [
+            _job("13094", "Doktorand i sociologi", "sv",
+                 None, "2027-01-07T23:59:59+00:00", "Örebro University"),
+            _job("13101", "PhD student in robotics", "en",
+                 None, "2027-01-07T23:59:59+00:00", "Örebro University"),
+        ]
+        kept, merged = classify.merge_translations(jobs)
+        self.assertEqual(merged, 0)
+        self.assertEqual(len(kept), 2)
+
+    def test_different_references_never_merge_even_on_the_same_day(self):
+        # Varbi gives only a posting date; the reference keeps two same-day
+        # Lund adverts in different languages apart.
+        a = _job("1", "Doktorand i statistik", "sv",
+                 "2026-12-17T23:59:59+00:00", "2027-01-18T23:59:59+00:00", "Lund University")
+        b = _job("2", "PhD student in robotics", "en",
+                 "2026-12-17T23:59:59+00:00", "2027-01-18T23:59:59+00:00", "Lund University")
+        a["reference"], b["reference"] = "PA2026/3393", "PA2026/3401"
+        kept, merged = classify.merge_translations([a, b])
+        self.assertEqual(merged, 0)
 
 
 class TestScoring(unittest.TestCase):
