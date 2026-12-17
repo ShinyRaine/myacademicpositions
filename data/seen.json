@@ -18394,6 +18394,12 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15207"
  },
+ "chalmers:15210": {
+  "first_seen": "2026-12-17T19:43:37+00:00",
+  "skipped": "listed-type:professor",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15210"
+ },
  "chalmers:15211": {
   "first_seen": "2026-11-23T18:00:38+00:00",
   "skipped": "listed-type:postdoc",
@@ -18522,6 +18528,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15250"
  },
+ "chalmers:15251": {
+  "first_seen": "2026-12-17T19:43:45+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15251"
+ },
  "chalmers:15253": {
   "first_seen": "2026-12-10T22:34:02+00:00",
   "source": "chalmers",
@@ -18542,6 +18553,11 @@
   "skipped": "listed-type:postdoc",
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15256"
+ },
+ "chalmers:15263": {
+  "first_seen": "2026-12-17T19:43:47+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15263"
  },
  "chalmers:15267": {
   "first_seen": "2026-12-16T17:10:14+00:00",
@@ -18608,6 +18624,21 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15285"
  },
+ "chalmers:15288": {
+  "first_seen": "2026-12-17T19:43:43+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15288"
+ },
+ "chalmers:15289": {
+  "first_seen": "2026-12-17T19:43:39+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15289"
+ },
+ "chalmers:15290": {
+  "first_seen": "2026-12-17T19:43:41+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15290"
+ },
  "chalmers:15294": {
   "first_seen": "2026-12-17T12:57:48+00:00",
   "skipped": "listed-type:postdoc",
@@ -18665,6 +18696,12 @@
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/1001268?l=en"
  },
+ "kth:1001287": {
+  "first_seen": "2026-12-17T19:43:49+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1001287?l=en"
+ },
  "kth:1001622": {
   "first_seen": "2026-12-15T01:32:18+00:00",
   "source": "kth",
@@ -18698,6 +18735,12 @@
   "skipped": "listed-type:postdoc",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/1002601?l=en"
+ },
+ "kth:1002667": {
+  "first_seen": "2026-12-17T19:43:49+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1002667?l=en"
  },
  "kth:1002762": {
   "first_seen": "2026-12-16T17:10:16+00:00",
@@ -18740,6 +18783,12 @@
   "skipped": "listed-type:researcher",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/1003496?l=en"
+ },
+ "kth:1003586": {
+  "first_seen": "2026-12-17T19:43:49+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/1003586?l=en"
  },
  "kth:925980": {
   "first_seen": "2026-10-30T11:15:32+00:00",
@@ -19426,6 +19475,11 @@
   "skipped": "listed-type:postdoc",
   "source": "kth",
   "url": "https://www.kth.se/lediga-jobb/998915?l=en"
+ },
+ "kth:999388": {
+  "first_seen": "2026-12-17T19:43:51+00:00",
+  "source": "kth",
+  "url": "https://www.kth.se/lediga-jobb/999388?l=en"
  },
  "kth:999435": {
   "first_seen": "2026-12-08T18:15:52+00:00",
