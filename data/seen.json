@@ -20482,6 +20482,16 @@
   "source": "lulea",
   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10838"
  },
+ "lulea:10841": {
+  "first_seen": "2026-12-18T19:45:02+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10841"
+ },
+ "lulea:10843": {
+  "first_seen": "2026-12-18T19:45:00+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10843"
+ },
  "lund:1000001": {
   "first_seen": "2026-12-18T12:40:48+00:00",
   "skipped": "listed-type:researcher",
@@ -20604,6 +20614,11 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1001512/"
  },
+ "lund:1001630": {
+  "first_seen": "2026-12-18T19:44:42+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1001630/"
+ },
  "lund:1001726": {
   "first_seen": "2026-12-18T12:40:55+00:00",
   "source": "lund",
@@ -20673,6 +20688,12 @@
   "skipped": "listed-type:engineer",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1003349/"
+ },
+ "lund:1003521": {
+  "first_seen": "2026-12-18T19:44:37+00:00",
+  "skipped": "listed-type:management",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1003521/"
  },
  "lund:1003748": {
   "first_seen": "2026-12-18T12:40:57+00:00",
@@ -20990,6 +21011,11 @@
   "first_seen": "2026-12-18T12:41:05+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:992452/"
+ },
+ "lund:992687": {
+  "first_seen": "2026-12-18T19:44:39+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:992687/"
  },
  "lund:992837": {
   "first_seen": "2026-12-18T12:40:48+00:00",
@@ -21323,6 +21349,21 @@
   "source": "orebro",
   "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13125"
  },
+ "orebro:13138": {
+  "first_seen": "2026-12-18T19:44:56+00:00",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13138"
+ },
+ "orebro:13140": {
+  "first_seen": "2026-12-18T19:44:54+00:00",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13140"
+ },
+ "orebro:13142": {
+  "first_seen": "2026-12-18T19:44:52+00:00",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13142"
+ },
  "umea:1000120": {
   "first_seen": "2026-12-18T12:47:17+00:00",
   "source": "umea",
@@ -21365,6 +21406,12 @@
   "skipped": "listed-type:postdoc",
   "source": "umea",
   "url": "https://umu.varbi.com/en/what:job/jobID:1001445/"
+ },
+ "umea:1001906": {
+  "first_seen": "2026-12-18T19:44:49+00:00",
+  "skipped": "listed-type:management",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:1001906/"
  },
  "umea:1002067": {
   "first_seen": "2026-12-18T12:47:26+00:00",
@@ -21766,6 +21813,12 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1001871/"
  },
+ "uppsala:1001886": {
+  "first_seen": "2026-12-18T19:44:44+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1001886/"
+ },
  "uppsala:1002006": {
   "first_seen": "2026-12-18T12:44:12+00:00",
   "skipped": "listed-type:researcher",
@@ -21840,6 +21893,11 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1003680/"
  },
+ "uppsala:1003696": {
+  "first_seen": "2026-12-18T19:44:46+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1003696/"
+ },
  "uppsala:1003801": {
   "first_seen": "2026-12-18T12:44:18+00:00",
   "source": "uppsala",
@@ -21850,6 +21908,12 @@
   "skipped": "listed-type:management",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1004149/"
+ },
+ "uppsala:1004379": {
+  "first_seen": "2026-12-18T19:44:44+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1004379/"
  },
  "uppsala:901743": {
   "first_seen": "2026-12-18T12:46:48+00:00",
@@ -21867,11 +21931,23 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:950214/"
  },
+ "uppsala:965314": {
+  "first_seen": "2026-12-18T19:44:44+00:00",
+  "skipped": "listed-type:professor",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:965314/"
+ },
  "uppsala:971903": {
   "first_seen": "2026-12-18T12:44:12+00:00",
   "skipped": "listed-type:professor",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:971903/"
+ },
+ "uppsala:972251": {
+  "first_seen": "2026-12-18T19:44:44+00:00",
+  "skipped": "listed-type:professor",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:972251/"
  },
  "uppsala:973076": {
   "first_seen": "2026-12-18T12:44:47+00:00",
