@@ -19319,6 +19319,12 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/f-rsteamanuensis-f-rstelektor-universitetslektor-innen-matematikkdidaktikk/256768"
  },
+ "chalmers:14836": {
+  "first_seen": "2026-12-21T15:06:17+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=14836"
+ },
  "chalmers:14972": {
   "first_seen": "2026-10-30T11:15:13+00:00",
   "source": "chalmers",
@@ -20810,6 +20816,12 @@
   "source": "liu",
   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=29821"
  },
+ "liu:29827": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:professor",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=29827"
+ },
  "liu:29846": {
   "first_seen": "2026-12-18T12:39:55+00:00",
   "source": "liu",
@@ -21214,6 +21226,12 @@
   "source": "liu",
   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30418"
  },
+ "liu:30421": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30421"
+ },
  "liu:30423": {
   "first_seen": "2026-12-18T12:39:43+00:00",
   "source": "liu",
@@ -21229,6 +21247,18 @@
   "skipped": "listed-type:engineer",
   "source": "liu",
   "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30427"
+ },
+ "liu:30428": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30428"
+ },
+ "liu:30429": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30429"
  },
  "liu:30431": {
   "first_seen": "2026-12-18T12:39:38+00:00",
@@ -21278,6 +21308,62 @@
   "first_seen": "2026-12-18T12:39:26+00:00",
   "source": "liu",
   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30448"
+ },
+ "liu:30461": {
+  "first_seen": "2026-12-21T15:06:26+00:00",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30461"
+ },
+ "liu:30462": {
+  "first_seen": "2026-12-21T15:06:24+00:00",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30462"
+ },
+ "liu:30464": {
+  "first_seen": "2026-12-21T15:06:30+00:00",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30464"
+ },
+ "liu:30466": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30466"
+ },
+ "liu:30467": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30467"
+ },
+ "liu:30468": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30468"
+ },
+ "liu:30470": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30470"
+ },
+ "liu:30476": {
+  "first_seen": "2026-12-21T15:06:28+00:00",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30476"
+ },
+ "liu:30480": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30480"
+ },
+ "liu:30481": {
+  "first_seen": "2026-12-21T15:06:22+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "liu",
+  "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30481"
  },
  "lulea:10316": {
   "first_seen": "2026-12-18T12:49:00+00:00",
@@ -21482,6 +21568,66 @@
   "source": "lulea",
   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10843"
  },
+ "lulea:10845": {
+  "first_seen": "2026-12-21T15:07:16+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10845"
+ },
+ "lulea:10848": {
+  "first_seen": "2026-12-21T15:07:14+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10848"
+ },
+ "lulea:10852": {
+  "first_seen": "2026-12-21T15:07:05+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10852"
+ },
+ "lulea:10854": {
+  "first_seen": "2026-12-21T15:07:12+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10854"
+ },
+ "lulea:10857": {
+  "first_seen": "2026-12-21T15:07:05+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10857"
+ },
+ "lulea:10859": {
+  "first_seen": "2026-12-21T15:07:05+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10859"
+ },
+ "lulea:10861": {
+  "first_seen": "2026-12-21T15:07:05+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10861"
+ },
+ "lulea:10863": {
+  "first_seen": "2026-12-21T15:07:05+00:00",
+  "skipped": "listed-type:professor",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10863"
+ },
+ "lulea:10866": {
+  "first_seen": "2026-12-21T15:07:11+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10866"
+ },
+ "lulea:10867": {
+  "first_seen": "2026-12-21T15:07:09+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10867"
+ },
+ "lulea:10869": {
+  "first_seen": "2026-12-21T15:07:07+00:00",
+  "source": "lulea",
+  "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10869"
+ },
  "lund:1000001": {
   "first_seen": "2026-12-18T12:40:48+00:00",
   "skipped": "listed-type:researcher",
@@ -21685,6 +21831,12 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1003521/"
  },
+ "lund:1003639": {
+  "first_seen": "2026-12-21T15:06:32+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1003639/"
+ },
  "lund:1003748": {
   "first_seen": "2026-12-18T12:40:57+00:00",
   "source": "lund",
@@ -21695,10 +21847,20 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1003951/"
  },
+ "lund:1004349": {
+  "first_seen": "2026-12-21T15:06:38+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1004349/"
+ },
  "lund:1004459": {
   "first_seen": "2026-12-19T12:01:34+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1004459/"
+ },
+ "lund:1005024": {
+  "first_seen": "2026-12-21T15:06:40+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1005024/"
  },
  "lund:902067": {
   "first_seen": "2026-12-18T12:40:48+00:00",
@@ -21846,6 +22008,12 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:986577/"
  },
+ "lund:986580": {
+  "first_seen": "2026-12-21T15:06:32+00:00",
+  "skipped": "listed-type:professor",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:986580/"
+ },
  "lund:986669": {
   "first_seen": "2026-12-18T12:43:35+00:00",
   "source": "lund",
@@ -21984,6 +22152,11 @@
   "first_seen": "2026-12-18T12:42:03+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:990918/"
+ },
+ "lund:990946": {
+  "first_seen": "2026-12-21T15:06:34+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:990946/"
  },
  "lund:991326": {
   "first_seen": "2026-12-18T12:40:48+00:00",
@@ -22187,10 +22360,21 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:996599/"
  },
+ "lund:996666": {
+  "first_seen": "2026-12-21T15:06:32+00:00",
+  "skipped": "listed-type:professor",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:996666/"
+ },
  "lund:996694": {
   "first_seen": "2026-12-18T12:42:07+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:996694/"
+ },
+ "lund:996899": {
+  "first_seen": "2026-12-21T15:06:36+00:00",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:996899/"
  },
  "lund:997435": {
   "first_seen": "2026-12-18T12:42:41+00:00",
@@ -22440,10 +22624,26 @@
   "source": "umea",
   "url": "https://umu.varbi.com/en/what:job/jobID:1003096/"
  },
+ "umea:1003501": {
+  "first_seen": "2026-12-21T15:07:00+00:00",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:1003501/"
+ },
  "umea:1003942": {
   "first_seen": "2026-12-18T12:47:14+00:00",
   "source": "umea",
   "url": "https://umu.varbi.com/en/what:job/jobID:1003942/"
+ },
+ "umea:1004094": {
+  "first_seen": "2026-12-21T15:06:54+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:1004094/"
+ },
+ "umea:1004768": {
+  "first_seen": "2026-12-21T15:07:02+00:00",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:1004768/"
  },
  "umea:974993": {
   "first_seen": "2026-12-18T12:47:09+00:00",
@@ -22462,6 +22662,16 @@
   "skipped": "listed-type:professor",
   "source": "umea",
   "url": "https://umu.varbi.com/en/what:job/jobID:979112/"
+ },
+ "umea:982123": {
+  "first_seen": "2026-12-21T15:06:56+00:00",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:982123/"
+ },
+ "umea:982125": {
+  "first_seen": "2026-12-21T15:06:58+00:00",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:982125/"
  },
  "umea:986995": {
   "first_seen": "2026-12-18T12:48:06+00:00",
@@ -22878,10 +23088,20 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1003134/"
  },
+ "uppsala:1003254": {
+  "first_seen": "2026-12-21T15:06:44+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1003254/"
+ },
  "uppsala:1003455": {
   "first_seen": "2026-12-18T12:44:33+00:00",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1003455/"
+ },
+ "uppsala:1003483": {
+  "first_seen": "2026-12-21T15:06:52+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1003483/"
  },
  "uppsala:1003680": {
   "first_seen": "2026-12-18T12:44:35+00:00",
@@ -22904,11 +23124,26 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1004149/"
  },
+ "uppsala:1004344": {
+  "first_seen": "2026-12-21T15:06:50+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1004344/"
+ },
  "uppsala:1004379": {
   "first_seen": "2026-12-18T19:44:44+00:00",
   "skipped": "listed-type:researcher",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1004379/"
+ },
+ "uppsala:1004539": {
+  "first_seen": "2026-12-21T15:06:46+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1004539/"
+ },
+ "uppsala:1005171": {
+  "first_seen": "2026-12-21T15:06:48+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1005171/"
  },
  "uppsala:901743": {
   "first_seen": "2026-12-18T12:46:48+00:00",
@@ -22953,6 +23188,12 @@
   "first_seen": "2026-12-18T12:44:14+00:00",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:978917/"
+ },
+ "uppsala:980420": {
+  "first_seen": "2026-12-21T15:06:42+00:00",
+  "skipped": "listed-type:professor",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:980420/"
  },
  "uppsala:981833": {
   "first_seen": "2026-12-18T12:46:34+00:00",
@@ -23234,6 +23475,18 @@
   "first_seen": "2026-12-18T12:45:43+00:00",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:997203/"
+ },
+ "uppsala:997241": {
+  "first_seen": "2026-12-21T15:06:42+00:00",
+  "skipped": "listed-type:professor",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:997241/"
+ },
+ "uppsala:997245": {
+  "first_seen": "2026-12-21T15:06:42+00:00",
+  "skipped": "listed-type:professor",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:997245/"
  },
  "uppsala:997267": {
   "first_seen": "2026-12-18T12:45:55+00:00",
