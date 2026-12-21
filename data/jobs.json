@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 558,
+  "on_board": 557,
   "tier_A": 0,
   "tier_B": 1,
   "tier_C": 12,
-  "tier_D": 545,
-  "urgent": 106
+  "tier_D": 544,
+  "urgent": 103
  },
- "generated_at": "2026-12-21T15:07:32+00:00",
+ "generated_at": "2026-12-21T22:37:10+00:00",
  "jobs": [
   {
    "also_listed_on": [
@@ -1417,6 +1417,93 @@
    "breakdown": [
     {
      "applied": 10.0,
+     "factor": 0.5,
+     "hits": [
+      "robot",
+      "robotic"
+     ],
+     "kind": "topic",
+     "label": "robotics",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 20,
+     "where": "body"
+    },
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "reinforcement learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "automation",
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Gothenburg",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 29,
+   "deadline": "2027-01-19T23:59:59+00:00",
+   "department": "Mechanical engineering (ME)",
+   "employer": "Chalmers University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T22:36:22+00:00",
+   "flags": [
+    {
+     "hits": [
+      "chalmers"
+     ],
+     "label": "home",
+     "name": "本校",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "chalmers:15292",
+   "language": "en",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "20260614",
+   "score": 14,
+   "source": "chalmers",
+   "summary": "How does a vehicle respond when its conditions, propulsion system or terrain changes—and how can we model that response well enough to support future development? As a doctoral student in Vehicle Dynamics, you will work with mathematical models, dynamic simulation, optimisation, experiments and real vehicles in the UNITE project.  About us",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Vehicle Dynamics for on-road and off-road heavy vehicles with electric axles",
+   "topic_score": 14,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15292"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
      "factor": 1.0,
      "hits": [
       "digital twin"
@@ -2391,7 +2478,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2026-12-25T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -2627,7 +2714,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 242,
+   "days_left": 241,
    "deadline": "2027-08-20T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -3232,7 +3319,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 99,
+   "days_left": 98,
    "deadline": "2027-03-30T21:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -4442,7 +4529,7 @@
    ],
    "city": "Luxembourg",
    "country": "Luxembourg",
-   "days_left": 243,
+   "days_left": 242,
    "deadline": "2027-08-21T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -4621,7 +4708,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 56,
+   "days_left": 55,
    "deadline": "2027-02-15T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -4765,7 +4852,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 215,
+   "days_left": 214,
    "deadline": "2027-07-24T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -4830,7 +4917,7 @@
    "city": "Tallinn",
    "contact": "",
    "country": "Estonia",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2026-12-25T21:59:59+00:00",
    "department": "",
    "employer": "Tallinn University of Technology",
@@ -5175,7 +5262,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 288,
+   "days_left": 287,
    "deadline": "2027-10-05T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -6156,7 +6243,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 187,
+   "days_left": 186,
    "deadline": "2027-06-26T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -6208,7 +6295,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 187,
+   "days_left": 186,
    "deadline": "2027-06-26T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -6755,7 +6842,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 28,
+   "days_left": 27,
    "deadline": "2027-01-18T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -7271,7 +7358,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 288,
+   "days_left": 287,
    "deadline": "2027-10-05T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -7851,7 +7938,7 @@
    "city": "Leuven",
    "contact": "",
    "country": "Belgium",
-   "days_left": 100,
+   "days_left": 99,
    "deadline": "2027-03-31T21:59:59+00:00",
    "department": "",
    "employer": "KU Leuven",
@@ -8408,7 +8495,7 @@
    ],
    "city": "Jerusalem",
    "country": "Israel",
-   "days_left": 28,
+   "days_left": 27,
    "deadline": "2027-01-18T21:59:59+00:00",
    "employer": "The Hebrew University of Jerusalem",
    "employment_type": "",
@@ -8598,7 +8685,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 177,
+   "days_left": 176,
    "deadline": "2027-06-16T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -8638,7 +8725,7 @@
    "city": "Versailles",
    "contact": "",
    "country": "France",
-   "days_left": 120,
+   "days_left": 119,
    "deadline": "2027-04-20T21:59:59+00:00",
    "department": "",
    "employer": "HEC Paris",
@@ -9076,7 +9163,7 @@
    "city": "Amsterdam",
    "contact": "",
    "country": "The Netherlands",
-   "days_left": 150,
+   "days_left": 149,
    "deadline": "2027-05-20T21:59:59+00:00",
    "department": "",
    "employer": "Advanced Research Center for Nanolithography ARCNL",
@@ -11412,7 +11499,7 @@
    ],
    "city": "Enschede",
    "country": "The Netherlands",
-   "days_left": 191,
+   "days_left": 190,
    "deadline": "2027-06-30T21:59:59+00:00",
    "employer": "University of Twente",
    "employment_type": "",
@@ -11667,7 +11754,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 302,
+   "days_left": 301,
    "deadline": "2027-10-19T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -12460,55 +12547,6 @@
    "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15167"
   },
   {
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Tampere",
-   "contact": "",
-   "country": "Finland",
-   "days_left": 0,
-   "deadline": "2026-12-21T21:59:59+00:00",
-   "department": "",
-   "employer": "Tampere University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-28T15:29:25+00:00",
-   "flags": [
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:255767",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-27T13:29:08+00:00",
-   "score": 1,
-   "source": "ap",
-   "summary": "PhD position: develop multiscale methods for fibre‑reinforced composites using microbond interface tests, mesoscale specimens and FE simulation; MSc in materials/mech, FEA skills.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Researcher (Multiscale testing and simulation of fibre reinforced composites)",
-   "topic_score": 1,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-multiscale-testing-and-simulation-of-fibre-reinforced-composites/255767"
-  },
-  {
    "also_posted_as": [
     {
      "id": "ap:255832",
@@ -12629,55 +12667,6 @@
    "topic_score": 1,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/stockholm-university-dsv/2026/phd-student-in-computer-and-systems-sciences-with-focus-on-nuclear-reliability-and-energy-transition/255869"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Tampere",
-   "contact": "",
-   "country": "Finland",
-   "days_left": 0,
-   "deadline": "2026-12-21T21:59:59+00:00",
-   "department": "",
-   "employer": "Tampere University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-02T02:17:01+00:00",
-   "flags": [
-    {
-     "hits": [
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:255877",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-01T12:41:56+00:00",
-   "score": 1,
-   "source": "ap",
-   "summary": "PhD role in ultra-low-power IC design: develop predictive voltage regulators & adaptive power delivery for low-power SoCs. Requires MSc, tape-out/validation and PCB prototyping.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Researcher (Microelectronics/IC Design)",
-   "topic_score": 1,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/tampere-university/2026/doctoral-researcher-microelectronics-ic-design/255877"
   },
   {
    "breakdown": [
@@ -13766,6 +13755,73 @@
    "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30304"
   },
   {
+   "also_posted_as": [
+    {
+     "id": "liu:30461",
+     "language": "sv",
+     "title": "Doktorand i hållbara system: att mobilisera organiska resurser från städer och ‎stadsnära områden för biogasproduktion",
+     "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30461"
+    }
+   ],
+   "breakdown": [
+    {
+     "applied": 1.2,
+     "factor": 0.3,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Linkoping",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 42,
+   "deadline": "2027-02-01T23:59:59+00:00",
+   "department": "IEI - Department of Management and Engineering",
+   "employer": "Linköping University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T15:06:24+00:00",
+   "flags": [
+    {
+     "hits": [
+      "linkoping",
+      "linköping"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "liu:30462",
+   "language": "en",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "IEI-2026-00889",
+   "score": 1,
+   "source": "liu",
+   "summary": "We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By having the courage to think freely and innovate, our actions together, large and small, contribute to a better world. We look forward to receiving your application!  How can organic resources from cities and their surrounding areas be mobilised for biogas production while creating value through renewable energy, nutrient recycling and stronger urban-ag",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student in sustainable systems: mobilising urban and peri-urban organic resources for biogas production",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30462"
+  },
+  {
    "breakdown": [
     {
      "applied": 0.6,
@@ -14040,77 +14096,10 @@
    "url": "https://uu.varbi.com/en/what:job/jobID:989218/"
   },
   {
-   "also_posted_as": [
-    {
-     "id": "liu:30461",
-     "language": "sv",
-     "title": "Doktorand i hållbara system: att mobilisera organiska resurser från städer och ‎stadsnära områden för biogasproduktion",
-     "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30461"
-    }
-   ],
-   "breakdown": [
-    {
-     "applied": 1.2,
-     "factor": 0.3,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Linkoping",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 42,
-   "deadline": "2027-02-01T23:59:59+00:00",
-   "department": "IEI - Department of Management and Engineering",
-   "employer": "Linköping University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-21T15:06:24+00:00",
-   "flags": [
-    {
-     "hits": [
-      "linkoping",
-      "linköping"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "liu:30462",
-   "language": "en",
-   "position_type": "phd",
-   "posted": null,
-   "reference": "IEI-2026-00889",
-   "score": 1,
-   "source": "liu",
-   "summary": "We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By having the courage to think freely and innovate, our actions together, large and small, contribute to a better world. We look forward to receiving your application!  How can organic resources from cities and their surrounding areas be mobilised for biogas production while creating value through renewable energy, nutrient recycling and stronger urban-ag",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD student in sustainable systems: mobilising urban and peri-urban organic resources for biogas production",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30462"
-  },
-  {
    "breakdown": [],
    "city": "Jerusalem",
    "country": "Israel",
-   "days_left": 28,
+   "days_left": 27,
    "deadline": "2027-01-18T21:59:59+00:00",
    "employer": "The Hebrew University of Jerusalem",
    "employment_type": "",
@@ -14376,7 +14365,7 @@
    ],
    "city": "Esch-sur-Alzette",
    "country": "Luxembourg",
-   "days_left": 113,
+   "days_left": 112,
    "deadline": "2027-04-13T21:59:59+00:00",
    "employer": "University of Luxembourg",
    "employment_type": "",
@@ -14402,7 +14391,7 @@
    "breakdown": [],
    "city": "Munich",
    "country": "Germany",
-   "days_left": 191,
+   "days_left": 190,
    "deadline": "2027-06-30T21:59:59+00:00",
    "employer": "International Max Planck Research School for Molecules of Life (IMPRS-ML)",
    "employment_type": "",
@@ -14459,7 +14448,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 137,
+   "days_left": 136,
    "deadline": "2027-05-07T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14486,7 +14475,7 @@
    "city": "Cologne",
    "contact": "",
    "country": "Germany",
-   "days_left": 177,
+   "days_left": 176,
    "deadline": "2027-06-16T21:59:59+00:00",
    "department": "",
    "employer": "Cologne Graduate School of Ageing Research (CGA)",
@@ -14513,7 +14502,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 221,
+   "days_left": 220,
    "deadline": "2027-07-30T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14540,7 +14529,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 221,
+   "days_left": 220,
    "deadline": "2027-07-30T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14567,7 +14556,7 @@
    "city": "Martinsried",
    "contact": "",
    "country": "Germany",
-   "days_left": 231,
+   "days_left": 230,
    "deadline": "2027-08-09T21:59:59+00:00",
    "department": "",
    "employer": "International Max Planck Research School – Biological Intelligence (IMPRS-BI)",
@@ -14611,7 +14600,7 @@
    "city": "Luxembourg",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 256,
+   "days_left": 255,
    "deadline": "2027-09-03T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -14852,7 +14841,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 284,
+   "days_left": 283,
    "deadline": "2027-10-01T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -15177,7 +15166,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 296,
+   "days_left": 295,
    "deadline": "2027-10-13T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -15204,7 +15193,7 @@
    "city": "Esch-sur-Alzette",
    "contact": "",
    "country": "Luxembourg",
-   "days_left": 297,
+   "days_left": 296,
    "deadline": "2027-10-14T21:59:59+00:00",
    "department": "",
    "employer": "University of Luxembourg",
@@ -15887,7 +15876,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 56,
+   "days_left": 55,
    "deadline": "2027-02-15T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -17311,33 +17300,6 @@
   },
   {
    "breakdown": [],
-   "city": "Joensuu",
-   "contact": "",
-   "country": "Finland",
-   "days_left": 0,
-   "deadline": "2026-12-21T21:59:59+00:00",
-   "department": "",
-   "employer": "University of Eastern Finland",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-11-26T16:50:23+00:00",
-   "flags": [],
-   "id": "ap:255593",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-25T06:51:21+00:00",
-   "score": 0,
-   "source": "ap",
-   "summary": "3-year PhD on fire impacts on BVOC emissions & gene expression in boreal trees. Fieldwork at prescribed burns near Kuopio + lab molecular analyses, data analysis & publishing.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Researcher (PhD Student), Plant Molecular Physiology in Forest Ecosystems",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/university-of-eastern-finland/2026/doctoral-researcher-phd-student-plant-molecular-physiology-in-forest-ecosystems/255593"
-  },
-  {
-   "breakdown": [],
    "city": "Sant Cugat",
    "contact": "",
    "country": "Spain",
@@ -17848,7 +17810,7 @@
    "city": "Jyväskylä",
    "contact": "",
    "country": "Finland",
-   "days_left": 25,
+   "days_left": 24,
    "deadline": "2027-01-15T21:59:59+00:00",
    "department": "",
    "employer": "University of Jyväskylä",
@@ -18042,7 +18004,7 @@
    "city": "Ghent",
    "contact": "",
    "country": "Belgium",
-   "days_left": 130,
+   "days_left": 129,
    "deadline": "2027-04-30T21:59:59+00:00",
    "department": "",
    "employer": "Ghent University",
@@ -18640,7 +18602,7 @@
    "city": "Tampere",
    "contact": "",
    "country": "Finland",
-   "days_left": 28,
+   "days_left": 27,
    "deadline": "2027-01-18T21:59:59+00:00",
    "department": "",
    "employer": "Tampere University",
@@ -18667,7 +18629,7 @@
    "city": "Oulu",
    "contact": "",
    "country": "Finland",
-   "days_left": 30,
+   "days_left": 29,
    "deadline": "2027-01-20T21:59:59+00:00",
    "department": "",
    "employer": "University of Oulu",
@@ -23621,6 +23583,44 @@
   },
   {
    "breakdown": [],
+   "city": "Linköping",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2027-01-11T23:59:59+00:00",
+   "department": "IFM - Institution för fysik, kemi och biologi",
+   "employer": "Linköping University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T15:06:28+00:00",
+   "flags": [
+    {
+     "hits": [
+      "linkoping",
+      "linköping"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "liu:30476",
+   "language": "sv",
+   "position_type": "research_assistant",
+   "posted": null,
+   "reference": "IFM-2026-00587",
+   "score": 0,
+   "source": "liu",
+   "summary": "Vi har kraften från över 50 000 studenter och medarbetare. Studenter som ger framtidshopp. Medarbetare som varje dag bidrar till att Linköpings universitet tar sig an samtidens utmaningar. Vår värdegrund vilar på trovärdighet, tillit och trygghet. Genom att vara modiga, tänka fritt och göra nytt skapar vi tillsammans, med stora och små handlingar, en bättre framtid. Välkommen att söka jobb hos oss!  Om jobbet",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Forskningsassistent inom Ramanspektroskopi och sårdiagnostik",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30476"
+  },
+  {
+   "breakdown": [],
    "city": "Luleå",
    "contact": "",
    "country": "Sweden",
@@ -23960,34 +23960,6 @@
    "city": "Luleå",
    "contact": "",
    "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2027-01-15T23:59:59+00:00",
-   "department": "",
-   "employer": "Luleå University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-21T15:07:09+00:00",
-   "flags": [],
-   "id": "lulea:10867",
-   "language": "sv",
-   "position_type": "phd",
-   "posted": null,
-   "reference": "6528-2026",
-   "score": 0,
-   "source": "lulea",
-   "summary": "Är du redo att ta nästa steg i din akademiska resa? Som doktorand hos oss får du arbeta nära ledande forskare i en stark och internationell forskningsmiljö, med tillgång till avancerad labbutrustning och goda finansieringsmöjligheter. Du erbjuds en trygg anställning, handledning av hög kvalitet och utrymme att växa, både som forskare och som person.  Forskningsämnet robotik och artificiell intelligens (RAI) vid Institutionen för system- och rymdteknik vid Luleå tekniska universitet expanderar och söker en doktorand för att stärka forskningen inom intelligenta mjuka robotsystem. Vårt internatio",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand i robotik och artificiell intelligens",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10867"
-  },
-  {
-   "breakdown": [],
-   "city": "Luleå",
-   "contact": "",
-   "country": "Sweden",
    "days_left": 21,
    "deadline": "2027-01-11T23:59:59+00:00",
    "department": "",
@@ -24010,6 +23982,34 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10848"
+  },
+  {
+   "breakdown": [],
+   "city": "Luleå",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "",
+   "employer": "Luleå University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T15:07:09+00:00",
+   "flags": [],
+   "id": "lulea:10867",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "6528-2026",
+   "score": 0,
+   "source": "lulea",
+   "summary": "Är du redo att ta nästa steg i din akademiska resa? Som doktorand hos oss får du arbeta nära ledande forskare i en stark och internationell forskningsmiljö, med tillgång till avancerad labbutrustning och goda finansieringsmöjligheter. Du erbjuds en trygg anställning, handledning av hög kvalitet och utrymme att växa, både som forskare och som person.  Forskningsämnet robotik och artificiell intelligens (RAI) vid Institutionen för system- och rymdteknik vid Luleå tekniska universitet expanderar och söker en doktorand för att stärka forskningen inom intelligenta mjuka robotsystem. Vårt internatio",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand i robotik och artificiell intelligens",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10867"
   },
   {
    "breakdown": [],
@@ -24858,6 +24858,43 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://lu.varbi.com/en/what:job/jobID:990918/"
+  },
+  {
+   "breakdown": [],
+   "city": "Lund",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 41,
+   "deadline": "2027-01-31T23:59:59+00:00",
+   "department": "Lunds universitet, LTH, Institutionen för bygg- och miljöteknologi",
+   "employer": "Lund University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T15:06:34+00:00",
+   "flags": [
+    {
+     "hits": [
+      "lund university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "lund:990946",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "",
+   "score": 0,
+   "source": "lund",
+   "summary": "Beskrivning av verksamheten Institutionen för bygg- och miljöteknik består av nio avdelningar, allt från byggnadsfysik, brandteknik, vattenresurshantering till riskhantering och samhällssäkerhet, och sysselsätter cirka 150 personer i en stimulerande och internationell miljö bestående av doktorander, postdoktorer, lärare och forskare från många delar av världen. Arbetsmiljön kännetecknas av engagemang, samarbete, kreativitet och personligt ansvar och att alla ska ges möjlighet att växa personligt och professionellt. Tjänsten är placerad vid avdelningen för riskhantering och samhällssäkerhet vid",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand i risk och säkerhet med fokus på informationsdelning inom Sveriges beredskapssystem",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://lu.varbi.com/en/what:job/jobID:990946/"
   },
   {
    "breakdown": [],
@@ -26642,6 +26679,142 @@
      "applied": -30,
      "factor": 1.0,
      "hits": [
+      "pharmac",
+      "organic chemistry"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 42,
+   "deadline": "2027-02-01T23:59:59+00:00",
+   "department": "Department of Chemistry for Life Sciences",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-21T15:06:46+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:1004539",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T23:59:59+00:00",
+   "reference": "UFV-PA 2026/4177",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "The Department of Chemistry for Life Sciences conducts research and education in analytical chemistry, biochemistry, and organic chemistry. More than 100 people, including around 45 PhD students, work at the department. New employees and students are recruited from all over the world and English is the main working language. The department is located at the Biomedical Centre in Uppsala, which facilitates collaborations with research groups in biology, pharmacy, medicine and SciLifeLab and gives access to advanced infrastructure for experimental and theoretical studies. The international enviro",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student in Chemistry with specialisation in Organic Chemistry",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1004539/"
+  },
+  {
+   "breakdown": [],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 18,
+   "deadline": "2027-01-08T23:59:59+00:00",
+   "department": "Uppsala universitet, Institutionen för folkhälso- och vårdvetenskap",
+   "employer": "Uppsala University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-21T15:06:48+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:1005171",
+   "language": "sv",
+   "position_type": "research_assistant",
+   "posted": null,
+   "reference": "",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "Vill du arbeta med forskning om nyanlända familjer, med stöd av kompetenta och trevliga kollegor i en internationell miljö? Vill du ha en arbetsgivare som satsar på ett hållbart medarbetarskap och erbjuder trygga, förmånliga arbetsvillkor? Välkommen att söka anställning som forskningsassistent på Uppsala universitet. Forskargruppen CHAP (Child Health and Parenting) är en tvärvetenskaplig grupp med fokus på utvärdering av samhällets insatser för barns och föräldrars psykiska hälsa. Vår forskning bedrivs i projekt och ofta i samarbete med kommuner, landsting, frivilligorganisationer och myndighe",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Forskningsassistent",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1005171/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "immunolog"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 2,
+   "deadline": "2026-12-23T23:59:59+00:00",
+   "department": "Uppsala universitet, Institutionen för immunologi, genetik och patologi",
+   "employer": "Uppsala University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-18T12:45:41+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:996468",
+   "language": "sv",
+   "position_type": "research_assistant",
+   "posted": null,
+   "reference": "",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "Institutionen för immunologi, genetik och patologi vid Uppsala universitet har en bred forskningsprofil med starka forskargrupper inriktade på bl. a cancer, genetiska och autoimmuna sjukdomar. En av de bärande tankarna vid institutionen är att stimulera translationell forskning och därmed främja en närmare samverkan mellan medicinsk forskning och sjukvården. Forskning bedrivs inom sex forskningsprogram: cancerprecisionsmedicin, cancerimmunterapi, genomik och neurobiologi, molekylära verktyg och funktionsgenomik, neuroonkologi och neurodegeneration samt vaskulärbiologi. Delar av verksamheten är",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Forskningsassistent",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://uu.varbi.com/en/what:job/jobID:996468/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
       "sociolog"
      ],
      "kind": "exclusion",
@@ -27375,92 +27548,6 @@
      "applied": -30,
      "factor": 1.0,
      "hits": [
-      "immunolog"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 2,
-   "deadline": "2026-12-23T23:59:59+00:00",
-   "department": "Uppsala universitet, Institutionen för immunologi, genetik och patologi",
-   "employer": "Uppsala University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-18T12:45:41+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:996468",
-   "language": "sv",
-   "position_type": "research_assistant",
-   "posted": null,
-   "reference": "",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "Institutionen för immunologi, genetik och patologi vid Uppsala universitet har en bred forskningsprofil med starka forskargrupper inriktade på bl. a cancer, genetiska och autoimmuna sjukdomar. En av de bärande tankarna vid institutionen är att stimulera translationell forskning och därmed främja en närmare samverkan mellan medicinsk forskning och sjukvården. Forskning bedrivs inom sex forskningsprogram: cancerprecisionsmedicin, cancerimmunterapi, genomik och neurobiologi, molekylära verktyg och funktionsgenomik, neuroonkologi och neurodegeneration samt vaskulärbiologi. Delar av verksamheten är",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Forskningsassistent",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://uu.varbi.com/en/what:job/jobID:996468/"
-  },
-  {
-   "breakdown": [],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 18,
-   "deadline": "2027-01-08T23:59:59+00:00",
-   "department": "Uppsala universitet, Institutionen för folkhälso- och vårdvetenskap",
-   "employer": "Uppsala University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-21T15:06:48+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:1005171",
-   "language": "sv",
-   "position_type": "research_assistant",
-   "posted": null,
-   "reference": "",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "Vill du arbeta med forskning om nyanlända familjer, med stöd av kompetenta och trevliga kollegor i en internationell miljö? Vill du ha en arbetsgivare som satsar på ett hållbart medarbetarskap och erbjuder trygga, förmånliga arbetsvillkor? Välkommen att söka anställning som forskningsassistent på Uppsala universitet. Forskargruppen CHAP (Child Health and Parenting) är en tvärvetenskaplig grupp med fokus på utvärdering av samhällets insatser för barns och föräldrars psykiska hälsa. Vår forskning bedrivs i projekt och ofta i samarbete med kommuner, landsting, frivilligorganisationer och myndighe",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Forskningsassistent",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1005171/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
       "theology"
      ],
      "kind": "exclusion",
@@ -28089,88 +28176,36 @@
    "url": "https://uu.varbi.com/en/what:job/jobID:999927/"
   },
   {
-   "breakdown": [],
-   "city": "Linköping",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 21,
-   "deadline": "2027-01-11T23:59:59+00:00",
-   "department": "IFM - Institution för fysik, kemi och biologi",
-   "employer": "Linköping University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-21T15:06:28+00:00",
-   "flags": [
-    {
-     "hits": [
-      "linkoping",
-      "linköping"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "liu:30476",
-   "language": "sv",
-   "position_type": "research_assistant",
-   "posted": null,
-   "reference": "IFM-2026-00587",
-   "score": 0,
-   "source": "liu",
-   "summary": "Vi har kraften från över 50 000 studenter och medarbetare. Studenter som ger framtidshopp. Medarbetare som varje dag bidrar till att Linköpings universitet tar sig an samtidens utmaningar. Vår värdegrund vilar på trovärdighet, tillit och trygghet. Genom att vara modiga, tänka fritt och göra nytt skapar vi tillsammans, med stora och små handlingar, en bättre framtid. Välkommen att söka jobb hos oss!  Om jobbet",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Forskningsassistent inom Ramanspektroskopi och sårdiagnostik",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30476"
-  },
-  {
-   "breakdown": [],
-   "city": "Lund",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 41,
-   "deadline": "2027-01-31T23:59:59+00:00",
-   "department": "Lunds universitet, LTH, Institutionen för bygg- och miljöteknologi",
-   "employer": "Lund University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-21T15:06:34+00:00",
-   "flags": [
-    {
-     "hits": [
-      "lund university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "lund:990946",
-   "language": "sv",
-   "position_type": "phd",
-   "posted": null,
-   "reference": "",
-   "score": 0,
-   "source": "lund",
-   "summary": "Beskrivning av verksamheten Institutionen för bygg- och miljöteknik består av nio avdelningar, allt från byggnadsfysik, brandteknik, vattenresurshantering till riskhantering och samhällssäkerhet, och sysselsätter cirka 150 personer i en stimulerande och internationell miljö bestående av doktorander, postdoktorer, lärare och forskare från många delar av världen. Arbetsmiljön kännetecknas av engagemang, samarbete, kreativitet och personligt ansvar och att alla ska ges möjlighet att växa personligt och professionellt. Tjänsten är placerad vid avdelningen för riskhantering och samhällssäkerhet vid",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand i risk och säkerhet med fokus på informationsdelning inom Sveriges beredskapssystem",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://lu.varbi.com/en/what:job/jobID:990946/"
-  },
-  {
    "breakdown": [
+    {
+     "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    },
     {
      "applied": -30,
      "factor": 1.0,
      "hits": [
-      "pharmac",
-      "organic chemistry"
+      "genomic"
      ],
      "kind": "exclusion",
      "label": "off-field",
@@ -28178,40 +28213,51 @@
      "where": "title"
     }
    ],
-   "city": "Uppsala",
+   "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 42,
-   "deadline": "2027-02-01T23:59:59+00:00",
-   "department": "Department of Chemistry for Life Sciences",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
+   "days_left": 43,
+   "deadline": "2027-02-02T23:59:59+00:00",
+   "department": "Computer Science and Engineering",
+   "employer": "Chalmers University of Technology",
+   "employment_type": "",
    "expired": false,
-   "first_seen": "2026-12-21T15:06:46+00:00",
+   "first_seen": "2026-12-21T22:36:23+00:00",
    "flags": [
     {
      "hits": [
-      "uppsala university"
+      "chalmers"
      ],
-     "label": "target-institution",
-     "name": "目标机构",
+     "label": "home",
+     "name": "本校",
      "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
     }
    ],
-   "id": "uppsala:1004539",
+   "id": "chalmers:15296",
    "language": "en",
    "position_type": "phd",
-   "posted": "2026-12-21T23:59:59+00:00",
-   "reference": "UFV-PA 2026/4177",
+   "posted": null,
+   "reference": "20260643",
    "score": 0,
-   "source": "uppsala",
-   "summary": "The Department of Chemistry for Life Sciences conducts research and education in analytical chemistry, biochemistry, and organic chemistry. More than 100 people, including around 45 PhD students, work at the department. New employees and students are recruited from all over the world and English is the main working language. The department is located at the Biomedical Centre in Uppsala, which facilitates collaborations with research groups in biology, pharmacy, medicine and SciLifeLab and gives access to advanced infrastructure for experimental and theoretical studies. The international enviro",
+   "source": "chalmers",
+   "summary": "Are you passionate about pushing the boundaries of Computational Biology? We are looking for a Doctoral student to join an exciting project at the intersection of pangenomics and data science. You will develop efficient and interpretable computational methods to investigate human genetic variation and genome evolution through large-scale comparative genomic analyses. The position is based in the Computational Genomics Research (CGR) Lab , within the Data Science and AI division.  About us",
    "tier": "D",
    "tier_name": "不相关",
-   "title": "PhD student in Chemistry with specialisation in Organic Chemistry",
-   "topic_score": 0,
+   "title": "Doctoral student in Bioinformatics and Machine Learning",
+   "topic_score": 11,
    "urgent": false,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1004539/"
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15296"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",

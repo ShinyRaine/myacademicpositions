@@ -19868,6 +19868,12 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15278"
  },
+ "chalmers:15279": {
+  "first_seen": "2026-12-21T22:36:20+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15279"
+ },
  "chalmers:15280": {
   "first_seen": "2026-12-16T02:17:31+00:00",
   "skipped": "listed-type:postdoc",
@@ -19917,6 +19923,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15290"
  },
+ "chalmers:15292": {
+  "first_seen": "2026-12-21T22:36:22+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15292"
+ },
  "chalmers:15294": {
   "first_seen": "2026-12-17T12:57:48+00:00",
   "skipped": "listed-type:postdoc",
@@ -19927,6 +19938,11 @@
   "first_seen": "2026-12-18T12:38:55+00:00",
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15295"
+ },
+ "chalmers:15296": {
+  "first_seen": "2026-12-21T22:36:23+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15296"
  },
  "kth:1000339": {
   "first_seen": "2026-12-10T22:34:10+00:00",
@@ -21861,6 +21877,12 @@
   "first_seen": "2026-12-21T15:06:40+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1005024/"
+ },
+ "lund:1005543": {
+  "first_seen": "2026-12-21T22:36:46+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1005543/"
  },
  "lund:902067": {
   "first_seen": "2026-12-18T12:40:48+00:00",
