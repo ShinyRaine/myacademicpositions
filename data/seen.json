@@ -20231,6 +20231,11 @@
   "source": "chalmers",
   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15251"
  },
+ "chalmers:15252": {
+  "first_seen": "2026-12-22T20:50:08+00:00",
+  "source": "chalmers",
+  "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15252"
+ },
  "chalmers:15253": {
   "first_seen": "2026-12-10T22:34:02+00:00",
   "source": "chalmers",
@@ -23088,6 +23093,23 @@
   "source": "orebro",
   "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13142"
  },
+ "orebro:13149": {
+  "first_seen": "2026-12-22T20:50:26+00:00",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13149"
+ },
+ "orebro:13151": {
+  "first_seen": "2026-12-22T20:50:24+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13151"
+ },
+ "orebro:13153": {
+  "first_seen": "2026-12-22T20:50:24+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "orebro",
+  "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13153"
+ },
  "umea:1000120": {
   "first_seen": "2026-12-18T12:47:17+00:00",
   "source": "umea",
@@ -23228,6 +23250,11 @@
   "skipped": "listed-type:researcher",
   "source": "umea",
   "url": "https://umu.varbi.com/en/what:job/jobID:1005396/"
+ },
+ "umea:1005853": {
+  "first_seen": "2026-12-22T20:50:23+00:00",
+  "source": "umea",
+  "url": "https://umu.varbi.com/en/what:job/jobID:1005853/"
  },
  "umea:1005972": {
   "first_seen": "2026-12-22T13:58:17+00:00",

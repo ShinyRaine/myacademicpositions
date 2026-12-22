@@ -1,13 +1,13 @@
 {
  "counts": {
-  "on_board": 571,
+  "on_board": 572,
   "tier_A": 0,
   "tier_B": 3,
   "tier_C": 12,
-  "tier_D": 556,
+  "tier_D": 557,
   "urgent": 105
  },
- "generated_at": "2026-12-22T13:58:42+00:00",
+ "generated_at": "2026-12-22T20:50:39+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -176,7 +176,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 27,
+   "days_left": 26,
    "deadline": "2027-01-18T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -3424,6 +3424,57 @@
    "breakdown": [
     {
      "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning",
+      "digital twin"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    }
+   ],
+   "city": "Zurich",
+   "contact": "",
+   "country": "Switzerland",
+   "days_left": null,
+   "deadline": null,
+   "department": "",
+   "employer": "ETH Zürich",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:04+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eth zurich"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256818",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-12-21T11:05:08+00:00",
+   "reference": "",
+   "score": 10,
+   "source": "ap",
+   "summary": "Paid 6‑month research internship: build/update causal models from wearable time‑series, handle drift/missing data, evaluate on longitudinal patient data; Python (PyTorch/sklearn).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research Internship in Causal Machine Learning for Patient Digital Twins",
+   "topic_score": 10,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/research-internship-in-causal-machine-learning-for-patient-digital-twins/256818"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
      "factor": 0.5,
      "hits": [
       "robot",
@@ -3478,57 +3529,6 @@
    "topic_score": 10,
    "urgent": false,
    "url": "https://lu.varbi.com/en/what:job/jobID:1000898/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 10.0,
-     "factor": 1.0,
-     "hits": [
-      "machine learning",
-      "digital twin"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "标题",
-     "weight": 10,
-     "where": "title"
-    }
-   ],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:04+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256818",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-12-21T11:05:08+00:00",
-   "reference": "",
-   "score": 10,
-   "source": "ap",
-   "summary": "Paid 6‑month research internship: build/update causal models from wearable time‑series, handle drift/missing data, evaluate on longitudinal patient data; Python (PyTorch/sklearn).",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research Internship in Causal Machine Learning for Patient Digital Twins",
-   "topic_score": 10,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/research-internship-in-causal-machine-learning-for-patient-digital-twins/256818"
   },
   {
    "breakdown": [
@@ -4610,6 +4610,76 @@
   {
    "breakdown": [
     {
+     "applied": 7.5,
+     "factor": 0.75,
+     "hits": [
+      "deep learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "摘要",
+     "weight": 10,
+     "where": "summary"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 30,
+   "deadline": "2027-01-21T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:27+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256845",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T14:28:10+00:00",
+   "reference": "",
+   "score": 8,
+   "source": "ap",
+   "summary": "PhD: develop/validate deep-learning algorithms to detect and characterize sleep apnea from Holter ECG in cardiac patients. Large datasets; Python/DL required; Eindhoven-based.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD on Sleep Apnea assessment from ECG",
+   "topic_score": 8,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-on-sleep-apnea-assessment-from-ecg/256845"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 3.0,
      "factor": 0.15,
      "hits": [
@@ -4686,76 +4756,6 @@
    "topic_score": 8,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1001004/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 7.5,
-     "factor": 0.75,
-     "hits": [
-      "deep learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "摘要",
-     "weight": 10,
-     "where": "summary"
-    },
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 30,
-   "deadline": "2027-01-21T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:27+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256845",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T14:28:10+00:00",
-   "reference": "",
-   "score": 8,
-   "source": "ap",
-   "summary": "PhD: develop/validate deep-learning algorithms to detect and characterize sleep apnea from Holter ECG in cardiac patients. Large datasets; Python/DL required; Eindhoven-based.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD on Sleep Apnea assessment from ECG",
-   "topic_score": 8,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-on-sleep-apnea-assessment-from-ecg/256845"
   },
   {
    "breakdown": [
@@ -4895,7 +4895,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 34,
+   "days_left": 33,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -4957,7 +4957,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 69,
+   "days_left": 68,
    "deadline": "2027-03-01T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5449,6 +5449,62 @@
      "applied": 5.0,
      "factor": 0.5,
      "hits": [
+      "reinforcement learning",
+      "machine learning",
+      "deep learning",
+      "foundation model"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 4 种说法/共 6 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "optimization"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Turku",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 33,
+   "deadline": "2027-01-25T14:00:59+00:00",
+   "department": "",
+   "employer": "University of Turku",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:56:27+00:00",
+   "flags": [],
+   "id": "ap:256798",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T08:21:07+00:00",
+   "reference": "",
+   "score": 6,
+   "source": "ap",
+   "summary": "Doctoral researcher: multi-agent synthetic data & verification for multilingual LLMs (low-resource). Large-scale runs on EuroHPC (LUMI/JUPITER). MSc, PyTorch/HF.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher in Multilingual Language Models and Agentic Synthetic Data",
+   "topic_score": 6,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-turku/2026/doctoral-researcher-in-multilingual-language-models-and-agentic-synthetic-data/256798"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 5.0,
+     "factor": 0.5,
+     "hits": [
       "machine learning"
      ],
      "kind": "topic",
@@ -5512,62 +5568,6 @@
    "topic_score": 6,
    "urgent": false,
    "url": "https://lu.varbi.com/en/what:job/jobID:992452/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 5.0,
-     "factor": 0.5,
-     "hits": [
-      "reinforcement learning",
-      "machine learning",
-      "deep learning",
-      "foundation model"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文 4 种说法/共 6 次",
-     "weight": 10,
-     "where": "body"
-    },
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "optimization"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Turku",
-   "contact": "",
-   "country": "Finland",
-   "days_left": 34,
-   "deadline": "2027-01-25T14:00:59+00:00",
-   "department": "",
-   "employer": "University of Turku",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:56:27+00:00",
-   "flags": [],
-   "id": "ap:256798",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T08:21:07+00:00",
-   "reference": "",
-   "score": 6,
-   "source": "ap",
-   "summary": "Doctoral researcher: multi-agent synthetic data & verification for multilingual LLMs (low-resource). Large-scale runs on EuroHPC (LUMI/JUPITER). MSc, PyTorch/HF.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Researcher in Multilingual Language Models and Agentic Synthetic Data",
-   "topic_score": 6,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-turku/2026/doctoral-researcher-in-multilingual-language-models-and-agentic-synthetic-data/256798"
   },
   {
    "breakdown": [
@@ -11581,6 +11581,68 @@
      "applied": 0.6,
      "factor": 0.15,
      "hits": [
+      "automation"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Lund",
+   "contact": "Lina Maria Ellegård, Researcher, lina_maria.ellegard@nek.lu.se",
+   "country": "Sweden",
+   "days_left": 14,
+   "deadline": "2027-01-05T23:59:59+00:00",
+   "department": "Lund University",
+   "employer": "Lund University",
+   "employment_type": "Special fixed-term employment",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:50+00:00",
+   "flags": [
+    {
+     "hits": [
+      "lund university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "lund:1004957",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-12-22T23:59:59+00:00",
+   "reference": "PA2026/3774",
+   "score": 2,
+   "source": "lund",
+   "summary": "The Department of Economics conducts research and provides education and teaching on the economic forces shaping our society. The department has a strong international profile, a vibrant working environment, and dedicated staff. It employs just over 100 people, has approximately 840 full-time equivalent students, and an annual budget of around SEK 100 million. The position is connected to a project on the organization of primary healthcare in Sweden. The project uses data from various sources including official care databases, surveys and administrative systems. We are now seeking a research a",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research assistant at the Department of economics",
+   "topic_score": 2,
+   "urgent": true,
+   "url": "https://lu.varbi.com/en/what:job/jobID:1004957/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
       "industrial"
      ],
      "kind": "topic",
@@ -11800,68 +11862,6 @@
    "topic_score": 2,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:997090/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 1.5,
-     "factor": 0.15,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文仅 1 次",
-     "weight": 10,
-     "where": "body"
-    },
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "automation"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Lund",
-   "contact": "Lina Maria Ellegård, Researcher, lina_maria.ellegard@nek.lu.se",
-   "country": "Sweden",
-   "days_left": 14,
-   "deadline": "2027-01-05T23:59:59+00:00",
-   "department": "Lund University",
-   "employer": "Lund University",
-   "employment_type": "Special fixed-term employment",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:50+00:00",
-   "flags": [
-    {
-     "hits": [
-      "lund university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "lund:1004957",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-12-22T23:59:59+00:00",
-   "reference": "PA2026/3774",
-   "score": 2,
-   "source": "lund",
-   "summary": "The Department of Economics conducts research and provides education and teaching on the economic forces shaping our society. The department has a strong international profile, a vibrant working environment, and dedicated staff. It employs just over 100 people, has approximately 840 full-time equivalent students, and an annual budget of around SEK 100 million. The position is connected to a project on the organization of primary healthcare in Sweden. The project uses data from various sources including official care databases, surveys and administrative systems. We are now seeking a research a",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research assistant at the Department of economics",
-   "topic_score": 2,
-   "urgent": true,
-   "url": "https://lu.varbi.com/en/what:job/jobID:1004957/"
   },
   {
    "breakdown": [
@@ -14071,6 +14071,64 @@
   {
    "also_posted_as": [
     {
+     "id": "ap:256785",
+     "language": "sv",
+     "title": "Doktorand i fysik, fokus på modellering av solenergigemenskaper",
+     "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doktorand-i-fysik-fokus-pa-modellering-av-solenergigemenskaper/256785"
+    }
+   ],
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Karlstad",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 24,
+   "deadline": "2027-01-15T22:59:59+00:00",
+   "department": "",
+   "employer": "Karlstad University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:55:56+00:00",
+   "flags": [
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256784",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T08:12:05+00:00",
+   "reference": "",
+   "score": 1,
+   "source": "ap",
+   "summary": "Paid PhD in Physics modelling solar-rich energy communities: stochastic agent/network models, forecasting & control, large-scale simulation with measured data. Python/MATLAB a plus.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Physics, focus on Modelling of Solar Energy Communities",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-physics-focus-on-modelling-of-solar-energy-communities/256784"
+  },
+  {
+   "also_posted_as": [
+    {
      "id": "liu:30286",
      "language": "sv",
      "title": "Doktorand i Miljövetenskap vid tema Miljöförändring",
@@ -14477,14 +14535,6 @@
    "url": "https://uu.varbi.com/en/what:job/jobID:989218/"
   },
   {
-   "also_posted_as": [
-    {
-     "id": "ap:256785",
-     "language": "sv",
-     "title": "Doktorand i fysik, fokus på modellering av solenergigemenskaper",
-     "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doktorand-i-fysik-fokus-pa-modellering-av-solenergigemenskaper/256785"
-    }
-   ],
    "breakdown": [
     {
      "applied": 0.6,
@@ -14499,40 +14549,51 @@
      "where": "body"
     }
    ],
-   "city": "Karlstad",
+   "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
-   "days_left": 24,
-   "deadline": "2027-01-15T22:59:59+00:00",
-   "department": "",
-   "employer": "Karlstad University",
+   "days_left": 31,
+   "deadline": "2027-01-22T23:59:59+00:00",
+   "department": "Chemistry and chemical engineering",
+   "employer": "Chalmers University of Technology",
    "employment_type": "",
    "expired": false,
-   "first_seen": "2026-12-22T13:55:56+00:00",
+   "first_seen": "2026-12-22T20:50:08+00:00",
    "flags": [
     {
      "hits": [
-      "four-year"
+      "chalmers"
+     ],
+     "label": "home",
+     "name": "本校",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded",
+      "four-year",
+      "4-year",
+      "doctoral student position"
      ],
      "label": "funding",
      "name": "全奖/四年",
      "severity": "good"
     }
    ],
-   "id": "ap:256784",
+   "id": "chalmers:15252",
    "language": "en",
    "position_type": "phd",
-   "posted": "2026-12-21T08:12:05+00:00",
-   "reference": "",
+   "posted": null,
+   "reference": "20260605",
    "score": 1,
-   "source": "ap",
-   "summary": "Paid PhD in Physics modelling solar-rich energy communities: stochastic agent/network models, forecasting & control, large-scale simulation with measured data. Python/MATLAB a plus.",
+   "source": "chalmers",
+   "summary": "Be a part of the development of a full recycling of the nuclear fuel using the CHALMEX system  About us",
    "tier": "D",
    "tier_name": "不相关",
-   "title": "Doctoral student in Physics, focus on Modelling of Solar Energy Communities",
+   "title": "Doctoral student in operational characteristics of nitride nuclear fuels",
    "topic_score": 1,
    "urgent": false,
-   "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-physics-focus-on-modelling-of-solar-energy-communities/256784"
+   "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15252"
   },
   {
    "breakdown": [],
@@ -15400,7 +15461,7 @@
    "city": "Klosterneuburg",
    "contact": "",
    "country": "Austria",
-   "days_left": 17,
+   "days_left": 16,
    "deadline": "2027-01-08T14:00:59+00:00",
    "department": "",
    "employer": "Institute of Science and Technology Austria (ISTA)",
@@ -16964,7 +17025,7 @@
    "city": "L’Aquila",
    "contact": "",
    "country": "Italy",
-   "days_left": 21,
+   "days_left": 20,
    "deadline": "2027-01-12T14:00:59+00:00",
    "department": "",
    "employer": "Gran Sasso Science Institute",
@@ -23799,6 +23860,308 @@
    "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13142"
   },
   {
+   "breakdown": [],
+   "city": "Zurich",
+   "contact": "",
+   "country": "Switzerland",
+   "days_left": null,
+   "deadline": null,
+   "department": "",
+   "employer": "ETH Zürich",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:55:32+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eth zurich"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256770",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-19T04:05:09+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD research on suspended sediment dynamics in alpine catchments using information-theory statistics, hydro-meteo datasets & in-stream sensors; code in Python/Julia; fieldwork & publishing.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in Suspended Sediment Dynamics in Alpine Catchments",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-student-in-suspended-sediment-dynamics-in-alpine-catchments/256770"
+  },
+  {
+   "also_posted_as": [
+    {
+     "id": "ap:256774",
+     "language": "sv",
+     "title": "Doktorand i historia med fokus beredskap",
+     "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doktorand-i-historia-med-fokus-beredskap/256774"
+    }
+   ],
+   "breakdown": [],
+   "city": "Karlstad",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 19,
+   "deadline": "2027-01-10T22:59:59+00:00",
+   "department": "",
+   "employer": "Karlstad University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:55:40+00:00",
+   "flags": [
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256773",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-19T04:12:05+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Paid PhD in History: design your own project on Swedish preparedness and total defence (2nd half of 20th century). 4 years full-time; Swedish required; some teaching possible.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral student in History, focus preparedness and total defence",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-history-focus-preparedness-and-total-defence/256773"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "literature"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 68,
+   "deadline": "2027-02-28T22:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:55:46+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256776",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-12-19T04:30:27+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "1-year research post on ERC COLLAB: investigate collaborative literature in migration/displacement; publish/present, assist PI, prepare PhD funding bid. MA, strong English+multilingual.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Fixed-term research associate position (1 year) within the ERC Starting Grant project COLLAB",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/fixed-term-research-associate-position-1-year-within-the-erc-starting-grant-project-collab/256776"
+  },
+  {
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 41,
+   "deadline": "2027-02-01T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:55:48+00:00",
+   "flags": [],
+   "id": "ap:256778",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-12-21T04:18:19+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "2-jährige Vollzeitstelle (40h) für Linguistik-PhD: Forschung zu Semantik/Pragmatik am CLaMS, Publikationen, Workshops & Drittmittelanträge; Jahresbrutto ab €70.200.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Projektassistent:in mit Doktorat (m/w/d)",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/projektassistentin-mit-doktorat-mwd/256778"
+  },
+  {
+   "breakdown": [],
+   "city": "Brussels",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 55,
+   "deadline": "2027-02-15T22:59:59+00:00",
+   "department": "",
+   "employer": "Vrije Universiteit Brussel (VUB)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:56:53+00:00",
+   "flags": [
+    {
+     "hits": [
+      "fully funded"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256812",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T10:56:03+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Fully funded PhD: develop nanobody-based PET tracers to image immune responses in SARS‑CoV‑2/H5N1; NHP imaging/validation. MSc, animal experiment experience required.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Candidate in nuclear imaging of immune responses during viral infections",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoral-candidate-in-nuclear-imaging-of-immune-responses-during-viral-infections/256812"
+  },
+  {
+   "breakdown": [],
+   "city": "Grimstad",
+   "contact": "",
+   "country": "Norway",
+   "days_left": 83,
+   "deadline": "2027-03-15T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Agder (UiA)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:56:57+00:00",
+   "flags": [],
+   "id": "ap:256814",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T10:59:19+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "3-year PhD in cybersecurity: trust-aware, privacy-preserving cryptographic access control for decentralized cloud/edge/IoT; design, prototype and evaluate. Campus Grimstad.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Research Fellow in ICT",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-ict/256814"
+  },
+  {
+   "breakdown": [],
+   "city": "Kristiansand",
+   "contact": "",
+   "country": "Norway",
+   "days_left": 27,
+   "deadline": "2027-01-18T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Agder (UiA)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:56:59+00:00",
+   "flags": [],
+   "id": "ap:256815",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T11:01:03+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "3-year PhD fellowship (100%) in Kristiansand studying SE Norway coastal zooplankton using observatory/time-series data. MSc in marine ecology/biology; R/Python skills.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Research Fellow in Coastal Ecology",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-coastal-ecology/256815"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "genomic"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Kristiansand",
+   "contact": "",
+   "country": "Norway",
+   "days_left": 40,
+   "deadline": "2027-01-31T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Agder (UiA)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:15+00:00",
+   "flags": [
+    {
+     "hits": [
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256831",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-21T12:38:23+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "3-year PhD (100%) in Kristiansand on salmonid evolutionary genomics. Research genomic diversity/structure & human impacts. Requires MSc biology, bioinformatics, R/Python.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Research Fellow in salmonid evolutionary genomics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-salmonid-evolutionary-genomics/256831"
+  },
+  {
    "breakdown": [
     {
      "applied": 10.0,
@@ -24049,6 +24412,44 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30448"
+  },
+  {
+   "breakdown": [],
+   "city": "Linköping",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2027-01-12T23:59:59+00:00",
+   "department": "TEMA - Institutionen för tema",
+   "employer": "Linköping University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:41+00:00",
+   "flags": [
+    {
+     "hits": [
+      "linkoping",
+      "linköping"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "liu:30465",
+   "language": "sv",
+   "position_type": "research_assistant",
+   "posted": null,
+   "reference": "TEMA-2026-00278",
+   "score": 0,
+   "source": "liu",
+   "summary": "Vi har kraften från över 50 000 studenter och medarbetare. Studenter som ger framtidshopp. Medarbetare som varje dag bidrar till att Linköpings universitet tar sig an samtidens utmaningar. Vår värdegrund vilar på trovärdighet, tillit och trygghet. Genom att vara modiga, tänka fritt och göra nytt skapar vi tillsammans, med stora och små handlingar, en bättre framtid. Välkommen att söka jobb hos oss!  Om jobbet",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Forskningsassistent till tema Teknik och social förändring",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30465"
   },
   {
    "breakdown": [],
@@ -25662,6 +26063,63 @@
      "applied": -30,
      "factor": 1.0,
      "hits": [
+      "particle physics"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Lund",
+   "contact": "Marcus Dahlström, Senior lecturer, marcus.dahlstrom@fysik.lu.se",
+   "country": "Sweden",
+   "days_left": 24,
+   "deadline": "2027-01-15T23:59:59+00:00",
+   "department": "Lund University",
+   "employer": "Lund University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-22T13:57:46+00:00",
+   "flags": [
+    {
+     "hits": [
+      "lund university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "lund:998903",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T23:59:59+00:00",
+   "reference": "PA2026/3607",
+   "score": 0,
+   "source": "lund",
+   "summary": "Mathematical Physics is a common division between the Natural Science and Engineering (LTH) faculties and is part of the Department of Physics. Research is conducted primarily in the field of quantum mechanical many particle physics, which includes theoretical nuclear structure physics, nanometer physics, quantum information, atomic theory and material modeling, with numerous partnerships both internationally and within Lund University. Being a doctoral student As a doctoral student, you are both admitted as a student and employed at Lund University.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD students in physics on theory for quantum sensors",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://lu.varbi.com/en/what:job/jobID:998903/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
       "political science"
      ],
      "kind": "exclusion",
@@ -25894,6 +26352,44 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I003/354/job?site=5&validator=43a1fbd05a0e84d542a937e3454d48f8&lang=UK&job_id=13140"
+  },
+  {
+   "breakdown": [],
+   "city": "Umeå",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 19,
+   "deadline": "2027-01-10T23:59:59+00:00",
+   "department": "Umeå universitet, Medicinska fakulteten",
+   "employer": "Umeå University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-22T13:58:17+00:00",
+   "flags": [
+    {
+     "hits": [
+      "umea",
+      "umeå"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "umea:1005972",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "",
+   "score": 0,
+   "source": "umea",
+   "summary": "Institutionen för Diagnostik och intervention utlyser en doktorandtjänst i medicinsk vetenskap inom forskningsområdet medfödda hjärtfel hos vuxna. Anställningstiden är fyra år och avser heltid med start 2027-03-01 eller enligt överenskommelse. Du som antas till utbildning på forskarnivå ingår i det fakultetsgemensamma forskarutbildningsprogrammet vid Medicinska fakulteten. Programmet omfattar 25 hp och erbjuds i två studietakter: 25 hp över 8 terminer (totalt 4 år) respektive över 12 terminer (totalt 6 år), med programstart varje höst- och vårtermin. Mer information om programmet går att finna",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://umu.varbi.com/en/what:job/jobID:1005972/"
   },
   {
    "breakdown": [
@@ -27099,6 +27595,75 @@
    "url": "https://uu.varbi.com/en/what:job/jobID:1004539/"
   },
   {
+   "breakdown": [
+    {
+     "applied": 4.0,
+     "factor": 1.0,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "标题",
+     "weight": 4,
+     "where": "title"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "civil engineering"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "Cajsa Bartusch Kätting, 018-4713025, cajsa.bartusch@angstrom.uu.se",
+   "country": "Sweden",
+   "days_left": 28,
+   "deadline": "2027-01-19T23:59:59+00:00",
+   "department": "Uppsala universitet, Department of Civil and Industrial Engineering",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-22T13:58:03+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "good knowledge of swedish"
+     ],
+     "label": "language-blocker",
+     "name": "要求当地语言",
+     "severity": "blocker"
+    }
+   ],
+   "id": "uppsala:1004969",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T23:59:59+00:00",
+   "reference": "UFV-PA 2026/4187",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "The Department of Civil and Industrial Engineering consists of three divisions: Quality Science, Industrial Engineering and Management, and Civil Engineering and Built Environment. The department has approximately 100 employees and has its research and education both at the Ångström Laboratory in Uppsala and at Campus Gotland. For more information, see Department of Civil and Industrial Engineering - Uppsala University (uu.se ). This position will be located at the Division of Industrial Engineering and Management at the Ångström Laboratory in Uppsala. Industrial Engineering and Management is ",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student in Industrial Engineering and Management focusing on demand flexibility and resilience in the energy system",
+   "topic_score": 4,
+   "urgent": false,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1004969/"
+  },
+  {
    "breakdown": [],
    "city": "Uppsala",
    "contact": "",
@@ -27183,6 +27748,93 @@
    "topic_score": 0,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:996468/"
+  },
+  {
+   "breakdown": [],
+   "city": "Uppsala",
+   "contact": "Jonas Mindemark, 018-4710000, jonas.mindemark@kemi.uu.se",
+   "country": "Sweden",
+   "days_left": 21,
+   "deadline": "2027-01-12T23:59:59+00:00",
+   "department": "Uppsala University, Department of Chemistry - Ångström Laboratory",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-22T13:58:05+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:1005451",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T23:59:59+00:00",
+   "reference": "UFV-PA 2026/4201",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "The Department of Chemistry - Ångström conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard. We have a large number of externally funded research projects, often with international cooperation and we see continued good growth in our subject area. The department has education assignments in engineering programs and master's programs. More information is available on our website. Department of Chemistry Ångstr",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student with specialization in chemistry in polymer-based solid-state batteries",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1005451/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "pharmac",
+      "organic chemistry"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 14,
+   "deadline": "2027-01-05T23:59:59+00:00",
+   "department": "Uppsala University, Disciplinary Domain of Science and Technology, Faculty of Chemistry, Department of Chemistry - BMC",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-22T13:58:06+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:1005763",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-12-22T23:59:59+00:00",
+   "reference": "UFV-PA 2026/4211",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "The Department of Chemistry for Life Sciences conducts research and education in analytical chemistry, biochemistry and organic chemistry. More than 100 people, including around 45 PhD students, work at the department. New employees and students are recruited from all over the world and English is the main working language. The department is located at the Biomedical Centre in Uppsala, which facilitates collaborations with research groups in biology, pharmacy, medicine and SciLifeLab and gives access to advanced infrastructure for experimental and theoretical studies. Read more about the resea",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research Assistant in Cellular and Bacterial Metabolomics (5 months)",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1005763/"
   },
   {
    "breakdown": [
@@ -28475,597 +29127,6 @@
    "topic_score": 0,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:999927/"
-  },
-  {
-   "breakdown": [],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:55:32+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256770",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-19T04:05:09+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD research on suspended sediment dynamics in alpine catchments using information-theory statistics, hydro-meteo datasets & in-stream sensors; code in Python/Julia; fieldwork & publishing.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in Suspended Sediment Dynamics in Alpine Catchments",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/doctoral-student-in-suspended-sediment-dynamics-in-alpine-catchments/256770"
-  },
-  {
-   "also_posted_as": [
-    {
-     "id": "ap:256774",
-     "language": "sv",
-     "title": "Doktorand i historia med fokus beredskap",
-     "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doktorand-i-historia-med-fokus-beredskap/256774"
-    }
-   ],
-   "breakdown": [],
-   "city": "Karlstad",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 19,
-   "deadline": "2027-01-10T22:59:59+00:00",
-   "department": "",
-   "employer": "Karlstad University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:55:40+00:00",
-   "flags": [
-    {
-     "hits": [
-      "four-year",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256773",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-19T04:12:05+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Paid PhD in History: design your own project on Swedish preparedness and total defence (2nd half of 20th century). 4 years full-time; Swedish required; some teaching possible.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral student in History, focus preparedness and total defence",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-history-focus-preparedness-and-total-defence/256773"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "literature"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Leuven",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 68,
-   "deadline": "2027-02-28T22:59:59+00:00",
-   "department": "",
-   "employer": "KU Leuven",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:55:46+00:00",
-   "flags": [
-    {
-     "hits": [
-      "ku leuven"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256776",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-12-19T04:30:27+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "1-year research post on ERC COLLAB: investigate collaborative literature in migration/displacement; publish/present, assist PI, prepare PhD funding bid. MA, strong English+multilingual.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Fixed-term research associate position (1 year) within the ERC Starting Grant project COLLAB",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/fixed-term-research-associate-position-1-year-within-the-erc-starting-grant-project-collab/256776"
-  },
-  {
-   "breakdown": [],
-   "city": "Graz",
-   "contact": "",
-   "country": "Austria",
-   "days_left": 41,
-   "deadline": "2027-02-01T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Graz",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:55:48+00:00",
-   "flags": [],
-   "id": "ap:256778",
-   "language": "de",
-   "position_type": "phd",
-   "posted": "2026-12-21T04:18:19+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "2-jährige Vollzeitstelle (40h) für Linguistik-PhD: Forschung zu Semantik/Pragmatik am CLaMS, Publikationen, Workshops & Drittmittelanträge; Jahresbrutto ab €70.200.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Projektassistent:in mit Doktorat (m/w/d)",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-graz/2026/projektassistentin-mit-doktorat-mwd/256778"
-  },
-  {
-   "breakdown": [],
-   "city": "Brussels",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 55,
-   "deadline": "2027-02-15T22:59:59+00:00",
-   "department": "",
-   "employer": "Vrije Universiteit Brussel (VUB)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:56:53+00:00",
-   "flags": [
-    {
-     "hits": [
-      "fully funded"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256812",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T10:56:03+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Fully funded PhD: develop nanobody-based PET tracers to image immune responses in SARS‑CoV‑2/H5N1; NHP imaging/validation. MSc, animal experiment experience required.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Candidate in nuclear imaging of immune responses during viral infections",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/doctoral-candidate-in-nuclear-imaging-of-immune-responses-during-viral-infections/256812"
-  },
-  {
-   "breakdown": [],
-   "city": "Grimstad",
-   "contact": "",
-   "country": "Norway",
-   "days_left": 83,
-   "deadline": "2027-03-15T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Agder (UiA)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:56:57+00:00",
-   "flags": [],
-   "id": "ap:256814",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T10:59:19+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "3-year PhD in cybersecurity: trust-aware, privacy-preserving cryptographic access control for decentralized cloud/edge/IoT; design, prototype and evaluate. Campus Grimstad.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Research Fellow in ICT",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-ict/256814"
-  },
-  {
-   "breakdown": [],
-   "city": "Kristiansand",
-   "contact": "",
-   "country": "Norway",
-   "days_left": 27,
-   "deadline": "2027-01-18T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Agder (UiA)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:56:59+00:00",
-   "flags": [],
-   "id": "ap:256815",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T11:01:03+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "3-year PhD fellowship (100%) in Kristiansand studying SE Norway coastal zooplankton using observatory/time-series data. MSc in marine ecology/biology; R/Python skills.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Research Fellow in Coastal Ecology",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-coastal-ecology/256815"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "genomic"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Kristiansand",
-   "contact": "",
-   "country": "Norway",
-   "days_left": 40,
-   "deadline": "2027-01-31T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Agder (UiA)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:15+00:00",
-   "flags": [
-    {
-     "hits": [
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256831",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-21T12:38:23+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "3-year PhD (100%) in Kristiansand on salmonid evolutionary genomics. Research genomic diversity/structure & human impacts. Requires MSc biology, bioinformatics, R/Python.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Research Fellow in salmonid evolutionary genomics",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-salmonid-evolutionary-genomics/256831"
-  },
-  {
-   "breakdown": [],
-   "city": "Linköping",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 21,
-   "deadline": "2027-01-12T23:59:59+00:00",
-   "department": "TEMA - Institutionen för tema",
-   "employer": "Linköping University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:41+00:00",
-   "flags": [
-    {
-     "hits": [
-      "linkoping",
-      "linköping"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "liu:30465",
-   "language": "sv",
-   "position_type": "research_assistant",
-   "posted": null,
-   "reference": "TEMA-2026-00278",
-   "score": 0,
-   "source": "liu",
-   "summary": "Vi har kraften från över 50 000 studenter och medarbetare. Studenter som ger framtidshopp. Medarbetare som varje dag bidrar till att Linköpings universitet tar sig an samtidens utmaningar. Vår värdegrund vilar på trovärdighet, tillit och trygghet. Genom att vara modiga, tänka fritt och göra nytt skapar vi tillsammans, med stora och små handlingar, en bättre framtid. Välkommen att söka jobb hos oss!  Om jobbet",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Forskningsassistent till tema Teknik och social förändring",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30465"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "particle physics"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Lund",
-   "contact": "Marcus Dahlström, Senior lecturer, marcus.dahlstrom@fysik.lu.se",
-   "country": "Sweden",
-   "days_left": 24,
-   "deadline": "2027-01-15T23:59:59+00:00",
-   "department": "Lund University",
-   "employer": "Lund University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-22T13:57:46+00:00",
-   "flags": [
-    {
-     "hits": [
-      "lund university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "lund:998903",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T23:59:59+00:00",
-   "reference": "PA2026/3607",
-   "score": 0,
-   "source": "lund",
-   "summary": "Mathematical Physics is a common division between the Natural Science and Engineering (LTH) faculties and is part of the Department of Physics. Research is conducted primarily in the field of quantum mechanical many particle physics, which includes theoretical nuclear structure physics, nanometer physics, quantum information, atomic theory and material modeling, with numerous partnerships both internationally and within Lund University. Being a doctoral student As a doctoral student, you are both admitted as a student and employed at Lund University.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD students in physics on theory for quantum sensors",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://lu.varbi.com/en/what:job/jobID:998903/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 4.0,
-     "factor": 1.0,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "标题",
-     "weight": 4,
-     "where": "title"
-    },
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "civil engineering"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "Cajsa Bartusch Kätting, 018-4713025, cajsa.bartusch@angstrom.uu.se",
-   "country": "Sweden",
-   "days_left": 28,
-   "deadline": "2027-01-19T23:59:59+00:00",
-   "department": "Uppsala universitet, Department of Civil and Industrial Engineering",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-22T13:58:03+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "good knowledge of swedish"
-     ],
-     "label": "language-blocker",
-     "name": "要求当地语言",
-     "severity": "blocker"
-    }
-   ],
-   "id": "uppsala:1004969",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T23:59:59+00:00",
-   "reference": "UFV-PA 2026/4187",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "The Department of Civil and Industrial Engineering consists of three divisions: Quality Science, Industrial Engineering and Management, and Civil Engineering and Built Environment. The department has approximately 100 employees and has its research and education both at the Ångström Laboratory in Uppsala and at Campus Gotland. For more information, see Department of Civil and Industrial Engineering - Uppsala University (uu.se ). This position will be located at the Division of Industrial Engineering and Management at the Ångström Laboratory in Uppsala. Industrial Engineering and Management is ",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD student in Industrial Engineering and Management focusing on demand flexibility and resilience in the energy system",
-   "topic_score": 4,
-   "urgent": false,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1004969/"
-  },
-  {
-   "breakdown": [],
-   "city": "Uppsala",
-   "contact": "Jonas Mindemark, 018-4710000, jonas.mindemark@kemi.uu.se",
-   "country": "Sweden",
-   "days_left": 21,
-   "deadline": "2027-01-12T23:59:59+00:00",
-   "department": "Uppsala University, Department of Chemistry - Ångström Laboratory",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-22T13:58:05+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:1005451",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T23:59:59+00:00",
-   "reference": "UFV-PA 2026/4201",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "The Department of Chemistry - Ångström conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard. We have a large number of externally funded research projects, often with international cooperation and we see continued good growth in our subject area. The department has education assignments in engineering programs and master's programs. More information is available on our website. Department of Chemistry Ångstr",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD student with specialization in chemistry in polymer-based solid-state batteries",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1005451/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "pharmac",
-      "organic chemistry"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 14,
-   "deadline": "2027-01-05T23:59:59+00:00",
-   "department": "Uppsala University, Disciplinary Domain of Science and Technology, Faculty of Chemistry, Department of Chemistry - BMC",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-22T13:58:06+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:1005763",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-12-22T23:59:59+00:00",
-   "reference": "UFV-PA 2026/4211",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "The Department of Chemistry for Life Sciences conducts research and education in analytical chemistry, biochemistry and organic chemistry. More than 100 people, including around 45 PhD students, work at the department. New employees and students are recruited from all over the world and English is the main working language. The department is located at the Biomedical Centre in Uppsala, which facilitates collaborations with research groups in biology, pharmacy, medicine and SciLifeLab and gives access to advanced infrastructure for experimental and theoretical studies. Read more about the resea",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research Assistant in Cellular and Bacterial Metabolomics (5 months)",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1005763/"
-  },
-  {
-   "breakdown": [],
-   "city": "Umeå",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 19,
-   "deadline": "2027-01-10T23:59:59+00:00",
-   "department": "Umeå universitet, Medicinska fakulteten",
-   "employer": "Umeå University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-22T13:58:17+00:00",
-   "flags": [
-    {
-     "hits": [
-      "umea",
-      "umeå"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "umea:1005972",
-   "language": "sv",
-   "position_type": "phd",
-   "posted": null,
-   "reference": "",
-   "score": 0,
-   "source": "umea",
-   "summary": "Institutionen för Diagnostik och intervention utlyser en doktorandtjänst i medicinsk vetenskap inom forskningsområdet medfödda hjärtfel hos vuxna. Anställningstiden är fyra år och avser heltid med start 2027-03-01 eller enligt överenskommelse. Du som antas till utbildning på forskarnivå ingår i det fakultetsgemensamma forskarutbildningsprogrammet vid Medicinska fakulteten. Programmet omfattar 25 hp och erbjuds i två studietakter: 25 hp över 8 terminer (totalt 4 år) respektive över 12 terminer (totalt 6 år), med programstart varje höst- och vårtermin. Mer information om programmet går att finna",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://umu.varbi.com/en/what:job/jobID:1005972/"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
