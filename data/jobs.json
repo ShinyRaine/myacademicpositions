@@ -7,7 +7,7 @@
   "tier_D": 565,
   "urgent": 108
  },
- "generated_at": "2026-12-23T13:42:59+00:00",
+ "generated_at": "2026-12-23T20:39:42+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -176,7 +176,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 26,
+   "days_left": 25,
    "deadline": "2027-01-18T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -4685,6 +4685,65 @@
    "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-on-sleep-apnea-assessment-from-ecg/256845"
   },
   {
+   "also_posted_as": [
+    {
+     "id": "liu:30487",
+     "language": "sv",
+     "title": "Anställning som forskningsassistent vid BKV",
+     "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30487"
+    }
+   ],
+   "breakdown": [
+    {
+     "applied": 7.5,
+     "factor": 0.75,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "摘要",
+     "weight": 10,
+     "where": "summary"
+    }
+   ],
+   "city": "Linkoping",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 25,
+   "deadline": "2027-01-17T23:59:59+00:00",
+   "department": "BKV - Department of Biomedical and Clinical Sciences",
+   "employer": "Linköping University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:42:26+00:00",
+   "flags": [
+    {
+     "hits": [
+      "linkoping",
+      "linköping"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "liu:30488",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": null,
+   "reference": "BKV-2026-01129",
+   "score": 8,
+   "source": "liu",
+   "summary": "We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By having the courage to think freely and innovate, our actions together, large and small, contribute to a better world. We look forward to receiving your application!  We are now looking for a research assistant specialising in machine learning and modelling of single-cell sequencing data.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Research Assistant at the Department of Biomedical and Clinical Sciences (BKV)",
+   "topic_score": 8,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30488"
+  },
+  {
    "breakdown": [
     {
      "applied": 3.0,
@@ -4763,65 +4822,6 @@
    "topic_score": 8,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1001004/"
-  },
-  {
-   "also_posted_as": [
-    {
-     "id": "liu:30487",
-     "language": "sv",
-     "title": "Anställning som forskningsassistent vid BKV",
-     "url": "https://web103.reachmee.com/ext/I011/853/job?site=6&validator=c5f766a55eafbb016232008485a24b49&lang=SE&job_id=30487"
-    }
-   ],
-   "breakdown": [
-    {
-     "applied": 7.5,
-     "factor": 0.75,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "摘要",
-     "weight": 10,
-     "where": "summary"
-    }
-   ],
-   "city": "Linkoping",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 25,
-   "deadline": "2027-01-17T23:59:59+00:00",
-   "department": "BKV - Department of Biomedical and Clinical Sciences",
-   "employer": "Linköping University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:42:26+00:00",
-   "flags": [
-    {
-     "hits": [
-      "linkoping",
-      "linköping"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "liu:30488",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": null,
-   "reference": "BKV-2026-01129",
-   "score": 8,
-   "source": "liu",
-   "summary": "We have the power of over 50,000 students and co-workers. Students who provide hope for the future. Co-workers who contribute to Linköping University meeting challenges of today. Our fundamental values rest on credibility, trust and security. By having the courage to think freely and innovate, our actions together, large and small, contribute to a better world. We look forward to receiving your application!  We are now looking for a research assistant specialising in machine learning and modelling of single-cell sequencing data.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Research Assistant at the Department of Biomedical and Clinical Sciences (BKV)",
-   "topic_score": 8,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I011/853/job?site=7&validator=d7a66c13be778ef950c393a904293789&lang=UK&job_id=30488"
   },
   {
    "breakdown": [
@@ -4961,7 +4961,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5023,7 +5023,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 68,
+   "days_left": 67,
    "deadline": "2027-03-01T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5542,7 +5542,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 33,
+   "days_left": 32,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -7491,6 +7491,65 @@
   {
    "breakdown": [
     {
+     "applied": 4.0,
+     "factor": 1.0,
+     "hits": [
+      "optimization"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "标题",
+     "weight": 4,
+     "where": "title"
+    }
+   ],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 98,
+   "deadline": "2027-03-31T21:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:41:35+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256860",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T04:30:27+00:00",
+   "reference": "",
+   "score": 4,
+   "source": "ap",
+   "summary": "4-year funded PhD: develop physics-based optimization for 5th-gen district heating & cooling networks. Model flow/heat, topology/adjoint methods, code (Python/MATLAB/C++).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD in design optimization of 5th generation district heating & cooling",
+   "topic_score": 4,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-in-design-optimization-of-5th-generation-district-heating-cooling/256860"
+  },
+  {
+   "breakdown": [
+    {
      "applied": 3.0,
      "factor": 0.3,
      "hits": [
@@ -7619,65 +7678,6 @@
    "topic_score": 4,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:999260/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 4.0,
-     "factor": 1.0,
-     "hits": [
-      "optimization"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "标题",
-     "weight": 4,
-     "where": "title"
-    }
-   ],
-   "city": "Leuven",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 98,
-   "deadline": "2027-03-31T21:59:59+00:00",
-   "department": "",
-   "employer": "KU Leuven",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:41:35+00:00",
-   "flags": [
-    {
-     "hits": [
-      "ku leuven"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256860",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T04:30:27+00:00",
-   "reference": "",
-   "score": 4,
-   "source": "ap",
-   "summary": "4-year funded PhD: develop physics-based optimization for 5th-gen district heating & cooling networks. Model flow/heat, topology/adjoint methods, code (Python/MATLAB/C++).",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD in design optimization of 5th generation district heating & cooling",
-   "topic_score": 4,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-in-design-optimization-of-5th-generation-district-heating-cooling/256860"
   },
   {
    "breakdown": [
@@ -11476,6 +11476,123 @@
    "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15223"
   },
   {
+   "breakdown": [
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "optimization",
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 种说法/共 6 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 29,
+   "deadline": "2027-01-21T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:41:29+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256856",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T04:28:10+00:00",
+   "reference": "",
+   "score": 2,
+   "source": "ap",
+   "summary": "PhD: design & optimize CRM-reduced reluctance wind-turbine generators using FEM/multiphysics models; innovate windings/materials; validate experimentally. MSc EE/ME + coding.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD in Electrical Generator Design for Critical-Raw- Material-Reduced Wind Turbines",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-electrical-generator-design-for-critical-raw-material-reduced-wind-turbines/256856"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 1 种说法/共 3 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 29,
+   "deadline": "2027-01-21T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:41:31+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256857",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T04:28:10+00:00",
+   "reference": "",
+   "score": 2,
+   "source": "ap",
+   "summary": "PhD: design & multiphysics-model a tens‑kHz medium‑frequency transformer for wind‑turbine solid‑state grid connection; build/test prototype with industry partners.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD in Medium-Frequency Transformer Design for Critical-Raw-Material-Reduced Wind Turbines",
+   "topic_score": 2,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-medium-frequency-transformer-design-for-critical-raw-material-reduced-wind-turbines/256857"
+  },
+  {
    "also_posted_as": [
     {
      "id": "liu:30177",
@@ -11987,123 +12104,6 @@
    "topic_score": 2,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:997090/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 2.0,
-     "factor": 0.5,
-     "hits": [
-      "optimization",
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 种说法/共 6 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 29,
-   "deadline": "2027-01-21T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:41:29+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256856",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T04:28:10+00:00",
-   "reference": "",
-   "score": 2,
-   "source": "ap",
-   "summary": "PhD: design & optimize CRM-reduced reluctance wind-turbine generators using FEM/multiphysics models; innovate windings/materials; validate experimentally. MSc EE/ME + coding.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD in Electrical Generator Design for Critical-Raw- Material-Reduced Wind Turbines",
-   "topic_score": 2,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-electrical-generator-design-for-critical-raw-material-reduced-wind-turbines/256856"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 2.0,
-     "factor": 0.5,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 1 种说法/共 3 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 29,
-   "deadline": "2027-01-21T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:41:31+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256857",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T04:28:10+00:00",
-   "reference": "",
-   "score": 2,
-   "source": "ap",
-   "summary": "PhD: design & multiphysics-model a tens‑kHz medium‑frequency transformer for wind‑turbine solid‑state grid connection; build/test prototype with industry partners.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD in Medium-Frequency Transformer Design for Critical-Raw-Material-Reduced Wind Turbines",
-   "topic_score": 2,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-medium-frequency-transformer-design-for-critical-raw-material-reduced-wind-turbines/256857"
   },
   {
    "breakdown": [
@@ -14383,6 +14383,56 @@
      "where": "body"
     }
    ],
+   "city": "Oulu",
+   "contact": "",
+   "country": "Finland",
+   "days_left": 39,
+   "deadline": "2027-01-31T21:59:59+00:00",
+   "department": "",
+   "employer": "University of Oulu",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:42:12+00:00",
+   "flags": [
+    {
+     "hits": [
+      "fully funded"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256895",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T11:32:06+00:00",
+   "reference": "",
+   "score": 1,
+   "source": "ap",
+   "summary": "3-year fully funded PhD: hydrogen direct reduction & smelting of metallurgical residues. Experimental work, new furnace development, data analysis, publications, industry collaboration.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doctoral Researcher, Process Metallurgy, Faculty of Technology",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/doctoral-researcher-process-metallurgy-faculty-of-technology/256895"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
    "city": "Gothenburg",
    "contact": "",
    "country": "Sweden",
@@ -14836,56 +14886,6 @@
    "topic_score": 1,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:989218/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Oulu",
-   "contact": "",
-   "country": "Finland",
-   "days_left": 39,
-   "deadline": "2027-01-31T21:59:59+00:00",
-   "department": "",
-   "employer": "University of Oulu",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:42:12+00:00",
-   "flags": [
-    {
-     "hits": [
-      "fully funded"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256895",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T11:32:06+00:00",
-   "reference": "",
-   "score": 1,
-   "source": "ap",
-   "summary": "3-year fully funded PhD: hydrogen direct reduction & smelting of metallurgical residues. Experimental work, new furnace development, data analysis, publications, industry collaboration.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doctoral Researcher, Process Metallurgy, Faculty of Technology",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-oulu/2026/doctoral-researcher-process-metallurgy-faculty-of-technology/256895"
   },
   {
    "breakdown": [],
@@ -15753,7 +15753,7 @@
    "city": "Klosterneuburg",
    "contact": "",
    "country": "Austria",
-   "days_left": 16,
+   "days_left": 15,
    "deadline": "2027-01-08T14:00:59+00:00",
    "department": "",
    "employer": "Institute of Science and Technology Austria (ISTA)",
@@ -17317,7 +17317,7 @@
    "city": "L’Aquila",
    "contact": "",
    "country": "Italy",
-   "days_left": 20,
+   "days_left": 19,
    "deadline": "2027-01-12T14:00:59+00:00",
    "department": "",
    "employer": "Gran Sasso Science Institute",
@@ -24454,6 +24454,121 @@
    "url": "https://en.academicpositions.se/ad/university-of-agder-uia/2026/phd-research-fellow-in-salmonid-evolutionary-genomics/256831"
   },
   {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "photonic"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 32,
+   "deadline": "2027-01-24T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:41:25+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256852",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T04:28:10+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD research on heterogeneous photonic integration for microwave photonics: design/simulate/fabricate InP+SiN chips via micro-transfer printing; characterize low-noise oscillators.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD In heterogeneous photonic integration for microwave photonics",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-heterogeneous-photonic-integration-for-microwave-photonics/256852"
+  },
+  {
+   "breakdown": [],
+   "city": "Eindhoven",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 29,
+   "deadline": "2027-01-21T22:59:59+00:00",
+   "department": "",
+   "employer": "Eindhoven University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:41:27+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eindhoven university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "four-year",
+      "4-year"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256855",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T04:28:10+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "4-year PhD researching power-electronic converters & control for CRM-reduced wind turbines: reluctance generator, medium-frequency transformer, grid compliance; sim/HIL & lab prototypes. Eindhoven.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD in Power Electronics, Control and Grid Integration of Critical-Raw-Material-Reduced Wind Turbines",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-power-electronics-control-and-grid-integration-of-critical-raw-material-reduced-wind-turbines/256855"
+  },
+  {
    "also_listed_on": [
     {
      "id": "ap:256862",
@@ -24543,6 +24658,43 @@
    "topic_score": 11,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15296"
+  },
+  {
+   "breakdown": [],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 37,
+   "deadline": "2027-01-29T22:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:42:17+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256911",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-22T14:30:38+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD: study novel small‑molecule inhibitors for Mixed‑Lineage Leukemia—mechanism in patient-derived cells and mice. MSc (bio)medical etc; top 20% EU; FWO app.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD on the mechanism of a novel treatment for acute myeloid leukemia",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-on-the-mechanism-of-a-novel-treatment-for-acute-myeloid-leukemia/256911"
   },
   {
    "breakdown": [],
@@ -25179,6 +25331,34 @@
    "topic_score": 0,
    "urgent": false,
    "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10867"
+  },
+  {
+   "breakdown": [],
+   "city": "Luleå",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 39,
+   "deadline": "2027-01-31T23:59:59+00:00",
+   "department": "",
+   "employer": "Luleå University of Technology",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-23T13:42:46+00:00",
+   "flags": [],
+   "id": "lulea:10879",
+   "language": "sv",
+   "position_type": "phd",
+   "posted": null,
+   "reference": "6591-2026",
+   "score": 0,
+   "source": "lulea",
+   "summary": "Är du redo att ta nästa steg i din akademiska resa? Som doktorand hos oss får du arbeta nära ledande forskare i en stark och internationell forskningsmiljö, med tillgång till avancerad labbutrustning och goda finansieringsmöjligheter. Du erbjuds en trygg anställning, handledning av hög kvalitet och utrymme att växa, både som forskare och som person.  Är du intresserad av materialåtervinning och att bidra till hållbar gruvdrift? Vill du utveckla avancerade mätmetoder och karakterisera materialprestanda i krävande miljöer? Vi söker en doktorand till vårt team som arbetar med tribologisk prestand",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand i maskinelement",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10879"
   },
   {
    "breakdown": [],
@@ -29381,186 +29561,6 @@
    "topic_score": 0,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:999927/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    },
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "photonic"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 32,
-   "deadline": "2027-01-24T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:41:25+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256852",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T04:28:10+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD research on heterogeneous photonic integration for microwave photonics: design/simulate/fabricate InP+SiN chips via micro-transfer printing; characterize low-noise oscillators.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD In heterogeneous photonic integration for microwave photonics",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-heterogeneous-photonic-integration-for-microwave-photonics/256852"
-  },
-  {
-   "breakdown": [],
-   "city": "Eindhoven",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 29,
-   "deadline": "2027-01-21T22:59:59+00:00",
-   "department": "",
-   "employer": "Eindhoven University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:41:27+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eindhoven university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "four-year",
-      "4-year"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256855",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T04:28:10+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "4-year PhD researching power-electronic converters & control for CRM-reduced wind turbines: reluctance generator, medium-frequency transformer, grid compliance; sim/HIL & lab prototypes. Eindhoven.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD in Power Electronics, Control and Grid Integration of Critical-Raw-Material-Reduced Wind Turbines",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-power-electronics-control-and-grid-integration-of-critical-raw-material-reduced-wind-turbines/256855"
-  },
-  {
-   "breakdown": [],
-   "city": "Leuven",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 37,
-   "deadline": "2027-01-29T22:59:59+00:00",
-   "department": "",
-   "employer": "KU Leuven",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:42:17+00:00",
-   "flags": [
-    {
-     "hits": [
-      "ku leuven"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256911",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-22T14:30:38+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD: study novel small‑molecule inhibitors for Mixed‑Lineage Leukemia—mechanism in patient-derived cells and mice. MSc (bio)medical etc; top 20% EU; FWO app.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD on the mechanism of a novel treatment for acute myeloid leukemia",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phd-on-the-mechanism-of-a-novel-treatment-for-acute-myeloid-leukemia/256911"
-  },
-  {
-   "breakdown": [],
-   "city": "Luleå",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 39,
-   "deadline": "2027-01-31T23:59:59+00:00",
-   "department": "",
-   "employer": "Luleå University of Technology",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-23T13:42:46+00:00",
-   "flags": [],
-   "id": "lulea:10879",
-   "language": "sv",
-   "position_type": "phd",
-   "posted": null,
-   "reference": "6591-2026",
-   "score": 0,
-   "source": "lulea",
-   "summary": "Är du redo att ta nästa steg i din akademiska resa? Som doktorand hos oss får du arbeta nära ledande forskare i en stark och internationell forskningsmiljö, med tillgång till avancerad labbutrustning och goda finansieringsmöjligheter. Du erbjuds en trygg anställning, handledning av hög kvalitet och utrymme att växa, både som forskare och som person.  Är du intresserad av materialåtervinning och att bidra till hållbar gruvdrift? Vill du utveckla avancerade mätmetoder och karakterisera materialprestanda i krävande miljöer? Vi söker en doktorand till vårt team som arbetar med tribologisk prestand",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand i maskinelement",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://web103.reachmee.com/ext/I003/583/job?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=UK&job_id=10879"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
