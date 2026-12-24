@@ -5,9 +5,9 @@
   "tier_B": 3,
   "tier_C": 12,
   "tier_D": 567,
-  "urgent": 120
+  "urgent": 121
  },
- "generated_at": "2026-12-24T13:48:08+00:00",
+ "generated_at": "2026-12-24T20:38:23+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -176,7 +176,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 25,
+   "days_left": 24,
    "deadline": "2027-01-18T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -2445,6 +2445,78 @@
    "breakdown": [
     {
      "applied": 10.0,
+     "factor": 1.0,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "标题",
+     "weight": 10,
+     "where": "title"
+    },
+    {
+     "applied": 2.0,
+     "factor": 0.5,
+     "hits": [
+      "mechatronics",
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 种说法/共 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Kongens Lyngby",
+   "contact": "",
+   "country": "Denmark",
+   "days_left": 38,
+   "deadline": "2027-01-31T22:59:59+00:00",
+   "department": "",
+   "employer": "Technical University of Denmark (DTU)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:47:12+00:00",
+   "flags": [
+    {
+     "hits": [
+      "dtu",
+      "technical university of denmark"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    },
+    {
+     "hits": [
+      "fully funded"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256942",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T09:50:10+00:00",
+   "reference": "",
+   "score": 12,
+   "source": "ap",
+   "summary": "Fully funded 3‑year PhD: machine learning for grid flexibility in motor-driven sites. Develop Bayesian/physics-informed/online methods on DSP/PLC in lab; intl. research stays.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven  Systems - DTU Wind",
+   "topic_score": 12,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/technical-university-of-denmark-dtu/2026/phd-scholarships-in-machine-learning-for-grid-flexibility-of-motor-driven-systems-dtu-wind/256942"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 10.0,
      "factor": 0.5,
      "hits": [
       "autonomous system"
@@ -2519,78 +2591,6 @@
    "topic_score": 12,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1000365/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 10.0,
-     "factor": 1.0,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "标题",
-     "weight": 10,
-     "where": "title"
-    },
-    {
-     "applied": 2.0,
-     "factor": 0.5,
-     "hits": [
-      "mechatronics",
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 种说法/共 2 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Kongens Lyngby",
-   "contact": "",
-   "country": "Denmark",
-   "days_left": 38,
-   "deadline": "2027-01-31T22:59:59+00:00",
-   "department": "",
-   "employer": "Technical University of Denmark (DTU)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:47:12+00:00",
-   "flags": [
-    {
-     "hits": [
-      "dtu",
-      "technical university of denmark"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    },
-    {
-     "hits": [
-      "fully funded"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256942",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T09:50:10+00:00",
-   "reference": "",
-   "score": 12,
-   "source": "ap",
-   "summary": "Fully funded 3‑year PhD: machine learning for grid flexibility in motor-driven sites. Develop Bayesian/physics-informed/online methods on DSP/PLC in lab; intl. research stays.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven  Systems - DTU Wind",
-   "topic_score": 12,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/technical-university-of-denmark-dtu/2026/phd-scholarships-in-machine-learning-for-grid-flexibility-of-motor-driven-systems-dtu-wind/256942"
   },
   {
    "breakdown": [
@@ -5033,7 +5033,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 32,
+   "days_left": 31,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5095,7 +5095,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 67,
+   "days_left": 66,
    "deadline": "2027-03-01T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -5614,7 +5614,7 @@
    "city": "Turku",
    "contact": "",
    "country": "Finland",
-   "days_left": 32,
+   "days_left": 31,
    "deadline": "2027-01-25T14:00:59+00:00",
    "department": "",
    "employer": "University of Turku",
@@ -14510,6 +14510,47 @@
    "url": "https://web103.reachmee.com/ext/I003/304/job?site=5&validator=a72aeedd63ec10de71e46f8d91d0d57c&lang=UK&job_id=15252"
   },
   {
+   "breakdown": [
+    {
+     "applied": 0.6,
+     "factor": 0.15,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文仅 1 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Vienna",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 53,
+   "deadline": "2027-02-15T22:59:59+00:00",
+   "department": "",
+   "employer": "TU Wien",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:47:08+00:00",
+   "flags": [],
+   "id": "ap:256940",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T09:38:04+00:00",
+   "reference": "",
+   "score": 1,
+   "source": "ap",
+   "summary": "PhD on quantum sensing for silicon MEMS ultrafine-particle detection. Cleanroom fabrication & microwave measurements to 10 mK. MSc EE/ME/Physics. €2,926 gross/mo (31h).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Position - Bringing quantum sensing to silicon MEMS",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/tu-wien/2026/phd-position-bringing-quantum-sensing-to-silicon-mems/256940"
+  },
+  {
    "also_posted_as": [
     {
      "id": "liu:30286",
@@ -14866,47 +14907,6 @@
    "topic_score": 1,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1003680/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 0.6,
-     "factor": 0.15,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文仅 1 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Vienna",
-   "contact": "",
-   "country": "Austria",
-   "days_left": 53,
-   "deadline": "2027-02-15T22:59:59+00:00",
-   "department": "",
-   "employer": "TU Wien",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:47:08+00:00",
-   "flags": [],
-   "id": "ap:256940",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T09:38:04+00:00",
-   "reference": "",
-   "score": 1,
-   "source": "ap",
-   "summary": "PhD on quantum sensing for silicon MEMS ultrafine-particle detection. Cleanroom fabrication & microwave measurements to 10 mK. MSc EE/ME/Physics. €2,926 gross/mo (31h).",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Position - Bringing quantum sensing to silicon MEMS",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/tu-wien/2026/phd-position-bringing-quantum-sensing-to-silicon-mems/256940"
   },
   {
    "breakdown": [],
@@ -15714,7 +15714,7 @@
    "city": "Klosterneuburg",
    "contact": "",
    "country": "Austria",
-   "days_left": 15,
+   "days_left": 14,
    "deadline": "2027-01-08T14:00:59+00:00",
    "department": "",
    "employer": "Institute of Science and Technology Austria (ISTA)",
@@ -15742,7 +15742,7 @@
    "tier_name": "不相关",
    "title": "Fully Funded PhD Positions in Astronomy, Biology, Computer Science, Chemistry & Materials, Data Science & Scientific Computing, Earth Science, Mathematics, Neuroscience, and Physics",
    "topic_score": 0,
-   "urgent": false,
+   "urgent": true,
    "url": "https://en.academicpositions.se/ad/institute-of-science-and-technology-austria-ista/2026/fully-funded-phd-positions-in-astronomy-biology-computer-science-chemistry-materials-data-science-scientific-computing-earth-science-mathematics-neuroscience-and-physics/253829"
   },
   {
@@ -17278,7 +17278,7 @@
    "city": "L’Aquila",
    "contact": "",
    "country": "Italy",
-   "days_left": 19,
+   "days_left": 18,
    "deadline": "2027-01-12T14:00:59+00:00",
    "department": "",
    "employer": "Gran Sasso Science Institute",
@@ -24579,6 +24579,274 @@
   },
   {
    "breakdown": [],
+   "city": "Basel",
+   "contact": "",
+   "country": "Switzerland",
+   "days_left": 27,
+   "deadline": "2027-01-20T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Basel",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:43+00:00",
+   "flags": [
+    {
+     "hits": [
+      "fully funded"
+     ],
+     "label": "funding",
+     "name": "全奖/四年",
+     "severity": "good"
+    }
+   ],
+   "id": "ap:256917",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:17:14+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Fully funded PhD studying cancer metastasis drivers and tumour cell–niche interactions. Cutting-edge biomedical methods, dedicated supervision and career mentoring in Basel.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD position in Metastasis Biology Group",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/university-of-basel/2026/phd-position-in-metastasis-biology-group/256917"
+  },
+  {
+   "also_posted_as": [
+    {
+     "id": "ap:256918",
+     "language": "de",
+     "title": "2 Stellen als Universitätsassistent:in ohne Doktorat (m/w/d)",
+     "url": "https://en.academicpositions.se/ad/university-graz/2026/2-stellen-als-universitatsassistentin-ohne-doktorat-mwd/256918"
+    }
+   ],
+   "breakdown": [],
+   "city": "Graz",
+   "contact": "",
+   "country": "Austria",
+   "days_left": 10,
+   "deadline": "2027-01-03T22:59:59+00:00",
+   "department": "",
+   "employer": "University of Graz",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:47+00:00",
+   "flags": [],
+   "id": "ap:256919",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:18:20+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "2 part-time (25h) assistant roles in Biological Psychology: PhD thesis, research, manage EEG lab, support fMRI, teach. MSc Psych; EEG/ECG/fMRI & stats; DE/EN.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "2 positions as University Assistant without  Ph.D. (m/f/d)",
+   "topic_score": 0,
+   "urgent": true,
+   "url": "https://en.academicpositions.se/ad/university-graz/2026/2-positions-as-university-assistant-without-phd-mfd/256919"
+  },
+  {
+   "breakdown": [],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 36,
+   "deadline": "2027-01-29T22:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:49+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256920",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:30:32+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD/Postdoc to develop genetically encoded probes for superresolution FRET/FLIM, mapping nanoscale interactions in live cells; imaging + data analysis in interdisciplinary team.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD/Postdoc position in high-resolution fluorescence imaging",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phdpostdoc-position-in-high-resolution-fluorescence-imaging/256920"
+  },
+  {
+   "breakdown": [],
+   "city": "Leuven",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 36,
+   "deadline": "2027-01-29T22:59:59+00:00",
+   "department": "",
+   "employer": "KU Leuven",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:51+00:00",
+   "flags": [
+    {
+     "hits": [
+      "ku leuven"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256921",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:30:32+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "PhD/Postdoc to develop quantitative models & computational analysis for superresolution FRET/FLIM microscopy, revealing nanoscale interactions in living cells; multidisciplinary collaboration.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD/Postdoc position in high-resolution fluorescence imaging",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phdpostdoc-position-in-high-resolution-fluorescence-imaging/256921"
+  },
+  {
+   "breakdown": [],
+   "city": "The Hague",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 30,
+   "deadline": "2027-01-23T22:59:59+00:00",
+   "department": "",
+   "employer": "Leiden University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:57+00:00",
+   "flags": [],
+   "id": "ap:256924",
+   "language": "nl",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:31:14+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Promotieonderzoek naar grondwetsinterpretatie in de politiek-bestuurlijke praktijk. Gebruik vignetten, interviews en focusgroepen, werk met praktijkpartners. 4 jaar, deels onderwijs.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "1 PhD positie binnen het NWA-onderzoeksproject Democratisch Moreel Vakmanschap (DeMoCraft) (1 fte)",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/leiden-university/2026/1-phd-positie-binnen-het-nwa-onderzoeksproject-democratisch-moreel-vakmanschap-democraft-1-fte/256924"
+  },
+  {
+   "breakdown": [],
+   "city": "The Hague",
+   "contact": "",
+   "country": "The Netherlands",
+   "days_left": 22,
+   "deadline": "2027-01-15T22:59:59+00:00",
+   "department": "",
+   "employer": "Leiden University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:46:59+00:00",
+   "flags": [],
+   "id": "ap:256925",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-23T04:31:14+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "4-jarig promotieonderzoek naar effectieve interventies bij geweld tegen vrouwen. Analyse landelijke data + dossieronderzoek & interviews met slachtoffers en professionals. Standplaats Den Haag.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD-kandidaat Geweld tegen Vrouwen",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/leiden-university/2026/phd-kandidaat-geweld-tegen-vrouwen/256925"
+  },
+  {
+   "breakdown": [],
+   "city": "Zurich",
+   "contact": "",
+   "country": "Switzerland",
+   "days_left": null,
+   "deadline": null,
+   "department": "",
+   "employer": "ETH Zürich",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:47:22+00:00",
+   "flags": [
+    {
+     "hits": [
+      "eth zurich"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "ap:256951",
+   "language": "en",
+   "position_type": "research_assistant",
+   "posted": "2026-12-23T14:05:10+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Predoc research fellow (80–100%) studying assistive tech impacts using Swiss admin data. Clean/link datasets, run econometrics in Stata/R, write reports & papers.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Scientific Assistant in Health Economics",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/scientific-assistant-in-health-economics/256951"
+  },
+  {
+   "breakdown": [],
+   "city": "Brussels",
+   "contact": "",
+   "country": "Belgium",
+   "days_left": 66,
+   "deadline": "2027-02-28T22:59:59+00:00",
+   "department": "",
+   "employer": "Vrije Universiteit Brussel (VUB)",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-24T13:47:28+00:00",
+   "flags": [],
+   "id": "ap:256958",
+   "language": "nl",
+   "position_type": "phd",
+   "posted": "2026-12-23T14:50:13+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Funded PhD in Brussels (Jette): in vivo & postmortem mouse studies on diet-induced obesity’s metabolic/neurological effects; manage transgenic colonies; travel Paris. MSc + FELASA B.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Scholarship on the neurological consequences of obesity",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/phd-scholarship-on-the-neurological-consequences-of-obesity/256958"
+  },
+  {
+   "breakdown": [],
    "city": "Linköping",
    "contact": "",
    "country": "Sweden",
@@ -29319,274 +29587,6 @@
    "topic_score": 8,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:999840/"
-  },
-  {
-   "breakdown": [],
-   "city": "Basel",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": 27,
-   "deadline": "2027-01-20T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Basel",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:43+00:00",
-   "flags": [
-    {
-     "hits": [
-      "fully funded"
-     ],
-     "label": "funding",
-     "name": "全奖/四年",
-     "severity": "good"
-    }
-   ],
-   "id": "ap:256917",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:17:14+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Fully funded PhD studying cancer metastasis drivers and tumour cell–niche interactions. Cutting-edge biomedical methods, dedicated supervision and career mentoring in Basel.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD position in Metastasis Biology Group",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/university-of-basel/2026/phd-position-in-metastasis-biology-group/256917"
-  },
-  {
-   "also_posted_as": [
-    {
-     "id": "ap:256918",
-     "language": "de",
-     "title": "2 Stellen als Universitätsassistent:in ohne Doktorat (m/w/d)",
-     "url": "https://en.academicpositions.se/ad/university-graz/2026/2-stellen-als-universitatsassistentin-ohne-doktorat-mwd/256918"
-    }
-   ],
-   "breakdown": [],
-   "city": "Graz",
-   "contact": "",
-   "country": "Austria",
-   "days_left": 10,
-   "deadline": "2027-01-03T22:59:59+00:00",
-   "department": "",
-   "employer": "University of Graz",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:47+00:00",
-   "flags": [],
-   "id": "ap:256919",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:18:20+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "2 part-time (25h) assistant roles in Biological Psychology: PhD thesis, research, manage EEG lab, support fMRI, teach. MSc Psych; EEG/ECG/fMRI & stats; DE/EN.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "2 positions as University Assistant without  Ph.D. (m/f/d)",
-   "topic_score": 0,
-   "urgent": true,
-   "url": "https://en.academicpositions.se/ad/university-graz/2026/2-positions-as-university-assistant-without-phd-mfd/256919"
-  },
-  {
-   "breakdown": [],
-   "city": "Leuven",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 36,
-   "deadline": "2027-01-29T22:59:59+00:00",
-   "department": "",
-   "employer": "KU Leuven",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:49+00:00",
-   "flags": [
-    {
-     "hits": [
-      "ku leuven"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256920",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:30:32+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD/Postdoc to develop genetically encoded probes for superresolution FRET/FLIM, mapping nanoscale interactions in live cells; imaging + data analysis in interdisciplinary team.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD/Postdoc position in high-resolution fluorescence imaging",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phdpostdoc-position-in-high-resolution-fluorescence-imaging/256920"
-  },
-  {
-   "breakdown": [],
-   "city": "Leuven",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 36,
-   "deadline": "2027-01-29T22:59:59+00:00",
-   "department": "",
-   "employer": "KU Leuven",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:51+00:00",
-   "flags": [
-    {
-     "hits": [
-      "ku leuven"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256921",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:30:32+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "PhD/Postdoc to develop quantitative models & computational analysis for superresolution FRET/FLIM microscopy, revealing nanoscale interactions in living cells; multidisciplinary collaboration.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD/Postdoc position in high-resolution fluorescence imaging",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/ku-leuven/2026/phdpostdoc-position-in-high-resolution-fluorescence-imaging/256921"
-  },
-  {
-   "breakdown": [],
-   "city": "The Hague",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 30,
-   "deadline": "2027-01-23T22:59:59+00:00",
-   "department": "",
-   "employer": "Leiden University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:57+00:00",
-   "flags": [],
-   "id": "ap:256924",
-   "language": "nl",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:31:14+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Promotieonderzoek naar grondwetsinterpretatie in de politiek-bestuurlijke praktijk. Gebruik vignetten, interviews en focusgroepen, werk met praktijkpartners. 4 jaar, deels onderwijs.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "1 PhD positie binnen het NWA-onderzoeksproject Democratisch Moreel Vakmanschap (DeMoCraft) (1 fte)",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/leiden-university/2026/1-phd-positie-binnen-het-nwa-onderzoeksproject-democratisch-moreel-vakmanschap-democraft-1-fte/256924"
-  },
-  {
-   "breakdown": [],
-   "city": "The Hague",
-   "contact": "",
-   "country": "The Netherlands",
-   "days_left": 22,
-   "deadline": "2027-01-15T22:59:59+00:00",
-   "department": "",
-   "employer": "Leiden University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:46:59+00:00",
-   "flags": [],
-   "id": "ap:256925",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-23T04:31:14+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "4-jarig promotieonderzoek naar effectieve interventies bij geweld tegen vrouwen. Analyse landelijke data + dossieronderzoek & interviews met slachtoffers en professionals. Standplaats Den Haag.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD-kandidaat Geweld tegen Vrouwen",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/leiden-university/2026/phd-kandidaat-geweld-tegen-vrouwen/256925"
-  },
-  {
-   "breakdown": [],
-   "city": "Zurich",
-   "contact": "",
-   "country": "Switzerland",
-   "days_left": null,
-   "deadline": null,
-   "department": "",
-   "employer": "ETH Zürich",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:47:22+00:00",
-   "flags": [
-    {
-     "hits": [
-      "eth zurich"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "ap:256951",
-   "language": "en",
-   "position_type": "research_assistant",
-   "posted": "2026-12-23T14:05:10+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Predoc research fellow (80–100%) studying assistive tech impacts using Swiss admin data. Clean/link datasets, run econometrics in Stata/R, write reports & papers.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Scientific Assistant in Health Economics",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/eth-zurich/2026/scientific-assistant-in-health-economics/256951"
-  },
-  {
-   "breakdown": [],
-   "city": "Brussels",
-   "contact": "",
-   "country": "Belgium",
-   "days_left": 66,
-   "deadline": "2027-02-28T22:59:59+00:00",
-   "department": "",
-   "employer": "Vrije Universiteit Brussel (VUB)",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-24T13:47:28+00:00",
-   "flags": [],
-   "id": "ap:256958",
-   "language": "nl",
-   "position_type": "phd",
-   "posted": "2026-12-23T14:50:13+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Funded PhD in Brussels (Jette): in vivo & postmortem mouse studies on diet-induced obesity’s metabolic/neurological effects; manage transgenic colonies; travel Paris. MSc + FELASA B.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Scholarship on the neurological consequences of obesity",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/vrije-universiteit-brussel/2026/phd-scholarship-on-the-neurological-consequences-of-obesity/256958"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
