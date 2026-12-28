@@ -23050,6 +23050,18 @@
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:1005675/"
  },
+ "lund:1006479": {
+  "first_seen": "2026-12-28T16:30:16+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1006479/"
+ },
+ "lund:1006486": {
+  "first_seen": "2026-12-28T16:30:16+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:1006486/"
+ },
  "lund:902067": {
   "first_seen": "2026-12-18T12:40:48+00:00",
   "skipped": "listed-type:professor",
@@ -23542,6 +23554,18 @@
   "first_seen": "2026-12-18T12:41:10+00:00",
   "source": "lund",
   "url": "https://lu.varbi.com/en/what:job/jobID:996578/"
+ },
+ "lund:996580": {
+  "first_seen": "2026-12-28T16:30:16+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:996580/"
+ },
+ "lund:996583": {
+  "first_seen": "2026-12-28T16:30:16+00:00",
+  "skipped": "listed-type:engineer",
+  "source": "lund",
+  "url": "https://lu.varbi.com/en/what:job/jobID:996583/"
  },
  "lund:996599": {
   "first_seen": "2026-12-18T12:42:19+00:00",
@@ -24200,6 +24224,12 @@
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1000850/"
  },
+ "uppsala:1000900": {
+  "first_seen": "2026-12-28T16:30:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1000900/"
+ },
  "uppsala:1000981": {
   "first_seen": "2026-12-18T12:45:06+00:00",
   "source": "uppsala",
@@ -24434,6 +24464,18 @@
   "first_seen": "2026-12-22T13:58:08+00:00",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1005780/"
+ },
+ "uppsala:1005905": {
+  "first_seen": "2026-12-28T16:30:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1005905/"
+ },
+ "uppsala:1005991": {
+  "first_seen": "2026-12-28T16:30:18+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1005991/"
  },
  "uppsala:1006039": {
   "first_seen": "2026-12-23T13:42:37+00:00",
