@@ -20538,6 +20538,32 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/vtt/2026/senior-scientist-computational-materials-science-computational-fluid-dynamics/256994"
  },
+ "ap:256995": {
+  "first_seen": "2026-12-30T14:14:20+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/auszubildender-fachinformatikerin-fur-anwendungsentwicklung-a2701-02-zentrum-fur-lehrerinnenbildung/256995"
+ },
+ "ap:256996": {
+  "first_seen": "2026-12-30T14:14:23+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/auszubildender-fachangestellter-fur-medien-und-informationsdienste-archiv-a2701-01-historisches-archiv-der-universitat/256996"
+ },
+ "ap:256997": {
+  "first_seen": "2026-12-30T14:14:25+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-warpage-und-thermo-mechanische-spannungen-im-advanced-packaging/256997"
+ },
+ "ap:256998": {
+  "first_seen": "2026-12-30T14:14:18+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/university-of-cologne/2026/lehrkraft-fur-besondere-aufgaben-wmd-wiss2612-10-department-heilpadagogik-und-rehabilitation-professur-allgemeine-heilpadagogik/256998"
+ },
+ "ap:256999": {
+  "first_seen": "2026-12-30T14:14:27+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-ki-gest-tzte-analyse-metallischer-verbindungstechniken/256999"
+ },
  "chalmers:14836": {
   "first_seen": "2026-12-21T15:06:17+00:00",
   "skipped": "listed-type:postdoc",
@@ -24679,6 +24705,11 @@
   "first_seen": "2026-12-23T13:42:37+00:00",
   "source": "uppsala",
   "url": "https://uu.varbi.com/en/what:job/jobID:1006039/"
+ },
+ "uppsala:1006563": {
+  "first_seen": "2026-12-30T14:14:41+00:00",
+  "source": "uppsala",
+  "url": "https://uu.varbi.com/en/what:job/jobID:1006563/"
  },
  "uppsala:901743": {
   "first_seen": "2026-12-18T12:46:48+00:00",
