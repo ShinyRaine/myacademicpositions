@@ -7,7 +7,7 @@
   "tier_D": 540,
   "urgent": 166
  },
- "generated_at": "2026-12-30T14:15:07+00:00",
+ "generated_at": "2026-12-30T21:19:13+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -23774,6 +23774,62 @@
   },
   {
    "breakdown": [],
+   "city": "Berlin",
+   "contact": "",
+   "country": "Germany",
+   "days_left": 18,
+   "deadline": "2027-01-17T22:59:59+00:00",
+   "department": "",
+   "employer": "Fraunhofer IZM",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-30T14:14:25+00:00",
+   "flags": [],
+   "id": "ap:256997",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-12-29T13:31:33+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Promotionsstelle: KI-Methoden für Warpage & thermo-mechanische Spannungen in Advanced Packaging/3D. Experimente+Simulationsdaten, Material/Prozess-Optimierung. Master Werkstoff/Physik.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand*in für Promotion – Warpage und thermo-mechanische Spannungen im Advanced Packaging",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-warpage-und-thermo-mechanische-spannungen-im-advanced-packaging/256997"
+  },
+  {
+   "breakdown": [],
+   "city": "Berlin",
+   "contact": "",
+   "country": "Germany",
+   "days_left": 18,
+   "deadline": "2027-01-17T22:59:59+00:00",
+   "department": "",
+   "employer": "Fraunhofer IZM",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-30T14:14:27+00:00",
+   "flags": [],
+   "id": "ap:256999",
+   "language": "de",
+   "position_type": "phd",
+   "posted": "2026-12-29T14:34:35+00:00",
+   "reference": "",
+   "score": 0,
+   "source": "ap",
+   "summary": "Promotion: KI-gestützte Analyse von Zuverlässigkeits- und Lebensdauerdaten metallischer Verbindungen (Sinter/Lot) inkl. Versuchen; TU Berlin, TVöD.",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Doktorand*in für Promotion – KI-gestützte Analyse metallischer Verbindungstechniken",
+   "topic_score": 0,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-ki-gest-tzte-analyse-metallischer-verbindungstechniken/256999"
+  },
+  {
+   "breakdown": [],
    "city": "Linköping",
    "contact": "",
    "country": "Sweden",
@@ -27038,6 +27094,79 @@
    "url": "https://uu.varbi.com/en/what:job/jobID:1005763/"
   },
   {
+   "breakdown": [
+    {
+     "applied": 3.0,
+     "factor": 0.3,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文 2 次",
+     "weight": 10,
+     "where": "body"
+    },
+    {
+     "applied": 3.0,
+     "factor": 0.75,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "摘要",
+     "weight": 4,
+     "where": "summary"
+    },
+    {
+     "applied": -30,
+     "factor": 1.0,
+     "hits": [
+      "civil engineering"
+     ],
+     "kind": "exclusion",
+     "label": "off-field",
+     "weight": -30,
+     "where": "title"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 12,
+   "deadline": "2027-01-11T23:59:59+00:00",
+   "department": "Uppsala University, Department of Civil and Industrial Engineering",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-30T14:14:41+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:1006563",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-28T23:59:59+00:00",
+   "reference": "UFV-PA 2026/4240",
+   "score": 0,
+   "source": "uppsala",
+   "summary": "Are you interested in working with Digital and Data-Driven Approaches with the aim of improving the energy performance of the existing building stock? Would you like to work with the support of competent and friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We welcome you to apply for a PhD student position at Uppsala University. The Department of Civil and Industrial Engineering consists of three divisions: Civil Engineering and Built Environment, Industrial Engineering ",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student in Digital and Data-Driven Approaches for Sustainable, Circular, and Flexible Renovation of Building Stocks",
+   "topic_score": 6,
+   "urgent": true,
+   "url": "https://uu.varbi.com/en/what:job/jobID:1006563/"
+  },
+  {
    "breakdown": [],
    "city": "Uppsala",
    "contact": "",
@@ -28111,135 +28240,6 @@
    "topic_score": 8,
    "urgent": true,
    "url": "https://uu.varbi.com/en/what:job/jobID:999840/"
-  },
-  {
-   "breakdown": [],
-   "city": "Berlin",
-   "contact": "",
-   "country": "Germany",
-   "days_left": 18,
-   "deadline": "2027-01-17T22:59:59+00:00",
-   "department": "",
-   "employer": "Fraunhofer IZM",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-30T14:14:25+00:00",
-   "flags": [],
-   "id": "ap:256997",
-   "language": "de",
-   "position_type": "phd",
-   "posted": "2026-12-29T13:31:33+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Promotionsstelle: KI-Methoden für Warpage & thermo-mechanische Spannungen in Advanced Packaging/3D. Experimente+Simulationsdaten, Material/Prozess-Optimierung. Master Werkstoff/Physik.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand*in für Promotion – Warpage und thermo-mechanische Spannungen im Advanced Packaging",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-warpage-und-thermo-mechanische-spannungen-im-advanced-packaging/256997"
-  },
-  {
-   "breakdown": [],
-   "city": "Berlin",
-   "contact": "",
-   "country": "Germany",
-   "days_left": 18,
-   "deadline": "2027-01-17T22:59:59+00:00",
-   "department": "",
-   "employer": "Fraunhofer IZM",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-30T14:14:27+00:00",
-   "flags": [],
-   "id": "ap:256999",
-   "language": "de",
-   "position_type": "phd",
-   "posted": "2026-12-29T14:34:35+00:00",
-   "reference": "",
-   "score": 0,
-   "source": "ap",
-   "summary": "Promotion: KI-gestützte Analyse von Zuverlässigkeits- und Lebensdauerdaten metallischer Verbindungen (Sinter/Lot) inkl. Versuchen; TU Berlin, TVöD.",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Doktorand*in für Promotion – KI-gestützte Analyse metallischer Verbindungstechniken",
-   "topic_score": 0,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-ki-gest-tzte-analyse-metallischer-verbindungstechniken/256999"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 3.0,
-     "factor": 0.3,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文 2 次",
-     "weight": 10,
-     "where": "body"
-    },
-    {
-     "applied": 3.0,
-     "factor": 0.75,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "摘要",
-     "weight": 4,
-     "where": "summary"
-    },
-    {
-     "applied": -30,
-     "factor": 1.0,
-     "hits": [
-      "civil engineering"
-     ],
-     "kind": "exclusion",
-     "label": "off-field",
-     "weight": -30,
-     "where": "title"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 12,
-   "deadline": "2027-01-11T23:59:59+00:00",
-   "department": "Uppsala University, Department of Civil and Industrial Engineering",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-30T14:14:41+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:1006563",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-28T23:59:59+00:00",
-   "reference": "UFV-PA 2026/4240",
-   "score": 0,
-   "source": "uppsala",
-   "summary": "Are you interested in working with Digital and Data-Driven Approaches with the aim of improving the energy performance of the existing building stock? Would you like to work with the support of competent and friendly colleagues in an international environment? Are you looking for an employer that invests in sustainable employeeship and offers safe, favourable working conditions? We welcome you to apply for a PhD student position at Uppsala University. The Department of Civil and Industrial Engineering consists of three divisions: Civil Engineering and Built Environment, Industrial Engineering ",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD student in Digital and Data-Driven Approaches for Sustainable, Circular, and Flexible Renovation of Building Stocks",
-   "topic_score": 6,
-   "urgent": true,
-   "url": "https://uu.varbi.com/en/what:job/jobID:1006563/"
   }
  ],
  "repo": "ShinyRaine/myacademicpositions",
