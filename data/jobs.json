@@ -7,7 +7,7 @@
   "tier_D": 539,
   "urgent": 166
  },
- "generated_at": "2026-12-31T14:28:09+00:00",
+ "generated_at": "2026-12-31T21:22:54+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -3619,68 +3619,6 @@
    "url": "https://www.kth.se/lediga-jobb/992140?l=en"
   },
   {
-   "breakdown": [
-    {
-     "applied": 7.5,
-     "factor": 0.75,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "摘要",
-     "weight": 10,
-     "where": "summary"
-    },
-    {
-     "applied": 1.2,
-     "factor": 0.3,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 7,
-   "deadline": "2027-01-07T23:59:59+00:00",
-   "department": "Uppsala universitet, Department of Physics and Astronomy",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-18T12:46:52+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:993654",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-11-23T23:59:59+00:00",
-   "reference": "UFV-PA 2026/3675",
-   "score": 9,
-   "source": "uppsala",
-   "summary": "The Division of Applied Nuclear Physics at Uppsala University conducts research in several areas of nuclear science and technology, including reactor physics, nuclear fuel, nuclear data, radiation detection, and nuclear safeguards. You will join the nuclear safeguards research group, where experimental measurements, computational modelling, and data analysis are combined to develop methods for verifying nuclear materials and supporting nuclear non-proliferation. The group's research includes non-destructive measurements of spent nuclear fuel, applications of machine learning, and the developme",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD student in nuclear safeguards for advanced reactors in maritime applications",
-   "topic_score": 9,
-   "urgent": true,
-   "url": "https://uu.varbi.com/en/what:job/jobID:993654/"
-  },
-  {
    "also_posted_as": [
     {
      "id": "ap:257006",
@@ -3770,6 +3708,68 @@
    "topic_score": 9,
    "urgent": false,
    "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-physics-photocatalysis-modelling-for-pfas-destruction/257005"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 7.5,
+     "factor": 0.75,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "摘要",
+     "weight": 10,
+     "where": "summary"
+    },
+    {
+     "applied": 1.2,
+     "factor": 0.3,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 7,
+   "deadline": "2027-01-07T23:59:59+00:00",
+   "department": "Uppsala universitet, Department of Physics and Astronomy",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-18T12:46:52+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:993654",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-11-23T23:59:59+00:00",
+   "reference": "UFV-PA 2026/3675",
+   "score": 9,
+   "source": "uppsala",
+   "summary": "The Division of Applied Nuclear Physics at Uppsala University conducts research in several areas of nuclear science and technology, including reactor physics, nuclear fuel, nuclear data, radiation detection, and nuclear safeguards. You will join the nuclear safeguards research group, where experimental measurements, computational modelling, and data analysis are combined to develop methods for verifying nuclear materials and supporting nuclear non-proliferation. The group's research includes non-destructive measurements of spent nuclear fuel, applications of machine learning, and the developme",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD student in nuclear safeguards for advanced reactors in maritime applications",
+   "topic_score": 9,
+   "urgent": true,
+   "url": "https://uu.varbi.com/en/what:job/jobID:993654/"
   },
   {
    "breakdown": [
@@ -14102,6 +14102,47 @@
    "url": "https://en.academicpositions.se/ad/eindhoven-university-of-technology/2026/phd-in-the-physics-of-flowing-soft-glassy-materials/256975"
   },
   {
+   "breakdown": [
+    {
+     "applied": 1.2,
+     "factor": 0.3,
+     "hits": [
+      "industrial"
+     ],
+     "kind": "topic",
+     "label": "weak",
+     "note": "正文 2 次",
+     "weight": 4,
+     "where": "body"
+    }
+   ],
+   "city": "Ankara",
+   "contact": "",
+   "country": "Turkey",
+   "days_left": 88,
+   "deadline": "2027-03-30T20:59:59+00:00",
+   "department": "",
+   "employer": "Bilkent University",
+   "employment_type": "",
+   "expired": false,
+   "first_seen": "2026-12-31T14:27:39+00:00",
+   "flags": [],
+   "id": "ap:257010",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-30T14:53:10+00:00",
+   "reference": "",
+   "score": 1,
+   "source": "ap",
+   "summary": "Open-rank, full-time faculty role in Graphic Design/Design Studies. PhD required; teach studio/theory, supervise theses, pursue research. Start Fall 2027 (Spring negotiable).",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "Assistant / Associate / Full Professor (PhD-level) in Graphic Design / Design Studies",
+   "topic_score": 1,
+   "urgent": false,
+   "url": "https://en.academicpositions.se/ad/bilkent-university/2026/assistant-associate-full-professor-phd-level-in-graphic-design-design-studies/257010"
+  },
+  {
    "also_posted_as": [
     {
      "id": "liu:30286",
@@ -14458,47 +14499,6 @@
    "topic_score": 1,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1003680/"
-  },
-  {
-   "breakdown": [
-    {
-     "applied": 1.2,
-     "factor": 0.3,
-     "hits": [
-      "industrial"
-     ],
-     "kind": "topic",
-     "label": "weak",
-     "note": "正文 2 次",
-     "weight": 4,
-     "where": "body"
-    }
-   ],
-   "city": "Ankara",
-   "contact": "",
-   "country": "Turkey",
-   "days_left": 89,
-   "deadline": "2027-03-30T20:59:59+00:00",
-   "department": "",
-   "employer": "Bilkent University",
-   "employment_type": "",
-   "expired": false,
-   "first_seen": "2026-12-31T14:27:39+00:00",
-   "flags": [],
-   "id": "ap:257010",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-30T14:53:10+00:00",
-   "reference": "",
-   "score": 1,
-   "source": "ap",
-   "summary": "Open-rank, full-time faculty role in Graphic Design/Design Studies. PhD required; teach studio/theory, supervise theses, pursue research. Start Fall 2027 (Spring negotiable).",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "Assistant / Associate / Full Professor (PhD-level) in Graphic Design / Design Studies",
-   "topic_score": 1,
-   "urgent": false,
-   "url": "https://en.academicpositions.se/ad/bilkent-university/2026/assistant-associate-full-professor-phd-level-in-graphic-design-design-studies/257010"
   },
   {
    "breakdown": [],
