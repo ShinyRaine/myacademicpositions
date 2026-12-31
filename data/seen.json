@@ -20564,6 +20564,67 @@
   "source": "ap",
   "url": "https://en.academicpositions.se/ad/fraunhofer-izm/2026/doktorand-in-f-r-promotion-ki-gest-tzte-analyse-metallischer-verbindungstechniken/256999"
  },
+ "ap:257000": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:postdoc",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karolinska-institutet/2026/postdoctoral-studies-in-rna-biology-scholarship/257000"
+ },
+ "ap:257001": {
+  "first_seen": "2026-12-31T14:27:31+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/lut-university/2026/rekrytoinnin-hr-asiantuntijaksi-lut-korkeakouluille/257001"
+ },
+ "ap:257002": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:researcher",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/sodertorn-university/2026/ukrainian-research-fellowship-programme-urfp-for-visiting-researchers-at-s-dert-rn-university-autumn-2027/257002"
+ },
+ "ap:257003": {
+  "first_seen": "2026-12-31T14:27:33+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/vil-du-bidra-til-utviklingen-av-fremtidens-praksisstudier-i-helseutdanningene/257003"
+ },
+ "ap:257004": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:professor",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/oslo-metropolitan-university/2026/f-rsteamanuensis-f-rstelektor-universitetslektor-i-norsk/257004"
+ },
+ "ap:257005": {
+  "first_seen": "2026-12-31T14:27:35+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doctoral-student-in-physics-photocatalysis-modelling-for-pfas-destruction/257005"
+ },
+ "ap:257006": {
+  "first_seen": "2026-12-31T14:27:37+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/karlstad-university/2026/doktorand-i-fysik-fokus-fotokatalytisk-modellering-for-nedbrytning-av-pfas/257006"
+ },
+ "ap:257007": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:management",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/lut-university/2026/head-of-data-and-insights/257007"
+ },
+ "ap:257008": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:management",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/lut-university/2026/head-of-digital-development/257008"
+ },
+ "ap:257009": {
+  "first_seen": "2026-12-31T14:27:29+00:00",
+  "skipped": "listed-type:management",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/lut-university/2026/director-of-digital-services/257009"
+ },
+ "ap:257010": {
+  "first_seen": "2026-12-31T14:27:39+00:00",
+  "source": "ap",
+  "url": "https://en.academicpositions.se/ad/bilkent-university/2026/assistant-associate-full-professor-phd-level-in-graphic-design-design-studies/257010"
+ },
  "chalmers:14836": {
   "first_seen": "2026-12-21T15:06:17+00:00",
   "skipped": "listed-type:postdoc",
