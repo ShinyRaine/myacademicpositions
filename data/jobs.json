@@ -7,7 +7,7 @@
   "tier_D": 520,
   "urgent": 199
  },
- "generated_at": "2027-01-01T14:54:40+00:00",
+ "generated_at": "2027-01-01T21:42:02+00:00",
  "jobs": [
   {
    "breakdown": [
@@ -10962,56 +10962,6 @@
   {
    "breakdown": [
     {
-     "applied": 1.5,
-     "factor": 0.15,
-     "hits": [
-      "machine learning"
-     ],
-     "kind": "topic",
-     "label": "adjacent-ai",
-     "note": "正文仅 1 次",
-     "weight": 10,
-     "where": "body"
-    }
-   ],
-   "city": "Uppsala",
-   "contact": "",
-   "country": "Sweden",
-   "days_left": 11,
-   "deadline": "2027-01-12T23:59:59+00:00",
-   "department": "Uppsala University, Department of Surgical Sciences",
-   "employer": "Uppsala University",
-   "employment_type": "Temporary position",
-   "expired": false,
-   "first_seen": "2026-12-18T12:44:53+00:00",
-   "flags": [
-    {
-     "hits": [
-      "uppsala university"
-     ],
-     "label": "target-institution",
-     "name": "目标机构",
-     "severity": "note"
-    }
-   ],
-   "id": "uppsala:997090",
-   "language": "en",
-   "position_type": "phd",
-   "posted": "2026-12-15T23:59:59+00:00",
-   "reference": "UFV-PA 2026/3834",
-   "score": 2,
-   "source": "uppsala",
-   "summary": "PhD Position in Medical Imaging with a Focus on Cancer The Department of Surgical Sciences at Uppsala University has about 160 employees and around 230 registered doctoral students. Research is organised in groups around surgical specialties and related fields such as anaesthesia, intensive care and radiology, often in collaboration with Uppsala University Hospital (Akademiska sjukhuset), where many of the department's staff also hold positions. The Department of Surgical Sciences – Radiology conducts research, distributed among several research groups, for the development and application of i",
-   "tier": "D",
-   "tier_name": "不相关",
-   "title": "PhD Position in Medical Imaging with a Focus on Cancer",
-   "topic_score": 2,
-   "urgent": true,
-   "url": "https://uu.varbi.com/en/what:job/jobID:997090/"
-  },
-  {
-   "breakdown": [
-    {
      "applied": 2.0,
      "factor": 0.5,
      "hits": [
@@ -11059,6 +11009,56 @@
    "topic_score": 2,
    "urgent": false,
    "url": "https://uu.varbi.com/en/what:job/jobID:1002407/"
+  },
+  {
+   "breakdown": [
+    {
+     "applied": 1.5,
+     "factor": 0.15,
+     "hits": [
+      "machine learning"
+     ],
+     "kind": "topic",
+     "label": "adjacent-ai",
+     "note": "正文仅 1 次",
+     "weight": 10,
+     "where": "body"
+    }
+   ],
+   "city": "Uppsala",
+   "contact": "",
+   "country": "Sweden",
+   "days_left": 11,
+   "deadline": "2027-01-12T23:59:59+00:00",
+   "department": "Uppsala University, Department of Surgical Sciences",
+   "employer": "Uppsala University",
+   "employment_type": "Temporary position",
+   "expired": false,
+   "first_seen": "2026-12-18T12:44:53+00:00",
+   "flags": [
+    {
+     "hits": [
+      "uppsala university"
+     ],
+     "label": "target-institution",
+     "name": "目标机构",
+     "severity": "note"
+    }
+   ],
+   "id": "uppsala:997090",
+   "language": "en",
+   "position_type": "phd",
+   "posted": "2026-12-15T23:59:59+00:00",
+   "reference": "UFV-PA 2026/3834",
+   "score": 2,
+   "source": "uppsala",
+   "summary": "PhD Position in Medical Imaging with a Focus on Cancer The Department of Surgical Sciences at Uppsala University has about 160 employees and around 230 registered doctoral students. Research is organised in groups around surgical specialties and related fields such as anaesthesia, intensive care and radiology, often in collaboration with Uppsala University Hospital (Akademiska sjukhuset), where many of the department's staff also hold positions. The Department of Surgical Sciences – Radiology conducts research, distributed among several research groups, for the development and application of i",
+   "tier": "D",
+   "tier_name": "不相关",
+   "title": "PhD Position in Medical Imaging with a Focus on Cancer",
+   "topic_score": 2,
+   "urgent": true,
+   "url": "https://uu.varbi.com/en/what:job/jobID:997090/"
   },
   {
    "breakdown": [
@@ -13375,7 +13375,7 @@
    "city": "Ankara",
    "contact": "",
    "country": "Turkey",
-   "days_left": 88,
+   "days_left": 87,
    "deadline": "2027-03-30T20:59:59+00:00",
    "department": "",
    "employer": "Bilkent University",
